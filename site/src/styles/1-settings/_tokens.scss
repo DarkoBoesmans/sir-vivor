@@ -1,0 +1,37 @@
+
+// Kleuren uit de wereld zelf: sparrenbos, tulpen, zee, kraftpapier.
+:root {
+  --c-spar: #2b4438;
+  --c-spar-diep: #1f3329;
+  --c-kraft: #cfb183;
+  --c-kraft-diep: #b8966a;
+  --c-ruitjes: #eeefe4;
+  --c-foto: #fbfbf6;
+  --c-inkt: #25303b;
+  --c-inkt-zacht: #47535e;
+  --c-potlood: #c3cdca;
+  --c-tulp: #a92d25;
+  --c-oranje: #e39a35;
+  --c-zee: #2b5b79;
+  --c-tape: rgb(226 190 96 / 0.72);
+
+  --f-hand: 'Caveat Brush', cursive;
+  --f-notitie: 'Gaegu', cursive;
+  --f-getypt: 'Courier Prime', monospace;
+
+  // gulden snede: tekst × √φ en φ
+  --t-klein: 0.9375rem;
+  --t-basis: 1.0625rem;
+  --t-notitie: 1.35rem;
+  --t-titel: 1.85rem;
+  --t-groot: clamp(3.2rem, 2.4rem + 3.4vw, 5.2rem);
+
+  --r-1: 0.5rem;
+  --r-2: 0.8125rem;
+  --r-3: 1.3125rem;
+  --r-4: 2.125rem;
+  --r-5: 3.4375rem;
+
+  --schaduw: 0 1px 1px rgb(60 38 12 / 0.28), 0 6px 14px -4px rgb(60 38 12 / 0.38);
+  --uit: cubic-bezier(0.2, 0.7, 0.2, 1);
+}

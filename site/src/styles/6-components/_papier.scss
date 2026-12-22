@@ -1,0 +1,40 @@
+@use '../2-tools/tools' as *;
+
+// Handschrift = wat ik noteer. Getypt = feiten uit het spel.
+.c-titel { font: 400 var(--t-titel)/1 var(--f-hand); text-wrap: balance; overflow-wrap: anywhere;
+  &--groot { font-size: var(--t-groot); line-height: 0.8; } }
+.c-notitie { max-width: 62ch; font: 400 var(--t-notitie)/1.35 var(--f-notitie); }
+.c-getypt { font-size: var(--t-klein); line-height: 1.5; }
+
+.c-vel, .c-kladje {
+  position: relative;
+  padding: var(--r-4) var(--r-3) var(--r-3);
+  @include ruitjes;
+  box-shadow: var(--schaduw);
+  &::before { @include tape; }
+  > * + * { margin-top: var(--r-2); }
+}
+.c-vel--lijntjes { background: linear-gradient(transparent calc(100% - 1px), var(--c-potlood) 0) 0 0.4rem / 100% 2.125rem, var(--c-foto); }
+.c-vel + .c-vel, .c-vel + .c-notitie, .c-plakwand + * { margin-top: var(--r-4); }
+.c-vel + .c-notitie { margin-top: var(--r-3); }
+
+.c-kaartblad { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--r-4); align-items: start; @include breed { grid-template-columns: 1.618fr minmax(0, 1fr); gap: var(--r-3); } }
+.c-spreiding { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--r-4); @include breed { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; } }
+.c-spreiding + .c-vel { margin-top: var(--r-4); }
+
+.c-label { display: flex; flex-wrap: wrap; border: 1.5px solid var(--c-inkt); background: var(--c-foto); width: fit-content; font-variant-numeric: slashed-zero;
+  div { padding: 0.25rem 0.7rem; border-right: 1px solid var(--c-inkt); &:last-child { border: 0; } }
+  dt { font-size: 0.8125rem; line-height: 1.2; color: var(--c-inkt-zacht); }
+  dd { font-weight: 700; line-height: 1.3; }
+}
+
+.c-foto { position: relative; display: block; width: 100%; padding: 0.6rem 0.6rem 1.6rem; border: 0; background: var(--c-foto); box-shadow: var(--schaduw); cursor: zoom-in;
+  img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+  &:active { scale: 0.985; }
+  @include beweging { transition: scale 120ms var(--uit); } }
+
+.c-fotokijker { width: min(96vw, 110rem); max-width: none; max-height: 96svh; padding: var(--r-2); border: 0; background: var(--c-foto); color: var(--c-inkt); overscroll-behavior: contain;
+  &::backdrop { background: rgb(20 32 26 / 0.88); }
+  img { width: 100%; max-height: 82svh; object-fit: contain; }
+  &__onder { display: flex; flex-wrap: wrap; gap: var(--r-2); align-items: center; justify-content: space-between; padding-top: var(--r-2); } }
+.c-icoon { width: 1.4rem; height: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }

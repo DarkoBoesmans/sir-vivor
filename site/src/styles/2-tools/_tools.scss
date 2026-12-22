@@ -1,0 +1,23 @@
+@mixin breed { @media (min-width: 62rem) { @content; } }
+@mixin hover { @media (hover: hover) and (pointer: fine) { &:hover { @content; } } }
+@mixin beweging { @media (prefers-reduced-motion: no-preference) { @content; } }
+
+// ruitjespapier: potloodlijnen om de 21px
+@mixin ruitjes {
+  background: linear-gradient(var(--c-potlood) 1px, transparent 1px) 0 0 / 21px 21px, linear-gradient(90deg, var(--c-potlood) 1px, transparent 1px) 0 0 / 21px 21px, var(--c-ruitjes);
+}
+
+// stuk plakband met gekartelde uiteinden
+@mixin tape($breedte: 6.5rem, $hoek: -3deg) {
+  content: '';
+  position: absolute;
+  z-index: 2;
+  top: -0.85rem;
+  left: calc(50% - #{$breedte} / 2);
+  width: $breedte;
+  height: 1.65rem;
+  background: var(--c-tape);
+  rotate: $hoek;
+  pointer-events: none;
+  clip-path: polygon(0 0, 3% 17%, 0 33%, 3% 50%, 0 67%, 3% 83%, 0 100%, 100% 100%, 97% 83%, 100% 67%, 97% 50%, 100% 33%, 97% 17%, 100% 0);
+}

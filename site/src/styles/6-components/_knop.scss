@@ -1,0 +1,12 @@
+@use '../2-tools/tools' as *;
+
+.c-knop { display: inline-grid; place-items: center; min-height: 2.75rem; padding: 0.5rem 1.1rem; border: 1.5px solid var(--c-inkt); border-radius: 3px; background: var(--c-inkt); color: var(--c-foto); font-weight: 700; font-size: var(--t-klein); line-height: 1.2; text-decoration: none; white-space: nowrap; cursor: pointer;
+  &--stil { background: var(--c-foto); color: var(--c-inkt); }
+  &--rond { width: 2.75rem; padding: 0; font-size: 1.4rem; }
+  @include hover { background: var(--c-zee); border-color: var(--c-zee); color: #fff; }
+  &:active { scale: 0.97; }
+  @include beweging { transition: background-color 140ms, border-color 140ms, scale 110ms var(--uit); } }
+.c-vink { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 2.75rem; cursor: pointer; input { width: 1.2rem; height: 1.2rem; accent-color: var(--c-zee); } }
+.c-lagen { display: flex; flex-wrap: wrap; gap: 0 var(--r-3); }
+.c-veld { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.25rem; }
+input[type='number'], select { min-height: 2.75rem; padding: 0 0.7rem; border: 1.5px solid var(--c-inkt); border-radius: 0; background: var(--c-foto); font-size: 1rem; }

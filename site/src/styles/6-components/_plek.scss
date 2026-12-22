@@ -1,0 +1,11 @@
+@use '../2-tools/tools' as *;
+
+.c-plakwand { display: grid; gap: var(--r-5) var(--r-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); padding-top: var(--r-2); }
+.c-plek { position: relative; display: grid; gap: var(--r-1); align-content: start;
+  &::before { @include tape(5.5rem, -4deg); }
+  > .c-foto { rotate: -1deg; margin-bottom: var(--r-1); }
+  &:nth-child(2n) { &::before { rotate: 5deg; } > .c-foto { rotate: 1.3deg; } }
+  &:nth-child(3n) > .c-foto { rotate: -0.4deg; }
+  &__knoppen { display: flex; flex-wrap: wrap; gap: var(--r-1); }
+  &__meer { display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: var(--r-1); .c-foto { padding: 0.3rem 0.3rem 0.8rem; } } }
+.c-schatten li { display: grid; padding: 0.5rem 0; a { font: 400 1.75rem/1.2 var(--f-hand); color: var(--c-tulp); width: fit-content; min-height: 1.75rem; } }

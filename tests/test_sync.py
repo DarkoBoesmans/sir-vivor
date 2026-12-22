@@ -1,0 +1,52 @@
+import json
+import pathlib
+import sys
+import unittest
+
+import numpy as np
+from PIL import Image
+
+W = pathlib.Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(W / "sync"))
+import foto  # noqa: E402
+import kaart  # noqa: E402
+import wereld  # noqa: E402
+from spel import Spel  # noqa: E402
+
+CFG = json.loads((W / "config.local.json").read_text())
+
+
+class Hud(unittest.TestCase):
+    def test_leest_de_vier_eerste_screenshots(self):
+        inst = pathlib.Path(CFG["instantie"])
+        fonts = foto.lettertypes(Spel(pathlib.Path(CFG["prism"]), "26.4"), inst)
+        juist = {"21.49.34": (2021.66, 63.09, 1731.16), "22.11.15": (2484.30, 66.0, 2535.25),
+                 "22.19.40": (1694.08, 71.0, 2344.27), "22.29.07": (560.79, 67.0, 1651.92)}
+        for t, xyz in juist.items():
+            pad = inst / f"minecraft/screenshots/2026-12-22_{t}_4K.png"
+            if pad.exists():
+                with Image.open(pad) as b:
+                    self.assertEqual(foto.lees_coordinaten(b, fonts), xyz)
+
+    def test_beeld_zonder_hud(self):
+        glyphs = foto.sjablonen(np.zeros((128, 128, 4), np.uint8) + 255)
+        self.assertIsNone(foto.lees_coordinaten(Image.new("RGB", (1920, 1080), "white"), [glyphs]))
+
+
+class Terrein(unittest.TestCase):
+    def test_uitpakken(self):
+        # 5 bits per waarde, 12 per long, aangevuld met nul
+        w = [i % 17 for i in range(24)]
+        longs = np.array([sum(v << (5 * i) for i, v in enumerate(w[d : d + 12])) for d in (0, 12)], dtype=np.int64)
+        self.assertEqual(wereld._uitpakken(longs, 17, 24, 4).tolist(), w)
+
+    def test_niets_buiten_je_route(self):
+        was = {(0, 0): np.zeros((32, 32), bool)}
+        was[0, 0][16, 16] = True
+        g = kaart._gezien(was, (0, 0))
+        self.assertTrue(g[18, 18] and g[18, 21])
+        self.assertFalse(g[18, 22] or g[0, 0])
+
+
+if __name__ == "__main__":
+    unittest.main()
