@@ -4,28 +4,25 @@ import '@fontsource/courier-prime/latin-400.css';
 import '@fontsource/courier-prime/latin-700.css';
 import './styles/main.scss';
 import { haal, type Wereld } from './lib/data';
+import { NAMEN, WORTEL, lees, link, tabs, type PaginaId } from './lib/adres';
+import { meta } from './lib/seo';
 import { veilig } from './lib/tekst';
 import { overzichtPagina } from './paginas/overzicht';
 import { plekkenPagina } from './paginas/plekken';
 import { dagboekPagina } from './paginas/dagboek';
+import { prestatiesPagina } from './paginas/prestaties';
 import { rugzakPagina } from './paginas/rugzak';
 import { enchantenPagina } from './paginas/enchanten';
 
 /** Een pagina vult de bento en geeft eventueel een opruimfunctie terug. */
 type Pagina = (blad: HTMLElement, w: Wereld, deel: string) => void | (() => void) | Promise<void | (() => void)>;
-const paginas: Record<string, { naam: string; toon: Pagina }> = {
-  overview: { naam: 'Overview', toon: overzichtPagina },
-  places: { naam: 'Places', toon: plekkenPagina },
-  diary: { naam: 'Diary', toon: dagboekPagina },
-  backpack: { naam: 'Backpack', toon: rugzakPagina },
-  enchanting: { naam: 'Enchanting', toon: enchantenPagina },
+const paginas: Record<PaginaId, Pagina> = {
+  overview: overzichtPagina, places: plekkenPagina, diary: dagboekPagina, backpack: rugzakPagina, achievements: prestatiesPagina, enchanting: enchantenPagina,
 };
-// oude Nederlandse links blijven werken
-const oud: Record<string, string> = { kaart: 'overview', plekken: 'places', dagboek: 'diary', rugzak: 'backpack', enchanten: 'enchanting' };
 const VOET = '<p class="c-voet">Fan project by BloatedVirus. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>';
 
 const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
-const blad = $('.c-bento'), tabs = $('.c-tabs'), kop = $('.c-rug__naam'), kijker = $<HTMLDialogElement>('.c-fotokijker');
+const blad = $('.c-bento'), balk = $('.c-tabs'), kop = $('.c-rug__naam'), kijker = $<HTMLDialogElement>('.c-fotokijker');
 let wereld: Wereld, opruimen: void | (() => void), huidig = '';
 
 /** Tegels die scrollen zijn ook met het toetsenbord te bereiken. */
@@ -39,9 +36,9 @@ new MutationObserver(bereikbaar).observe(blad, { childList: true, subtree: true 
 addEventListener('resize', bereikbaar);
 
 const adres = () => {
-  const [ruw = '', ...rest] = location.hash.replace(/^#\/?/, '').split('/');
-  const p = oud[ruw] ?? ruw;
-  return { p: p in paginas ? p : 'overview', deel: decodeURIComponent(rest.join('/')) };
+  const a = lees(location.pathname, location.hash);
+  if (a.oud) history.replaceState(null, '', link(a.p, a.deel));
+  return a;
 };
 
 async function toon(eerste = false) {
@@ -50,24 +47,35 @@ async function toon(eerste = false) {
     opruimen?.();
     opruimen = undefined;
     blad.dataset.pagina = p;
-    kop.textContent = p === 'overview' ? wereld.naam : paginas[p]!.naam;
-    opruimen = await paginas[p]!.toon(blad, wereld, deel);
+    kop.textContent = p === 'overview' ? wereld.naam : NAMEN[p];
+    opruimen = await paginas[p](blad, wereld, deel);
     blad.insertAdjacentHTML('beforeend', VOET);
   };
-  tabs.innerHTML = Object.entries(paginas).map(([id, t]) => `<a class="c-tabs__tab" data-tab="${id}" href="#/${id}"${id === p ? ' aria-current="page"' : ''}>${t.naam}</a>`).join('');
-  document.title = `${p === 'overview' ? wereld.naam : `${paginas[p]!.naam}, ${wereld.naam}`}, the scrapbook of a hardcore world`;
+  balk.innerHTML = tabs(p);
+  document.title = meta(wereld, p).titel;
   huidig = p;
   if (!eerste && !zelfde && 'startViewTransition' in document && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    await document.startViewTransition(vul).updateCallbackDone;
+    const t = document.startViewTransition(vul);
+    t.ready.catch(() => {}); // snel doorklikken breekt de animatie af, niet de pagina
+    await t.updateCallbackDone;
   } else await vul();
   if (!eerste && !zelfde) { blad.scrollTop = 0; blad.focus({ preventScroll: true }); }
 }
 
 document.addEventListener('click', async (e) => {
+  const a = (e.target as Element).closest<HTMLAnchorElement>('a[href]');
+  if (a?.hash === '#content') { e.preventDefault(); blad.focus(); return; }
+  // eigen links zonder herladen; ctrl-klik en middelklik blijven gewoon werken
+  if (a && a.origin === location.origin && a.pathname.startsWith(WORTEL) && !a.target && !(e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)) {
+    e.preventDefault();
+    if (a.href !== location.href) history.pushState(null, '', a.href);
+    await toon();
+    return;
+  }
   const doel = e.target as Element, knop = doel.closest<HTMLElement>('[data-foto]'), kopie = doel.closest<HTMLElement>('[data-kopie]');
   if (knop) {
     const alt = veilig(knop.dataset.alt ?? '');
-    kijker.innerHTML = `<img src="data/fotos/${encodeURIComponent(knop.dataset.foto!)}.webp" alt="${alt}"><div class="c-fotokijker__onder"><p>${alt}</p><button class="c-knop" type="button">Close photo</button></div>`;
+    kijker.innerHTML = `<img src="${WORTEL}data/fotos/${encodeURIComponent(knop.dataset.foto!)}.webp" alt="${alt}"><div class="c-fotokijker__onder"><p>${alt}</p><button class="c-knop" type="button">Close photo</button></div>`;
     kijker.showModal();
   } else if (kopie) {
     try { await navigator.clipboard.writeText(kopie.dataset.kopie!); kopie.textContent = 'Copied'; } catch { kopie.textContent = kopie.dataset.kopie!; }
@@ -92,7 +100,7 @@ async function ververs() {
 try {
   wereld = await haal<Wereld>('wereld');
   await toon(true);
-  addEventListener('hashchange', () => void toon());
+  addEventListener('popstate', () => void toon());
   setInterval(() => void ververs(), 180_000);
 } catch (fout) {
   console.error(fout);

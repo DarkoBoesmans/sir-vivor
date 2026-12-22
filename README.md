@@ -8,6 +8,8 @@ The site grows along with the world. `publish.sh` reads the save (read-only), re
 - **Own name or story**: fill in `name` or `note` for that place in `logbook.json`. `"hide": true` removes it.
 - **Moved house?** Move `"base": true` to another place in `logbook.json`.
 - **Place a photo without coordinates**: add to `photos` in `logbook.json`: `"2026-12-22_21.49.34": { "x": 100, "z": 200 }`.
+- **Achievements** come straight from the save. Hidden ones stay hidden until earned.
+- **Share card** (`share.jpg`), page titles and descriptions are rebuilt with the latest numbers on every publish.
 - **Update now**: `./publish.sh`
 
 `sync/controle.py` blocks every publication if the seed, a UUID or a local path ends up in the output.

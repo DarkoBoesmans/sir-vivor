@@ -5,16 +5,17 @@ import { readFileSync, mkdirSync } from 'node:fs';
 const eis = createRequire(new URL('../site/package.json', import.meta.url));
 const { chromium } = eis('playwright');
 const axe = readFileSync(eis.resolve('axe-core/axe.min.js'), 'utf8');
-const [basis = 'http://localhost:4175/', uit = '/tmp/sir-vivor'] = process.argv.slice(2);
+const [basis = 'http://localhost:4175/sir-vivor/', uit = '/tmp/sir-vivor'] = process.argv.slice(2);
 mkdirSync(uit, { recursive: true });
 
 const data = {
   echt: (w) => w,
-  leeg: (w) => ({ ...w, plekken: [], losseFotos: [], schatkaarten: [], tegels: [], dagboek: [], biomen: [], rugzak: [], uitrusting: {}, stats: {}, verslagen: [], gedolven: [], gemaakt: [], bed: null, dagen: 0 }),
+  leeg: (w) => ({ ...w, plekken: [], losseFotos: [], schatkaarten: [], tegels: [], dagboek: [], biomen: [], rugzak: [], prestaties: [], prestatieGroepen: w.prestatieGroepen.map((g) => ({ ...g, klaar: 0 })), uitrusting: {}, stats: {}, verslagen: [], gedolven: [], gemaakt: [], bed: null, dagen: 0 }),
   extreem: (w) => ({ ...w, dagen: 12843, dood: true, speler: { ...w.speler, leven: 0.5, level: 1284 },
     plekken: Array.from({ length: 60 }, (_, i) => ({ ...w.plekken[i % w.plekken.length], id: `x-${i}`, basis: i === 7, x: -29999984 + i * 900, z: 29999984,
       naam: i % 3 ? 'Jo' : 'The old mangrove lighthouse Aleksandra Wiśniewska-Kowalczyk and I built after the third raid', notitie: i % 2 ? '' : 'Bring at least two stacks of torches, the cave under the lighthouse goes all the way down to bedrock.' })),
     verslagen: Array.from({ length: 70 }, (_, i) => ({ naam: i % 2 ? 'Zombified Piglin' : 'Bat', aantal: 10 ** (i % 7) })),
+    prestaties: Array.from({ length: 127 }, (_, i) => ({ ...w.prestaties[i % w.prestaties.length], titel: 'Who is the Pillager Now, and Other Remarkably Long Titles', ...(i % 2 ? { tijd: w.bijgewerkt } : { stap: [i, 1284] }) })),
     rugzak: Array.from({ length: 36 }, (_, i) => ({ id: 'iron_sword', naam: 'Waxed Lightly Weathered Cut Copper Stairs', aantal: 64, vak: i })) }),
 };
 const proef = [['echt', 1440, 900], ['echt', 1920, 1080], ['echt', 1280, 640], ['echt', 820, 1100], ['echt', 375, 760], ['leeg', 1440, 900], ['leeg', 375, 760], ['extreem', 1440, 900], ['extreem', 375, 760]];
@@ -27,8 +28,8 @@ await Promise.all(proef.map(async ([soort, w, h]) => {
   await p.route('**/data/wereld.json', async (r) => { const a = await r.fetch(); await r.fulfill({ response: a, json: data[soort](await a.json()) }); });
   p.on('console', (m) => m.type() === 'error' && meld(soort, w, 'CONSOLE', m.text()));
   p.on('pageerror', (e) => meld(soort, w, 'FOUT', e.message));
-  for (const pag of ['overview', 'places', 'diary', 'backpack', 'enchanting']) {
-    await p.goto(`${basis}#/${pag}`);
+  for (const pag of ['overview', 'places', 'diary', 'backpack', 'achievements', 'enchanting']) {
+    await p.goto(basis + (pag === 'overview' ? '' : `${pag}/`));
     await p.waitForSelector(`main[data-pagina=${pag}] .c-voet`);
     if (pag === 'enchanting') for (const [e, l] of [['sharpness', 5], ['looting', 3], ['unbreaking', 3], ['mending', 1]]) await p.click(`[data-ench=${e}][data-level="${l}"]`);
     await p.waitForLoadState('networkidle');
@@ -55,5 +56,5 @@ await Promise.all(proef.map(async ([soort, w, h]) => {
   await p.close();
 }));
 await b.close();
-console.log(fout ? `${fout} problemen` : `alles in orde: ${proef.length * 5} schermen`);
+console.log(fout ? `${fout} problemen` : `alles in orde: ${proef.length * 6} schermen`);
 process.exit(fout ? 1 : 0);

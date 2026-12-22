@@ -1,4 +1,5 @@
 """Namen, blokkleuren en enchantmentregels uit de eigen gamebestanden."""
+import base64
 import io
 import json
 import re
@@ -142,6 +143,45 @@ class Spel:
         d = d["display"]
         return {"titel": self.vertaal(d["title"].get("translate", "")),
                 "uitleg": self.vertaal(d["description"].get("translate", ""))}
+
+    def _icoon(self, id_):
+        """Pictogram van een item als data-url; leeg als het spel er enkel een 3D-model van heeft."""
+        n = kaal(id_)
+        for t in (f"item/{n}", f"item/{n}_standby", f"block/{n}", f"block/{n}_front", f"block/{n}_side", f"block/{n}_top",
+                  f"block/{n}_side0", f"block/{n}_north"):
+            if (pad := f"assets/minecraft/textures/{t}.png") in self.namen:
+                b = Image.open(io.BytesIO(self.zip.read(pad))).convert("RGBA")
+                uit = io.BytesIO()
+                b.crop((0, 0, b.width, b.width)).save(uit, "PNG", optimize=True)  # eerste beeldje van een animatie
+                return "data:image/png;base64," + base64.b64encode(uit.getvalue()).decode()
+        return ""
+
+    def prestaties(self, stand):
+        """Behaald, plus wat het spel zelf al laat zien: de volgende stap na iets dat je hebt.
+        Verborgen prestaties blijven verborgen tot ze behaald zijn."""
+        uit, groepen = [], {}
+        for pad in sorted(self.namen):
+            m = re.fullmatch(r"data/minecraft/advancement/((?!recipes)(\w+)/\w+)\.json", pad)
+            if not m or "display" not in (d := self.json(pad)):
+                continue
+            id_, tab, toon = m[1], m[2], d["display"]
+            groep = groepen.setdefault(tab, {"naam": self.vertaal(f"advancements.{tab}.root.title"), "klaar": 0, "van": 0})
+            mijn = stand.get(f"minecraft:{id_}", {})
+            klaar = bool(mijn.get("done"))
+            groep["van"] += 1
+            groep["klaar"] += klaar
+            ouder = stand.get(d.get("parent", ""), {}).get("done")
+            if not klaar and (toon.get("hidden") or not (ouder or mijn.get("criteria"))):
+                continue
+            eisen = d.get("requirements") or [[c] for c in d["criteria"]]
+            p = {"id": id_, "groep": groep["naam"], **self.prestatie(id_), "soort": toon.get("frame", "task"), "icoon": self._icoon(toon["icon"]["id"])}
+            if klaar:
+                p["tijd"] = max(mijn["criteria"].values())
+            elif len(eisen) > 1:
+                p["stap"] = [sum(any(c in mijn.get("criteria", {}) for c in e) for e in eisen), len(eisen)]
+            uit.append(p)
+        volgorde = ("story", "nether", "end", "adventure", "husbandry")
+        return uit, [groepen[t] for t in sorted(groepen, key=lambda t: volgorde.index(t) if t in volgorde else 9)]
 
     def aantal_biomen(self):
         return len(self.json("data/minecraft/advancement/adventure/adventuring_time.json")["criteria"])

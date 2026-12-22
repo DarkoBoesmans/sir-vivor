@@ -16,9 +16,10 @@ BloatedVirus: play, take a screenshot with coordinates visible, and check the si
 ## Phases
 - [x] 1. Sync: world, photos, map
 - [x] 2. Site: overview, places, diary, backpack, enchanting
-- [x] 3. Tests: seed leak, planner, 45 screens, click path
+- [x] 3. Tests: seed leak, planner, 54 screens, click path
 - [x] 4. Online with automatic updates
 - [x] 5. Bento layout, English, current base
+- [x] 6. Achievements, real address per page, SEO and share card
 
 ## Decisions
 - 2026-12-22 GitHub Pages, scrapbook style (asked for)

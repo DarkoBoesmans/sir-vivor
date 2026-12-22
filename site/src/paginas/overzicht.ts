@@ -2,6 +2,7 @@ import { Kaart, type Speld } from '../kaart/kaart';
 import { openKaarten, type Wereld } from '../lib/data';
 import { icoon, icoonVoor } from '../lib/iconen';
 import { datum, getal, uur, veilig } from '../lib/tekst';
+import { laatste } from './prestaties';
 import { basisVan, coordinaten, kopieerknop, leeg, meer, plekDetail, polaroid, regels, schatten, tegel, telling, vitaal } from './delen';
 
 const lagen = { plek: 'Discovered', schat: 'To visit', zelf: 'Me, bed and spawn' };
@@ -31,6 +32,7 @@ export function overzichtPagina(blad: HTMLElement, w: Wereld, deel: string) {
     + tegel('quests', 'To visit', schatten(w), 'lijn')
     + tegel('diary', 'Diary', w.dagboek.length ? regels([...w.dagboek].reverse().slice(0, 8)) : leeg('Nothing written yet.'), 'lijn', meer('diary', 'Read it all'))
     + tegel('photos', 'Latest photos', nieuwste.length ? `<div class="c-strook">${nieuwste.slice(0, 12).map((p) => `<figure>${polaroid(p)}<figcaption>${veilig(p.naam)}</figcaption></figure>`).join('')}</div>` : leeg('No photos yet.'), 'los', meer('places', `All ${w.plekken.length} places`))
+    + tegel('feats', 'Achievements', laatste(w), 'lijn', meer('achievements', 'See all'))
     + tegel('kills', 'Defeated', telling(w.verslagen, 'Nobody. Keep it peaceful.'), 'ruit', meer('backpack', 'More stats'));
 
   const $ = <T extends Element>(s: string) => blad.querySelector<T>(s)!;

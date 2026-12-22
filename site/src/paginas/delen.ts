@@ -1,3 +1,4 @@
+import { link, type PaginaId } from '../lib/adres';
 import { openKaarten, type Gebeurtenis, type Item, type Plek, type Telling, type Wereld } from '../lib/data';
 import { icoon } from '../lib/iconen';
 import { afstand, datum, foto, getal, turf, uur, veilig } from '../lib/tekst';
@@ -5,7 +6,7 @@ import { afstand, datum, foto, getal, turf, uur, veilig } from '../lib/tekst';
 /** Eén tegel in de bento: titel blijft staan, de inhoud scrolt. */
 export const tegel = (vak: string, titel: string, html: string, soort = 'ruit', extra = '') =>
   `<section class="c-tegel c-tegel--${soort}" style="--vak:${vak}" data-vak="${vak}"><header class="c-tegel__kop"><h2 class="c-titel">${titel}</h2>${extra}</header><div class="c-tegel__in">${html}</div></section>`;
-export const meer = (pagina: string, tekst: string) => `<a class="c-meer" href="#/${pagina}">${tekst}</a>`;
+export const meer = (pagina: PaginaId, tekst: string) => `<a class="c-meer" href="${link(pagina)}">${tekst}</a>`;
 export const leeg = (tekst: string) => `<p class="c-notitie">${tekst}</p>`;
 
 export const polaroid = (p: Plek, i = 0) => {
@@ -28,19 +29,19 @@ const vanBasis = (w: Wereld, p: { x: number; z: number }) => {
 export const plekDetail = (p: Plek, w: Wereld, opKaart: boolean) => `${polaroid(p)}
   ${p.notitie ? `<p class="c-notitie">${veilig(p.notitie)}</p>` : ''}
   <p class="c-getypt">${p.naam !== p.type ? `${veilig(p.type)}. ` : ''}Found ${datum(p.fotos[0]!.tijd)} at ${uur(p.fotos[0]!.tijd)}${p.basis || p.dim !== 'overworld' ? '' : `, ${vanBasis(w, p)}`}.</p>
-  ${coordinaten(p)}<div class="c-rij">${opKaart && p.dim === 'overworld' ? `<a class="c-knop" href="#/overview/${encodeURIComponent(p.id)}">Show on map</a>` : ''}${kopieerknop(p)}</div>
+  ${coordinaten(p)}<div class="c-rij">${opKaart && p.dim === 'overworld' ? `<a class="c-knop" href="${veilig(link('overview', p.id))}">Show on map</a>` : ''}${kopieerknop(p)}</div>
   ${p.fotos.length > 1 ? `<div class="c-fotorij">${p.fotos.slice(0, -1).map((_, i) => polaroid(p, i + 1)).join('')}</div>` : ''}`;
 
 export const schatten = (w: Wereld) => {
   const open = openKaarten(w);
-  return open.length ? `<ul class="c-schatten">${open.map((k) => `<li><a href="#/overview/${encodeURIComponent(k.id)}">${veilig(k.naam)}</a><span class="c-getypt">${k.x} / ${k.z}, ${vanBasis(w, k)}</span></li>`).join('')}</ul>`
+  return open.length ? `<ul class="c-schatten">${open.map((k) => `<li><a href="${veilig(link('overview', k.id))}">${veilig(k.naam)}</a><span class="c-getypt">${k.x} / ${k.z}, ${vanBasis(w, k)}</span></li>`).join('')}</ul>`
     : leeg('No open treasure maps. Pick one up and carry it: the destination shows up here.');
 };
 
 const zin = (g: Gebeurtenis) => ({
   prestatie: `<strong>${veilig(g.titel)}</strong><span class="c-getypt">${veilig(g.uitleg ?? '')}</span>`,
   biome: `New biome: ${veilig(g.titel)}`,
-  plek: `Photographed <a href="#/overview/${encodeURIComponent(g.plek ?? '')}">${veilig(g.titel)}</a>`,
+  plek: `Photographed <a href="${veilig(link('overview', g.plek ?? ''))}">${veilig(g.titel)}</a>`,
 })[g.soort];
 const beeld = { prestatie: 'prestatie', biome: 'biome', plek: 'camera' };
 export const regels = (lijst: Gebeurtenis[]) => `<ol class="c-dagboek">${lijst.map((g) => `<li class="c-dagboek__regel c-dagboek__regel--${g.soort}"><time datetime="${g.tijd}">${uur(g.tijd)}</time>${icoon(beeld[g.soort])}<span>${zin(g)}</span></li>`).join('')}</ol>`;

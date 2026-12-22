@@ -1,0 +1,19 @@
+@use '../2-tools/tools' as *;
+
+.c-prestaties { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); gap: var(--r-2) var(--r-3); padding-top: 0.3rem; }
+.c-prestatie { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.7rem; align-items: start;
+  &__naam { font: 400 1.35rem/1.15 var(--f-hand); }
+  time { display: block; font-weight: 700; }
+  .c-voortgang { margin-top: 0.3rem; } }
+
+// stempel: vierkant = taak, rond = doel, oranje ruit = uitdaging (staat er ook in woorden bij)
+.c-zegel { display: grid; flex: none; place-items: center; width: 3.1rem; height: 3.1rem; background: var(--c-kraft); border: 2px solid var(--c-inkt); border-radius: 4px;
+  img { width: 32px; height: 32px; image-rendering: pixelated; }
+  .c-icoon { color: var(--c-inkt); }
+  &--goal { border-radius: 50%; }
+  &--challenge { background: var(--c-oranje); border-radius: 50% 4px; }
+  &--open { background: transparent; border-style: dashed; } }
+.c-groepen > div { display: grid; grid-template-columns: 1fr auto; padding: 0.3rem 0; dd { font-weight: 700; } dd:last-child { grid-column: 1 / -1; } }
+.c-tegel--kaft .c-voortgang { background: #55705f; i { background: var(--c-oranje); } }
+.c-laatste li { display: flex; align-items: center; gap: 0.7rem; padding: 0.2rem 0; font: 400 1.25rem/1.15 var(--f-hand); .c-zegel { width: 2.6rem; height: 2.6rem; } }
+.c-voorblad li { padding: 0.2rem 0; }

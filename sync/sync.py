@@ -9,6 +9,7 @@ from datetime import datetime
 from PIL import Image
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import deelkaart  # noqa: E402
 import foto  # noqa: E402
 import kaart  # noqa: E402
 import wereld  # noqa: E402
@@ -175,20 +176,17 @@ def main():
         regios = {tuple(int(v) for v in p.stem.split(".")[1:]): r for p, r in zip(paden, pool.map(_lees_regio, paden))}
     tegels = kaart.maak_tegels(regios, DATA / "kaart", CACHE / "tegels.json")
 
-    laatste = []
-    for pad in shots[::-1][:3]:
-        with Image.open(DATA / "fotos" / f"{pad.stem.removesuffix('_4K')}-klein.webp") as b:
-            laatste.append(b.convert("RGB"))
-    if laatste:
-        foto.deelbeeld(laatste, WORTEL / "site/public/deel.jpg")
-
+    behaald, groepen = spel.prestaties(prestaties)
+    for p in behaald:
+        if "tijd" in p:
+            p["tijd"] = tijd(p["tijd"])
     eigen = stats.get("minecraft:custom", {})
     kort = lambda s: {kaal(k): v for k, v in s.items()}  # noqa: E731
     top = lambda g, soort: [{"naam": spel.naam(soort, k), "aantal": v}  # noqa: E731
                             for k, v in sorted(stats.get(f"minecraft:{g}", {}).items(), key=lambda x: -x[1])]
     biomen = prestaties.get("minecraft:adventure/adventuring_time", {}).get("criteria", {})
     bed, start = speler.get("respawn"), level["spawn"]["pos"]
-    schrijf(DATA / "wereld.json", {
+    w = {
         "naam": level["LevelName"], "versie": level["Version"]["Name"],
         "hardcore": bool(level["difficulty_settings"]["hardcore"]),
         "dood": eigen.get("minecraft:deaths", 0) > 0,
@@ -201,13 +199,16 @@ def main():
         "bed": {"x": int(bed["pos"][0]), "z": int(bed["pos"][2]), "dim": kaal(bed["dimension"])} if bed else None,
         "start": {"x": start[0], "z": start[2]},
         "plekken": plek, "losseFotos": los, "schatkaarten": schatkaarten(speler, spel), "tegels": tegels,
+        "prestaties": behaald, "prestatieGroepen": groepen,
         "dagboek": dagboek(prestaties, plek, spel),
         "biomen": [spel.naam("biome", b) for b in biomen], "biomenTotaal": spel.aantal_biomen(),
         "rugzak": [{**item(i, spel), "vak": i["Slot"]} for i in speler.get("Inventory", [])],
         "uitrusting": {k: item(v, spel) for k, v in speler.get("equipment", {}).items() if "id" in v},
         "stats": kort(eigen), "verslagen": top("killed", "entity"), "gedolven": top("mined", "block")[:12],
         "gemaakt": top("crafted", "item")[:12],
-    })
+    }
+    schrijf(DATA / "wereld.json", w)
+    deelkaart.maak(w, DATA, WORTEL / "site/public/share.jpg")
     schrijf(DATA / "enchantments.json", spel.enchantments())
     print(f"{len(plek)} plekken, {len(los)} foto's zonder coördinaten, {len(tegels)} kaarttegels")
 

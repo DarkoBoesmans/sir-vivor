@@ -93,16 +93,3 @@ def bewaar(beeld, doel, naam):
             k = beeld.convert("RGB")
             k.thumbnail((breed, breed))
             k.save(pad, quality=80)
-
-
-def deelbeeld(fotos, pad):
-    """Voorbeeldplaatje voor gedeelde links: laatste foto's op het bureau."""
-    vel = Image.new("RGB", (1200, 630), "#2b4438")
-    plek = [(610, 210, 4), (50, 190, -6), (290, 60, -1)]
-    for beeld, (x, y, hoek) in zip(fotos[:3][::-1], plek[-len(fotos[:3]) :]):
-        k = beeld.convert("RGB").resize((560, 315))
-        kader = Image.new("RGBA", (600, 385), "#f4f3ec")
-        kader.paste(k, (20, 20))
-        kader = kader.rotate(hoek, expand=True, resample=Image.BICUBIC)
-        vel.paste(kader, (x, y - 20), kader)
-    vel.save(pad, quality=84)

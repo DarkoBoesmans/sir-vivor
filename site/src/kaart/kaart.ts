@@ -1,3 +1,4 @@
+import { WORTEL } from '../lib/adres';
 /** Uitvouwkaart: tegels op canvas, spelden als echte knoppen erboven. */
 export interface Speld { id: string; x: number; z: number; html: string; label: string; klasse: string }
 export interface KaartOpties { tegels: [number, number][]; spelden: Speld[]; opKlik: (id: string) => void; opMuis: (x: number, z: number) => void; begin?: [number, number, number] | null }
@@ -133,7 +134,7 @@ export class Kaart {
     if (!b) {
       b = new Image();
       b.onload = () => this.teken();
-      b.src = `data/kaart/r.${k}.webp`;
+      b.src = `${WORTEL}data/kaart/r.${k}.webp`;
       this.beelden.set(k, b);
     }
     return b.complete && b.naturalWidth ? b : null;

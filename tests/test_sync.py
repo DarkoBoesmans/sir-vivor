@@ -33,6 +33,15 @@ class Hud(unittest.TestCase):
         self.assertIsNone(foto.lees_coordinaten(Image.new("RGB", (1920, 1080), "white"), [glyphs]))
 
 
+class Prestaties(unittest.TestCase):
+    def test_enkel_behaald_en_volgende_stap(self):
+        spel = Spel(pathlib.Path(CFG["prism"]), "26.4")
+        t = "2026-12-22 18:16:29 +0100"
+        lijst, groepen = spel.prestaties({"minecraft:story/root": {"done": True, "criteria": {"crafting_table": t}}})
+        self.assertEqual({p["id"]: "tijd" in p for p in lijst}, {"story/root": True, "story/mine_stone": False})
+        self.assertEqual((groepen[0]["naam"], groepen[0]["klaar"]), ("Minecraft", 1))
+
+
 class Terrein(unittest.TestCase):
     def test_uitpakken(self):
         # 5 bits per waarde, 12 per long, aangevuld met nul

@@ -1,3 +1,4 @@
 import { defineConfig } from 'vite';
-// relatieve paden: werkt op GitHub Pages in een submap
-export default defineConfig({ base: './', build: { target: 'es2023', assetsInlineLimit: 0 } });
+import { bouwPaginas } from './bouw-paginas';
+import { WORTEL } from './src/lib/adres';
+export default defineConfig({ base: WORTEL, plugins: [bouwPaginas()], build: { target: 'es2023', assetsInlineLimit: 0 } });

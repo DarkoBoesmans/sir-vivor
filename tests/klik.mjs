@@ -2,7 +2,7 @@
 import { createRequire } from 'node:module';
 import assert from 'node:assert/strict';
 const { chromium } = createRequire(new URL('../site/package.json', import.meta.url))('playwright');
-const basis = process.argv[2] ?? 'http://localhost:4175/';
+const basis = process.argv[2] ?? 'http://localhost:4175/sir-vivor/';
 const b = await chromium.launch(), p = await b.newPage({ viewport: { width: 1440, height: 900 } });
 p.setDefaultTimeout(6000);
 const fouten = []; p.on('pageerror', (e) => fouten.push(e.message));
@@ -27,10 +27,12 @@ await p.click('[data-tab=places]'); await p.waitForSelector('[data-pagina=places
 const naam = await p.textContent('.c-plek >> nth=2 >> .c-plek__naam'); await p.click('.c-plek >> nth=2');
 assert.equal(await p.textContent('[data-vak=detail] h2'), naam, 'detail volgt keuze'); await p.click('text=Show on map');
 await p.waitForSelector('[data-pagina=overview] [data-vak=place] h2'); assert.equal(await titel(), naam, 'directe link');
+await p.click('[data-tab=achievements]'); await p.waitForSelector('[data-pagina=achievements] .c-prestatie');
+assert.ok(p.url().endsWith('/achievements/'), 'eigen adres'); await p.goBack(); await p.waitForSelector('[data-pagina=overview]'); assert.equal(await titel(), naam, 'terugknop');
 await p.click('[data-tab=enchanting]'); await p.waitForSelector('.c-smid');
 await p.selectOption('[name=item]', 'bow'); await p.click('[data-ench=infinity]');
 assert.ok(await p.locator('[data-ench=mending]').isDisabled(), 'Infinity en Mending botsen');
 await p.click('[data-ench=power][data-level="5"]'); assert.match(await p.textContent('[data-vak=plan]'), /Bow/);
-await p.goto(basis + '#/plekken'); await p.waitForSelector('[data-pagina=places]');
+await p.goto(basis + '#/plekken'); await p.waitForSelector('[data-pagina=places]'); assert.ok(p.url().endsWith('/places/'), 'oude link');
 assert.deepEqual(fouten, []);
 await b.close(); console.log('klikpad in orde');

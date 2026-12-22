@@ -10,6 +10,7 @@
     &[data-tab='places'] { --tab: #e8b25c; }
     &[data-tab='diary'] { --tab: #e2a093; }
     &[data-tab='backpack'] { --tab: #a9bf8d; }
+    &[data-tab='achievements'] { --tab: #dcc95f; }
     &[data-tab='enchanting'] { --tab: #c3afd0; }
     &[aria-current] { min-height: 3.1rem; background: var(--c-kraft); text-decoration: underline; text-underline-offset: 0.25em; }
     @include hover { filter: brightness(1.07); }
@@ -39,10 +40,11 @@
     align-content: stretch;
     > .c-tegel { grid-area: var(--vak) !important; }
     > .c-voet { grid-area: voet !important; }
-    &[data-pagina='overview'] { grid-template: 'status map place' fit-content(40%) 'quests map place' minmax(0, 1.618fr) 'diary photos kills' minmax(0, 1.12fr) 'voet voet voet' auto / minmax(16rem, 1fr) minmax(0, 2.618fr) minmax(18rem, 1.272fr); }
+    &[data-pagina='overview'] { grid-template: 'status map map place' fit-content(40%) 'quests map map place' minmax(0, 1.618fr) 'diary photos feats kills' minmax(0, 1.12fr) 'voet voet voet voet' auto / minmax(16rem, 1fr) minmax(0, 1.5fr) minmax(0, 1.118fr) minmax(18rem, 1.272fr); }
     &[data-pagina='places'] { grid-template: 'wall detail' minmax(0, 1.618fr) 'wall quests' minmax(0, 1fr) 'wall naming' auto 'voet voet' auto / minmax(0, 2.618fr) minmax(19rem, 1fr); }
     &[data-pagina='diary'] { grid-template: 'log days' auto 'log biomes' minmax(0, 1fr) 'log travel' minmax(0, 1fr) 'voet voet' auto / minmax(0, 1.618fr) minmax(20rem, 1fr); }
     &[data-pagina='backpack'] { grid-template: 'gear pack pack kills' minmax(0, 1.4fr) 'mined crafted travel travel' minmax(0, 1fr) 'voet voet voet voet' auto / minmax(16rem, 1fr) minmax(0, 1.1fr) minmax(0, 1.1fr) minmax(15rem, 1fr); }
+    &[data-pagina='achievements'] { grid-template: 'count earned next' auto 'busy earned next' minmax(0, 1fr) 'voet voet voet' auto / minmax(17rem, 1fr) minmax(0, 1.8fr) minmax(18rem, 1.1fr); }
     &[data-pagina='enchanting'] { grid-template: 'item books plan' fit-content(62%) 'own books plan' minmax(0, 1fr) 'voet voet voet' auto / minmax(15rem, 1fr) minmax(0, 1.618fr) minmax(19rem, 1.272fr); }
   }
 }
@@ -50,7 +52,7 @@
 // lage laptopschermen: de onderste rij staat ook op de andere tabs
 @media (min-width: 62rem) and (min-height: 38rem) and (max-height: 46rem) {
   .c-bento[data-pagina='overview'] { grid-template: 'status map place' fit-content(62%) 'quests map place' minmax(0, 1fr) 'voet voet voet' auto / minmax(17.5rem, 1fr) minmax(0, 2.618fr) minmax(18rem, 1.272fr);
-    > [data-vak='diary'], > [data-vak='photos'], > [data-vak='kills'] { display: none; } }
+    > [data-vak='diary'], > [data-vak='photos'], > [data-vak='feats'], > [data-vak='kills'] { display: none; } }
 }
 
 .c-tegel { position: relative; display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); min-width: 0; @include breed { min-height: 0; } box-shadow: var(--schaduw);
@@ -80,6 +82,6 @@
   body { grid-template-rows: auto minmax(0, 1fr) auto; }
   .c-rug { display: contents; &__naam { grid-row: 1; padding-inline: var(--r-2); } }
   .c-bento { grid-row: 2; }
-  .c-tabs { grid-row: 3; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; padding-bottom: env(safe-area-inset-bottom); background: var(--c-spar-diep);
-    &__tab { min-height: 3.4rem; padding: 0; border-radius: 0; font-size: clamp(0.98rem, 0.55rem + 1.9vw, 1.4rem); &[aria-current] { min-height: 3.4rem; } } }
+  .c-tabs { grid-row: 3; display: grid; grid-template-columns: repeat(6, auto); gap: 0; padding-bottom: env(safe-area-inset-bottom); background: var(--c-spar-diep);
+    &__tab { min-height: 3.4rem; padding: 0; border-radius: 0; font-size: clamp(0.82rem, 0.3rem + 2.7vw, 1.4rem); &[aria-current] { min-height: 3.4rem; } } }
 }
