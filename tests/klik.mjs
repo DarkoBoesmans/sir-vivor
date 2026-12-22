@@ -25,8 +25,8 @@ await p.click('[data-tab=plekken]'); await p.waitForSelector('[data-pagina=plekk
 const naam = await p.textContent('.c-plek >> nth=2 >> h2'); await p.click('.c-plek >> nth=2 >> text=Toon op kaart');
 await p.waitForSelector('[data-pagina=kaart] .c-kladje h2'); assert.equal(await titel(), naam, 'directe link');
 await p.click('[data-tab=enchanten]'); await p.waitForSelector('.c-smid');
-await p.selectOption('[name=item]', { label: 'Boog' }); await p.click('[data-ench=infinity]');
+await p.selectOption('[name=item]', 'bow'); await p.click('[data-ench=infinity]');
 assert.ok(await p.locator('[data-ench=mending]').isDisabled(), 'Infinity en Mending botsen');
-await p.click('[data-ench=power][data-level="5"]'); assert.match(await p.textContent('.c-plan'), /Boog/);
+await p.click('[data-ench=power][data-level="5"]'); assert.match(await p.textContent('.c-plan'), /Bow/);
 assert.deepEqual(fouten, []);
 await b.close(); console.log('klikpad in orde');
