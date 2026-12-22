@@ -1,6 +1,6 @@
 import { WORTEL } from '../lib/adres';
 import { Blokken } from './blokken';
-import { KANTEL_TOT, ZEE, kantel, naarScherm, naarWereld, opHoogte, type Blik } from './camera';
+import { KANTEL_TOT, ZEE, geraakt, kantel, kort, naarScherm, naarWereld, opHoogte, type Blik } from './camera';
 
 /** Uitvouwkaart: tegels op canvas, spelden als echte knoppen erboven. */
 export interface Speld { id: string; x: number; y?: number; z: number; html: string; label: string; klasse: string }
@@ -14,6 +14,8 @@ const css = (el: Element, naam: string) => getComputedStyle(el).getPropertyValue
 export class Kaart {
   private b: Blik = { cx: 0, cy: ZEE, cz: 0, s: 0.25, draai: 0 };
   private index?: Promise<void>;
+  private draaitNaar: number | null = null;
+  private vast = false; // het draaipunt blijft liggen tot de bezoeker de kaart verschuift
   private schuin = false; private rust = 0;
   private ctx: CanvasRenderingContext2D;
   private beelden = new Map<string, HTMLImageElement>();
@@ -53,26 +55,39 @@ export class Kaart {
 
   /** Laat de camera om de grond in het midden draaien in plaats van om zeeniveau. */
   private grond() {
-    const h = this.blok?.hoogte(this.b.cx, this.b.cz);
-    if (h != null && Math.abs(h - this.b.cy) > 1) opHoogte(this.b, h);
+    const { blok } = this;
+    if (!blok || this.vast || this.draaitNaar !== null || kantel(this.b.s) < 0.02) return;
+    const h = geraakt(this.b, (x, z) => blok.hoogte(x, z));
+    if (h !== null && Math.abs(h - this.b.cy) > 1) opHoogte(this.b, h);
   }
   private straks() { clearTimeout(this.rust); this.rust = window.setTimeout(() => { this.grond(); this.teken(); }, 160); }
 
   /** Een kwartslag, om achter de huizen te kijken. */
   draai() {
+    this.grond();
+    this.vast = true;
     cancelAnimationFrame(this.animatie);
-    const van = this.b.draai, tot = (Math.round(van / (Math.PI / 2)) + 1) * (Math.PI / 2), begin = performance.now();
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { this.b.draai = tot; return this.teken(); }
+    // nog bezig? dan telt deze klik er een kwartslag bij op
+    const van = { ...this.b }, tot = (this.draaitNaar ?? van.draai) + Math.PI / 2, s = Math.max(van.s, KANTEL_TOT), begin = performance.now();
+    this.draaitNaar = tot;
+    const klaar = () => { this.b.draai = kort(tot); this.b.s = s; this.draaitNaar = null; this.teken(); };
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return klaar();
     const stap = (nu: number) => {
-      const t = Math.min(1, (nu - begin) / 420);
-      this.b.draai = van + (tot - van) * (1 - (1 - t) ** 3);
+      const t = Math.min(1, Math.max(0, (nu - begin) / 520)), e = t * t * (3 - 2 * t);
+      this.b.draai = van.draai + (tot - van.draai) * e;
+      this.b.s = van.s + (s - van.s) * e;
       this.nu();
-      if (t < 1) this.animatie = requestAnimationFrame(stap);
+      if (t < 1) this.animatie = requestAnimationFrame(stap); else klaar();
     };
     this.animatie = requestAnimationFrame(stap);
   }
+  /** Iets anders begint: rond een lopende draai meteen af. */
+  private stopAnimatie() {
+    cancelAnimationFrame(this.animatie);
+    if (this.draaitNaar !== null) { this.b.draai = kort(this.draaitNaar); this.draaitNaar = null; }
+  }
   /** Schuif met pixels, in elke kijkrichting. */
-  private schuif(px: number, py: number) { [this.b.cx, this.b.cz] = naarWereld(this.b, -px, -py); }
+  private schuif(px: number, py: number) { this.vast = false; [this.b.cx, this.b.cz] = naarWereld(this.b, -px, -py); }
 
   weg() { clearTimeout(this.rust); if (blokken) blokken.opNieuw = () => {}; this.stop.abort(); this.kijker.disconnect(); cancelAnimationFrame(this.gepland); cancelAnimationFrame(this.animatie); }
 
@@ -88,7 +103,8 @@ export class Kaart {
   }
 
   naar(x: number, z: number, schaal = Math.max(this.b.s, 1), zacht = true, y?: number) {
-    cancelAnimationFrame(this.animatie);
+    this.stopAnimatie();
+    this.vast = y !== undefined;
     schaal = Math.min(this.max, Math.max(MIN, schaal));
     if (!zacht || matchMedia('(prefers-reduced-motion: reduce)').matches) {
       Object.assign(this.b, { cx: x, cz: z, s: schaal, cy: y ?? this.blok?.hoogte(x, z) ?? this.b.cy });
@@ -109,10 +125,11 @@ export class Kaart {
   }
 
   zoom(f: number, px = this.vlak.clientWidth / 2, py = this.vlak.clientHeight / 2) {
-    cancelAnimationFrame(this.animatie);
+    this.stopAnimatie();
     const [x, z] = this.wereld(px, py);
     if (kantel(this.b.s) < 0.02) this.b.cy = this.blok?.hoogte(x, z) ?? this.b.cy;
     this.b.s = Math.min(this.max, Math.max(MIN, this.b.s * f));
+    if (Math.hypot(px - this.vlak.clientWidth / 2, py - this.vlak.clientHeight / 2) > 1) this.vast = false;
     const [x2, z2] = this.wereld(px, py); // het punt onder je muis blijft liggen
     this.b.cx += x - x2; this.b.cz += z - z2;
     this.straks();
@@ -133,7 +150,7 @@ export class Kaart {
     const o = { signal: this.stop.signal };
     const plek = (e: PointerEvent | WheelEvent) => { const r = this.vlak.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
     this.doek.addEventListener('pointerdown', (e) => {
-      cancelAnimationFrame(this.animatie);
+      this.stopAnimatie();
       this.doek.setPointerCapture(e.pointerId);
       this.vingers.set(e.pointerId, plek(e));
     }, o);
@@ -187,10 +204,9 @@ export class Kaart {
     if (t > 0.5 !== this.schuin) { this.schuin = t > 0.5; this.o.opKantel?.(this.schuin); }
 
     const blok = this.blok, aan = !!blok && s > LAAD_VAN;
-    let vol = false;
     if (blok) {
       blok.doek.hidden = !aan;
-      if (aan) { vol = blok.teken(b, w, h, dpr, Math.min(1, (s - LAAD_VAN) / 0.6)); this.index ??= blok.ververs().catch(() => {}); }
+      if (aan) { blok.teken(b, w, h, dpr, Math.min(1, (s - LAAD_VAN) / 0.6)); this.index ??= blok.ververs().catch(() => {}); }
     }
 
     // de getekende kaart ligt als een blad papier op zeeniveau en kantelt mee
@@ -215,7 +231,7 @@ export class Kaart {
     raster();
     ctx.imageSmoothingEnabled = s < 1.5;
     ctx.imageSmoothingQuality = 'high';
-    ctx.globalAlpha = blok ? (vol ? 1 - t : 1 - t * 0.6) : 1;
+    ctx.globalAlpha = blok ? 1 - t : 1;
     ctx.setTransform(...([ox[0] - o0[0], ox[1] - o0[1], oz[0] - o0[0], oz[1] - o0[1], o0[0], o0[1]].map((v) => v * dpr) as [number, number, number, number, number, number]));
     if (ctx.globalAlpha > 0.01) for (const [x, z] of this.o.tegels) {
       if (x * 512 > x1 || z * 512 > z1 || x * 512 + 512 < x0 || z * 512 + 512 < z0) continue;

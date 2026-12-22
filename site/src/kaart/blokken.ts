@@ -135,15 +135,14 @@ export class Blokken {
     return h === undefined || h < -100 ? null : h;
   }
 
-  /** Tekent wat in beeld is en laadt de rest bij, dichtstbij eerst. Geeft terug of alles er staat. */
-  teken(b: Blik, w: number, h: number, dpr: number, zicht: number): boolean {
+  /** Tekent wat in beeld is en laadt de rest bij, dichtstbij eerst. */
+  teken(b: Blik, w: number, h: number, dpr: number, zicht: number) {
     const { gl, doek } = this;
     if (doek.width !== Math.round(w * dpr) || doek.height !== Math.round(h * dpr)) { doek.width = Math.round(w * dpr); doek.height = Math.round(h * dpr); }
     gl.viewport(0, 0, doek.width, doek.height);
     gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
-    if (!this.klaar) return false;
+    if (!this.klaar) return;
     const k = hoeken(b), wacht: [number, Tegel][] = [];
-    let alles = true;
     this.tik++;
     gl.useProgram(this.prog);
     gl.uniform4f(this.plek.hoek!, k.c, k.n, k.sp, k.cp);
@@ -152,10 +151,13 @@ export class Blokken {
     for (const t of this.tegels.values()) {
       const [mx, my] = naarScherm(b, t.x * 64 + 32, (t.y0 + t.y1) / 2, t.z * 64 + 32);
       const rx = 32 * (Math.abs(k.c) + Math.abs(k.n)) * b.s, ry = (32 * (Math.abs(k.c) + Math.abs(k.n)) * k.sp + ((t.y1 - t.y0) / 2) * k.cp) * b.s;
-      if (Math.abs(mx) - rx > w / 2 || Math.abs(my) - ry > h / 2) continue;
+      if (Math.abs(mx) - rx > w / 2 || Math.abs(my) - ry > h / 2) {
+        // net buiten beeld alvast laden, zodat draaien geen gaten toont
+        if (k.t === 1 && t.staat === 'nee' && Math.hypot(t.x * 64 + 32 - b.cx, t.z * 64 + 32 - b.cz) < Math.hypot(w / 2, h / 2 / k.sp) / b.s + 46) { t.gezien = this.tik; wacht.push([1e6 + Math.hypot(mx, my), t]); }
+        continue;
+      }
       t.gezien = this.tik;
       if (t.staat === 'nee') wacht.push([Math.hypot(mx, my), t]);
-      if (t.staat === 'nee' || t.staat === 'bezig') alles = false;
       if (!t.vao) continue;
       gl.uniform3f(this.plek.weg!, t.x * 64 - b.cx, -64 - b.cy, t.z * 64 - b.cz);
       gl.bindVertexArray(t.vao);
@@ -170,6 +172,5 @@ export class Blokken {
     // geheugen vrijgeven van wat al lang uit beeld is
     const vol = [...this.tegels.values()].filter((t) => t.vao);
     if (vol.length > MAX_TEGELS) for (const t of vol.sort((p, q) => p.gezien - q.gezien).slice(0, vol.length - MAX_TEGELS)) if (t.gezien < this.tik) { this.leeg(t); t.staat = 'nee'; }
-    return alles;
   }
 }

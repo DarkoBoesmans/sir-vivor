@@ -30,6 +30,9 @@ const kleuren = () => p.evaluate(async () => { // hoeveel verschillende kleuren 
   c.drawImage(d, 0, 0, 60, 40); const a = c.getImageData(0, 0, 60, 40).data, s = new Set(); for (let i = 0; i < a.length; i += 4) if (a[i + 3]) s.add(a[i] << 16 | a[i + 1] << 8 | a[i + 2]); return s.size; });
 assert.ok(await kleuren() > 200, 'blokken in beeld');
 voor = await plaats(); await p.click('[data-doe=draai]'); await p.waitForTimeout(600); assert.notEqual(await plaats(), voor, 'draaien');
+await p.click('[data-doe=draai]'); await p.waitForTimeout(800); for (let i = 0; i < 2; i++) await p.click('[data-doe=draai]'); await p.waitForTimeout(800); // samen vier kwartslagen
+const punt = (t) => t.match(/-?[\d.]+(?=px)/g).map(Number), [q, r] = [punt(voor), punt(await plaats())];
+assert.ok(Math.hypot(q[0] - r[0], q[1] - r[1]) < 2, `vier kwartslagen is een volle ronde: ${q} en ${r}`);
 await p.click('[data-doe=blokken]'); await p.waitForTimeout(600); assert.equal(await p.locator('.is-schuin').count(), 0, 'terug naar plat');
 await p.uncheck('.c-lagen [value=plek]'); assert.equal(await p.locator('.c-speld--plek:not([hidden])').count(), 0, 'filter');
 assert.equal(await p.locator('text=To visit').count(), 0, 'geen schatkaarten verklappen');

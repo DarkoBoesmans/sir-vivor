@@ -18,6 +18,18 @@ export function naarWereld(b: Blik, px: number, py: number): [number, number] {
   const h = hoeken(b), rx = px / b.s, rz = py / (b.s * h.sp);
   return [b.cx + rx * h.c + rz * h.n, b.cz - rx * h.n + rz * h.c];
 }
+/** De kortste weg terug: na vier kwartslagen sta je weer gewoon vooraan. */
+export const kort = (hoek: number) => hoek - Math.round((hoek + Math.PI / 4) / (2 * Math.PI)) * 2 * Math.PI;
+
+/** Hoogte van wat je in het midden van het beeld echt ziet: het eerste dat de kijklijn raakt. */
+export function geraakt(b: Blik, hoogte: (x: number, z: number) => number | null, bereik = 90): number | null {
+  const h = hoeken(b), k = h.cp / h.sp;
+  for (let y = Math.ceil(b.cy) + bereik; y >= b.cy - bereik; y -= 0.5) {
+    const rz = (y - b.cy) * k, grond = hoogte(b.cx + rz * h.n, b.cz + rz * h.c);
+    if (grond !== null && grond >= y) return y;
+  }
+  return null;
+}
 /** Zet het draaipunt op een andere hoogte zonder dat het beeld verspringt. */
 export function opHoogte(b: Blik, y: number) {
   const h = hoeken(b), rz = ((y - b.cy) * h.cp) / h.sp;
