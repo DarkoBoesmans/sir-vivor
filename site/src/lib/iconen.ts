@@ -7,6 +7,7 @@ const p: Record<string, string> = {
   portaal: 'M6 21V3h12v18M10 21V7h4v14M3 21h18',
   ruine: 'M3 21h18M5 21V9h4v12M15 21v-8h4v8M5 9V6M9 9V4M15 13v-3',
   grot: 'M3 20c0-9 4-15 9-15s9 6 9 15zM8 20c0-5 2-8 4-8s4 3 4 8',
+  mod: 'M4 8h4a2.500 2.500 0 1 1 5 0h5v4a2.500 2.500 0 1 1 0 5v4H4z',
   camera: 'M3 8h4l2-3h6l2 3h4v11H3zM12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7',
   kruis: 'M5 5l14 14M19 5 5 19',
   bed: 'M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3H9v6M6 10h.01',

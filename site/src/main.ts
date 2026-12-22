@@ -14,11 +14,12 @@ import { dagboekPagina } from './paginas/dagboek';
 import { prestatiesPagina } from './paginas/prestaties';
 import { rugzakPagina } from './paginas/rugzak';
 import { enchantenPagina } from './paginas/enchanten';
+import { modsPagina } from './paginas/mods';
 
 /** Een pagina vult de bento en geeft eventueel een opruimfunctie terug. */
 type Pagina = (blad: HTMLElement, w: Wereld, deel: string) => void | (() => void) | Promise<void | (() => void)>;
 const paginas: Record<PaginaId, Pagina> = {
-  overview: overzichtPagina, places: plekkenPagina, diary: dagboekPagina, backpack: rugzakPagina, achievements: prestatiesPagina, enchanting: enchantenPagina,
+  overview: overzichtPagina, places: plekkenPagina, diary: dagboekPagina, backpack: rugzakPagina, achievements: prestatiesPagina, enchanting: enchantenPagina, mods: modsPagina,
 };
 const VOET = '<p class="c-voet">Fan project by BloatedVirus. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p>';
 

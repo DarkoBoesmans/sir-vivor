@@ -19,6 +19,7 @@
     &[data-tab='backpack'] { --tab: #a9bf8d; }
     &[data-tab='achievements'] { --tab: #dcc95f; }
     &[data-tab='enchanting'] { --tab: #c3afd0; }
+    &[data-tab='mods'] { --tab: #d9b18c; }
     &[aria-current] { min-height: 3.1rem; background: var(--c-kraft); text-decoration: underline; text-underline-offset: 0.25em; }
     @include hover { filter: brightness(1.07); }
     &:active { filter: brightness(0.94); }
@@ -52,6 +53,7 @@
     &[data-pagina='diary'] { grid-template: 'log days' auto 'log biomes' minmax(0, 1fr) 'log travel' minmax(0, 1fr) 'voet voet' auto / minmax(0, 1.618fr) minmax(20rem, 1fr); }
     &[data-pagina='backpack'] { grid-template: 'gear pack pack kills' minmax(0, 1.4fr) 'mined crafted travel travel' minmax(0, 1fr) 'voet voet voet voet' auto / minmax(16rem, 1fr) minmax(0, 1.1fr) minmax(0, 1.1fr) minmax(15rem, 1fr); }
     &[data-pagina='achievements'] { grid-template: 'count earned next' auto 'busy earned next' minmax(0, 1fr) 'voet voet voet' auto / minmax(17rem, 1fr) minmax(0, 1.8fr) minmax(18rem, 1.1fr); }
+    &[data-pagina='mods'] { grid-template: 'setup looks speed comfort' auto 'style looks speed comfort' minmax(0, 1fr) 'under under under under' minmax(9.5rem, 0.5fr) 'voet voet voet voet' auto / minmax(16rem, 1fr) minmax(0, 1.15fr) minmax(0, 1.15fr) minmax(0, 1.15fr); }
     &[data-pagina='enchanting'] { grid-template: 'item books plan' fit-content(62%) 'own books plan' minmax(0, 1fr) 'voet voet voet' auto / minmax(15rem, 1fr) minmax(0, 1.618fr) minmax(19rem, 1.272fr); }
   }
 }
@@ -90,6 +92,6 @@
   .c-rug { display: contents; &__naam { grid-area: 1 / 1; padding-right: 6.5rem !important; padding-inline: var(--r-2); } }
   .c-status { grid-area: 1 / 1; justify-self: end; margin: 0; padding: 0 var(--r-2) 0 0; }
   .c-bento { grid-row: 2; }
-  .c-tabs { grid-row: 3; display: grid; grid-template-columns: repeat(6, auto); gap: 0; padding-bottom: env(safe-area-inset-bottom); background: var(--c-spar-diep);
+  .c-tabs { grid-row: 3; display: grid; grid-template-columns: repeat(7, auto); gap: 0; padding-bottom: env(safe-area-inset-bottom); background: var(--c-spar-diep);
     &__tab { min-height: 3.4rem; padding: 0; border-radius: 0; font-size: clamp(0.82rem, 0.3rem + 2.7vw, 1.4rem); &[aria-current] { min-height: 3.4rem; } } }
 }

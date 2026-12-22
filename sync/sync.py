@@ -14,6 +14,7 @@ import blokken  # noqa: E402
 import deelkaart  # noqa: E402
 import foto  # noqa: E402
 import kaart  # noqa: E402
+import mods  # noqa: E402
 import wereld  # noqa: E402
 from nbt import lees_bestand  # noqa: E402
 from spel import Spel, kaal  # noqa: E402
@@ -213,11 +214,12 @@ def main():
         "uitrusting": {k: item(v, spel) for k, v in speler.get("equipment", {}).items() if "id" in v},
         "stats": kort(eigen), "verslagen": top("killed", "entity"), "gedolven": top("mined", "block")[:12],
         "gemaakt": top("crafted", "item")[:12],
+        "mods": mods.lees(instantie, laad(WORTEL / "mods.json", {}), DATA),
     }
     schrijf(DATA / "wereld.json", w)
     deelkaart.maak(w, DATA, WORTEL / "site/public/share.jpg")
     schrijf(DATA / "enchantments.json", spel.enchantments())
-    print(f"{len(plek)} plekken, {len(los)} foto's zonder coördinaten, {len(tegels)} kaarttegels, {n3d} blokkentegels ({vers} vernieuwd)")
+    print(f"{len(plek)} plekken, {len(los)} foto's zonder coördinaten, {len(tegels)} kaarttegels, {n3d} blokkentegels ({vers} vernieuwd), {len(w['mods']['mods'])} mods")
 
 
 if __name__ == "__main__":

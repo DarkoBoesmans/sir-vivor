@@ -4,7 +4,7 @@ const basis = process.argv[2] ?? 'http://localhost:4175/sir-vivor/', SITE = 'htt
 const haal = async (u) => { const r = await fetch(u.replace(SITE, basis), { signal: AbortSignal.timeout(9000) }); assert.equal(r.status, 200, u); return r; };
 const titels = new Set(), teksten = new Set();
 const urls = [...(await (await haal(`${SITE}sitemap.xml`)).text()).matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
-assert.equal(urls.length, 6);
+assert.equal(urls.length, 7);
 await Promise.all(urls.map(async (u) => {
   const h = await (await haal(u)).text();
   const m = (k) => h.match(new RegExp(`(?:name|property)="${k}" content="([^"]*)"`))?.[1] ?? assert.fail(`${u}: ${k} ontbreekt`);
@@ -22,6 +22,6 @@ await Promise.all(urls.map(async (u) => {
   titels.add(titel); teksten.add(tekst);
   console.log(`${titel}\n   ${tekst}`);
 }));
-assert.equal(titels.size, 6); assert.equal(teksten.size, 6);
+assert.equal(titels.size, 7); assert.equal(teksten.size, 7);
 for (const x of ['icoon.svg', 'icon-180.png', 'icon-512.png', 'site.webmanifest']) await haal(SITE + x);
 console.log('seo in orde');

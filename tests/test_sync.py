@@ -13,6 +13,7 @@ sys.path.insert(0, str(W / "sync"))
 import blokken  # noqa: E402
 import foto  # noqa: E402
 import kaart  # noqa: E402
+import mods  # noqa: E402
 import status  # noqa: E402
 import wereld  # noqa: E402
 from model import Modellen  # noqa: E402
@@ -85,6 +86,22 @@ class Blokken(unittest.TestCase):
                 {"Y": 0, "SkyLight": licht, "block_states": {"palette": ["stone", "air", "glass", "diamond_ore"], "data": data}, "biomes": {"palette": ["minecraft:plains"]}}]}
         ruw, laag, hoog, staten = blokken.bouw({(i, j): chunk() for i in range(6) for j in range(6)}, self.m)
         self.assertEqual((laag, hoog, staten), (15, 16, ["stone"]))
+
+
+class Mods(unittest.TestCase):
+    def test_lijst_en_nieuwe_mod(self):
+        inst, uitleg = pathlib.Path(CFG["instantie"]), json.loads((W / "mods.json").read_text())
+        with tempfile.TemporaryDirectory() as t:
+            m = mods.lees(inst, uitleg, pathlib.Path(t))
+            self.assertEqual(len(m["mods"]), len(list((inst / "minecraft/mods").glob("*.jar"))))
+            self.assertTrue(all(x["naam"] and x["versie"] and x["wat"] and x["groep"] in mods.GROEPEN for x in m["mods"]))
+            self.assertTrue(all(x["link"] == "" or x["link"].startswith("https://") for x in m["mods"]))
+            kaal = {x["id"]: x for x in mods.lees(inst, {}, pathlib.Path(t))["mods"]}  # zonder eigen uitleg
+            self.assertTrue(kaal["sodium"]["wat"].startswith("Sodium is"))
+
+    def test_naam(self):
+        self.assertEqual(mods._naam("file/Faithful-32x-26.4.zip")[0], "Faithful")
+        self.assertEqual(mods._naam("ComplementaryReimagined_r5.10.1.zip"), ("ComplementaryReimagined", "5.10.1"))
 
 
 class Prestaties(unittest.TestCase):

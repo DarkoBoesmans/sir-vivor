@@ -1,7 +1,7 @@
 /** Echte adressen per pagina, zodat elke pagina een eigen titel en deelkaart heeft. */
 export const WORTEL = '/sir-vivor/';
 export const SITE = `https://darkoboesmans.github.io${WORTEL}`;
-export const NAMEN = { overview: 'Overview', places: 'Places', diary: 'Diary', backpack: 'Backpack', achievements: 'Achievements', enchanting: 'Enchanting' };
+export const NAMEN = { overview: 'Overview', places: 'Places', diary: 'Diary', backpack: 'Backpack', achievements: 'Achievements', enchanting: 'Enchanting', mods: 'Mods' };
 export type PaginaId = keyof typeof NAMEN;
 
 export const pad = (p: PaginaId) => (p === 'overview' ? '' : `${p}/`);

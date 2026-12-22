@@ -10,10 +10,15 @@
 .c-zegel { display: grid; flex: none; place-items: center; width: 3.1rem; height: 3.1rem; background: var(--c-kraft); border: 2px solid var(--c-inkt); border-radius: 4px;
   img { width: 32px; height: 32px; image-rendering: pixelated; }
   .c-icoon { color: var(--c-inkt); }
+  &--mod { overflow: hidden; background: var(--c-foto); img { width: 100%; height: 100%; object-fit: contain; image-rendering: auto; } }
   &--goal { border-radius: 50%; }
   &--challenge { background: var(--c-oranje); border-radius: 50% 4px; }
   &--open { background: transparent; border-style: dashed; } }
 .c-groepen > div { display: grid; grid-template-columns: 1fr auto; padding: 0.3rem 0; dd { font-weight: 700; } dd:last-child { grid-column: 1 / -1; } }
 .c-tegel--kaft .c-voortgang { background: #55705f; i { background: var(--c-oranje); } }
+.c-opzet { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--r-2); > div:nth-child(3) { grid-column: 1 / -1; } }
+.c-opzet > div { padding: 0.3rem 0; dt { font-size: var(--t-klein); } dd { font-weight: 700; line-height: 1.3; } }
+.c-bron { color: var(--c-inkt-zacht); }
+.c-eigen { width: fit-content; padding: 0 0.5rem; background: var(--c-oranje); color: var(--c-inkt); font: 400 1.1rem/1.4 var(--f-hand); rotate: -1deg; }
 .c-laatste li { display: flex; align-items: center; gap: 0.7rem; padding: 0.2rem 0; font: 400 1.25rem/1.15 var(--f-hand); .c-zegel { width: 2.6rem; height: 2.6rem; } }
 .c-voorblad li { padding: 0.2rem 0; }

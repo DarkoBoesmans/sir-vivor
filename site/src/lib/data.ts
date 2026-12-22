@@ -8,7 +8,12 @@ export interface Gebeurtenis { soort: 'prestatie' | 'biome' | 'plek'; tijd: stri
 export interface Prestatie { id: string; groep: string; titel: string; uitleg: string; soort: 'task' | 'goal' | 'challenge'; icoon: string; tijd?: string; stap?: [number, number] }
 export interface Item { id: string; naam: string; aantal: number; schade?: number; ench?: Record<string, number>; werk?: number; inhoud?: Item[]; vak?: number }
 export interface Telling { naam: string; aantal: number }
+/** Iets wat aan staat: een mod, resource pack of shader. */
+export interface Pakje { naam: string; versie: string; wat: string; icoon: string }
+export interface Mod extends Pakje { id: string; door: string; groep: 'speed' | 'looks' | 'comfort' | 'under'; eigen: boolean; link: string }
+export interface Mods { lader: string; pack: { naam: string; versie: string } | null; mods: Mod[]; packs: Pakje[]; shader: Pakje | null }
 export interface Wereld {
+  mods: Mods;
   naam: string; versie: string; hardcore: boolean; dood: boolean; dagen: number; gespeeld: number; bijgewerkt: string;
   speler: { x: number; y: number; z: number; dim: string; leven: number; honger: number; level: number };
   bed: { x: number; z: number; dim: string } | null; start: { x: number; z: number };

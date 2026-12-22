@@ -16,6 +16,7 @@ const inhoud = (w: Wereld, p: PaginaId) => ({
   backpack: lijst(w.rugzak.map((i) => `${i.aantal}× ${veilig(i.naam)}`)),
   achievements: lijst(behaald(w).map((a) => `${veilig(a.titel)}: ${veilig(a.uitleg)}`)),
   enchanting: '',
+  mods: lijst(w.mods.mods.map((m) => `${veilig(m.naam)}: ${veilig(m.wat)}`)),
 })[p];
 
 /** Maakt van de ene index.html een echte pagina per tab, plus de sitemap. */
