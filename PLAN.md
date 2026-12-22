@@ -8,7 +8,7 @@ BloatedVirus: play, take a screenshot with coordinates visible, and check the si
 - **Goal**: a scrapbook that grows with what is discovered. No spoilers, never the seed.
 - **Source**: the save itself, read-only. No Payload or database.
 - **Discovered**: a screenshot with coordinates (pin), or terrain near the travelled route.
-- **Treasure maps** seen in the backpack are "to visit".
+- **Treasure maps** are never revealed. A pin appears once the player has been there.
 - **Layout**: a full-viewport bento (100vw by 100vh). Only tiles scroll. Phones stack the tiles inside the same viewport.
 - **Style**: handwriting is what the adventurer notes, typed text is fact from the game.
 - **Language**: English. Code comments are Dutch.

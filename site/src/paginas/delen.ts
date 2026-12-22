@@ -1,5 +1,5 @@
 import { link, type PaginaId } from '../lib/adres';
-import { openKaarten, type Gebeurtenis, type Item, type Plek, type Telling, type Wereld } from '../lib/data';
+import { type Gebeurtenis, type Item, type Plek, type Telling, type Wereld } from '../lib/data';
 import { icoon } from '../lib/iconen';
 import { afstand, datum, foto, getal, turf, uur, veilig } from '../lib/tekst';
 
@@ -31,12 +31,6 @@ export const plekDetail = (p: Plek, w: Wereld, opKaart: boolean) => `${polaroid(
   <p class="c-getypt">${p.naam !== p.type ? `${veilig(p.type)}. ` : ''}Found ${datum(p.fotos[0]!.tijd)} at ${uur(p.fotos[0]!.tijd)}${p.basis || p.dim !== 'overworld' ? '' : `, ${vanBasis(w, p)}`}.</p>
   ${coordinaten(p)}<div class="c-rij">${opKaart && p.dim === 'overworld' ? `<a class="c-knop" href="${veilig(link('overview', p.id))}">Show on map</a>` : ''}${kopieerknop(p)}</div>
   ${p.fotos.length > 1 ? `<div class="c-fotorij">${p.fotos.slice(0, -1).map((_, i) => polaroid(p, i + 1)).join('')}</div>` : ''}`;
-
-export const schatten = (w: Wereld) => {
-  const open = openKaarten(w);
-  return open.length ? `<ul class="c-schatten">${open.map((k) => `<li><a href="${veilig(link('overview', k.id))}">${veilig(k.naam)}</a><span class="c-getypt">${k.x} / ${k.z}, ${vanBasis(w, k)}</span></li>`).join('')}</ul>`
-    : leeg('No open treasure maps. Pick one up and carry it: the destination shows up here.');
-};
 
 const zin = (g: Gebeurtenis) => ({
   prestatie: `<strong>${veilig(g.titel)}</strong><span class="c-getypt">${veilig(g.uitleg ?? '')}</span>`,

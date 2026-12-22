@@ -10,11 +10,12 @@ mkdirSync(uit, { recursive: true });
 
 const data = {
   echt: (w) => w,
-  leeg: (w) => ({ ...w, plekken: [], losseFotos: [], schatkaarten: [], tegels: [], dagboek: [], biomen: [], rugzak: [], prestaties: [], prestatieGroepen: w.prestatieGroepen.map((g) => ({ ...g, klaar: 0 })), uitrusting: {}, stats: {}, verslagen: [], gedolven: [], gemaakt: [], bed: null, dagen: 0 }),
+  leeg: (w) => ({ ...w, plekken: [], losseFotos: [], gevonden: [], tegels: [], dagboek: [], biomen: [], rugzak: [], prestaties: [], prestatieGroepen: w.prestatieGroepen.map((g) => ({ ...g, klaar: 0 })), uitrusting: {}, stats: {}, verslagen: [], gedolven: [], gemaakt: [], bed: null, dagen: 0 }),
   extreem: (w) => ({ ...w, dagen: 12843, dood: true, speler: { ...w.speler, leven: 0.5, level: 1284 },
     plekken: Array.from({ length: 60 }, (_, i) => ({ ...w.plekken[i % w.plekken.length], id: `x-${i}`, basis: i === 7, x: -29999984 + i * 900, z: 29999984,
       naam: i % 3 ? 'Jo' : 'The old mangrove lighthouse Aleksandra Wiśniewska-Kowalczyk and I built after the third raid', notitie: i % 2 ? '' : 'Bring at least two stacks of torches, the cave under the lighthouse goes all the way down to bedrock.' })),
     verslagen: Array.from({ length: 70 }, (_, i) => ({ naam: i % 2 ? 'Zombified Piglin' : 'Bat', aantal: 10 ** (i % 7) })),
+    gevonden: [{ id: 'k', naam: 'Cherry Grove Camp', x: 900, z: 900 }],
     prestaties: Array.from({ length: 127 }, (_, i) => ({ ...w.prestaties[i % w.prestaties.length], titel: 'Who is the Pillager Now, and Other Remarkably Long Titles', ...(i % 2 ? { tijd: w.bijgewerkt } : { stap: [i, 1284] }) })),
     rugzak: Array.from({ length: 36 }, (_, i) => ({ id: 'iron_sword', naam: 'Waxed Lightly Weathered Cut Copper Stairs', aantal: 64, vak: i })) }),
 };
@@ -26,6 +27,7 @@ await Promise.all(proef.map(async ([soort, w, h]) => {
   const p = await b.newPage({ viewport: { width: w, height: h }, reducedMotion: 'reduce' });
   p.setDefaultTimeout(9000);
   await p.route('**/data/wereld.json', async (r) => { const a = await r.fetch(); await r.fulfill({ response: a, json: data[soort](await a.json()) }); });
+  await p.route('**/status/status.json', (r) => r.fulfill({ json: { online: soort !== 'leeg', since: new Date(Date.now() - 36e5).toISOString(), seen: new Date().toISOString() } }));
   p.on('console', (m) => m.type() === 'error' && meld(soort, w, 'CONSOLE', m.text()));
   p.on('pageerror', (e) => meld(soort, w, 'FOUT', e.message));
   for (const pag of ['overview', 'places', 'diary', 'backpack', 'achievements', 'enchanting']) {
@@ -40,6 +42,7 @@ await Promise.all(proef.map(async ([soort, w, h]) => {
       if (d.scrollWidth > innerWidth || d.scrollHeight > innerHeight) uit.push(`pagina ${d.scrollWidth}×${d.scrollHeight}`);
       const r = document.body.getBoundingClientRect();
       if (Math.round(r.width) !== innerWidth || Math.round(r.height) !== innerHeight) uit.push(`body ${r.width}×${r.height}`);
+      if (Math.round(m.getBoundingClientRect().width) !== innerWidth) uit.push('bento vult de breedte niet');
       if (m.scrollWidth > m.clientWidth) uit.push(`bento te breed: ${m.scrollWidth} > ${m.clientWidth}`);
       if (innerWidth >= 992 && innerHeight >= 608) {
         if (m.scrollHeight > m.clientHeight) uit.push(`bento te hoog: ${m.scrollHeight} > ${m.clientHeight}`);

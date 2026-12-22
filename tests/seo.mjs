@@ -17,7 +17,7 @@ await Promise.all(urls.map(async (u) => {
   const b = Buffer.from(await (await haal(m('og:image'))).arrayBuffer());
   assert.ok(b.length < 300_000, 'WhatsApp wil minder dan 300 KB');
   let i = 2; while (b[i + 1] < 0xc0 || b[i + 1] > 0xc2) i += 2 + b.readUInt16BE(i + 2);
-  assert.deepEqual([b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)], [1200, 630]);
+  assert.deepEqual([b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)], [2400, 1260]);
   assert.equal(JSON.parse(h.match(/ld\+json">(.*?)<\/script>/)[1])['@graph'][1].url, u);
   titels.add(titel); teksten.add(tekst);
   console.log(`${titel}\n   ${tekst}`);

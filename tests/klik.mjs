@@ -21,7 +21,8 @@ await p.mouse.move(v.x + 60, v.y + 300); await p.mouse.down(); await p.mouse.mov
 assert.notEqual(await plaats(), voor, 'slepen');
 await p.fill('[name=x]', '1694'); await p.fill('[name=z]', '2344'); await p.click('.c-ganaar button'); await p.waitForTimeout(600);
 assert.ok(await p.locator('.c-kaart__muis').count());
-await p.uncheck('.c-lagen [value=schat]'); assert.equal(await p.locator('.c-speld--schat:not([hidden])').count(), 0, 'filter');
+await p.uncheck('.c-lagen [value=plek]'); assert.equal(await p.locator('.c-speld--plek:not([hidden])').count(), 0, 'filter');
+assert.equal(await p.locator('text=To visit').count(), 0, 'geen schatkaarten verklappen');
 await p.click('[data-vak=place] .c-foto'); assert.ok(await p.locator('dialog[open] img').count()); await p.keyboard.press('Escape'); assert.equal(await p.locator('dialog[open]').count(), 0);
 await p.click('[data-tab=places]'); await p.waitForSelector('[data-pagina=places] .c-plek');
 const naam = await p.textContent('.c-plek >> nth=2 >> .c-plek__naam'); await p.click('.c-plek >> nth=2');

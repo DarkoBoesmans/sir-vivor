@@ -39,7 +39,7 @@ export class Kaart {
 
   weg() { this.stop.abort(); this.kijker.disconnect(); cancelAnimationFrame(this.gepland); cancelAnimationFrame(this.animatie); }
 
-  /** Toon het hele ontdekte gebied, op vraag ook met de verre schatkaarten. */
+  /** Toon het hele ontdekte gebied, op vraag ook met de spelden erbuiten. */
   alles(zacht = true, metSpelden = zacht) {
     const t = this.o.tegels, extra = metSpelden ? this.o.spelden : [];
     if (!t.length && !extra.length) return this.teken();

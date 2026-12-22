@@ -2,7 +2,8 @@ import { WORTEL } from './adres';
 
 export interface Foto { naam: string; tijd: string; notitie: string }
 export interface Plek { id: string; naam: string; soort: string; type: string; biome: string; dim: string; notitie: string; basis: boolean; x: number; y: number; z: number; fotos: Foto[] }
-export interface Schatkaart { id: string; soort: string; naam: string; x: number; z: number }
+/** Bestemming van een schatkaart, pas zichtbaar als de speler er geweest is. */
+export interface Vondst { id: string; naam: string; x: number; z: number }
 export interface Gebeurtenis { soort: 'prestatie' | 'biome' | 'plek'; tijd: string; titel: string; uitleg?: string; plek?: string }
 export interface Prestatie { id: string; groep: string; titel: string; uitleg: string; soort: 'task' | 'goal' | 'challenge'; icoon: string; tijd?: string; stap?: [number, number] }
 export interface Item { id: string; naam: string; aantal: number; schade?: number; ench?: Record<string, number>; werk?: number; inhoud?: Item[]; vak?: number }
@@ -11,7 +12,7 @@ export interface Wereld {
   naam: string; versie: string; hardcore: boolean; dood: boolean; dagen: number; gespeeld: number; bijgewerkt: string;
   speler: { x: number; y: number; z: number; dim: string; leven: number; honger: number; level: number };
   bed: { x: number; z: number; dim: string } | null; start: { x: number; z: number };
-  plekken: Plek[]; losseFotos: Foto[]; schatkaarten: Schatkaart[]; tegels: [number, number][];
+  plekken: Plek[]; losseFotos: Foto[]; gevonden: Vondst[]; tegels: [number, number][];
   prestaties: Prestatie[]; prestatieGroepen: { naam: string; klaar: number; van: number }[];
   dagboek: Gebeurtenis[]; biomen: string[]; biomenTotaal: number; rugzak: Item[]; uitrusting: Record<string, Item>;
   stats: Record<string, number>; verslagen: Telling[]; gedolven: Telling[]; gemaakt: Telling[];
@@ -24,7 +25,3 @@ export async function haal<T>(naam: string): Promise<T> {
   if (!r.ok) throw new Error(`${naam}.json returned ${r.status}`);
   return r.json() as Promise<T>;
 }
-
-/** Een schatkaart is "gevonden" zodra er binnen 150 blokken een plek met foto is. */
-export const openKaarten = (w: Wereld) =>
-  w.schatkaarten.filter((k) => !w.plekken.some((p) => p.dim === 'overworld' && Math.hypot(p.x - k.x, p.z - k.z) < 150));

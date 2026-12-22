@@ -57,6 +57,19 @@ def bezocht(c):
     return c.get("InhabitedTime", 0) > 0 and af(c)
 
 
+def geweest(regios, x, z, straal=4):
+    """Was de speler echt ter plaatse? Dan zijn ook alle chunks rondom actief geweest."""
+    for dz in (-straal, 0, straal):
+        for dx in (-straal, 0, straal):
+            cx, cz = (x >> 4) + dx, (z >> 4) + dz
+            if not (pad := regios.get((cx >> 5, cz >> 5))):
+                return False
+            with np.load(pad) as d:
+                if not d["was_hier"][cz & 31, cx & 31]:
+                    return False
+    return True
+
+
 def lees_regio(pad, spel):
     """Bovenaanzicht van één regio (512 × 512 blokken) en welke chunks bezocht zijn."""
     was_hier = np.zeros((32, 32), bool)

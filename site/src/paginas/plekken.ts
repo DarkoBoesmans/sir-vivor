@@ -1,6 +1,6 @@
 import type { Wereld } from '../lib/data';
 import { foto, getal, uur, veilig } from '../lib/tekst';
-import { leeg, plekDetail, schatten, tegel } from './delen';
+import { leeg, plekDetail, tegel } from './delen';
 
 let gekozen = '';
 export function plekkenPagina(blad: HTMLElement, w: Wereld) {
@@ -9,7 +9,6 @@ export function plekkenPagina(blad: HTMLElement, w: Wereld) {
   blad.innerHTML = `<section class="c-tegel c-tegel--los" style="--vak:wall" data-vak="wall" aria-label="All places"><div class="c-tegel__in"><div class="c-muur">${lijst.map((p) => `<button class="c-plek${p.basis ? ' c-plek--groot' : ''}" type="button" data-plek="${veilig(p.id)}" aria-pressed="false">
       <img src="${foto(p.fotos.at(-1)!.naam, !p.basis)}" alt="" loading="lazy" width="720" height="405"><span class="c-plek__naam">${veilig(p.naam)}</span><span class="c-plek__xyz">${p.x} / ${p.z}</span></button>`).join('')}${los.join('')}</div>${lijst.length + los.length ? '' : leeg('No places yet. Take a screenshot in the game with your coordinates visible.')}</div></section>`
     + tegel('detail', '', '', 'ruit')
-    + tegel('quests', 'To visit', schatten(w), 'lijn')
     + tegel('naming', `${getal(w.plekken.length)} ${w.plekken.length === 1 ? 'place' : 'places'} found`, '<p class="c-getypt">Name a place or write a note in <a href="https://github.com/DarkoBoesmans/sir-vivor/edit/main/logbook.json">the logbook on GitHub</a>.</p>', 'kaft');
   const vak = blad.querySelector<HTMLElement>('[data-vak=detail]')!;
   vak.setAttribute('aria-live', 'polite');

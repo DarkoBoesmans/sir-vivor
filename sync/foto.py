@@ -87,9 +87,9 @@ def lees_coordinaten(beeld: Image.Image, fonts):
 
 def bewaar(beeld, doel, naam):
     doel.mkdir(parents=True, exist_ok=True)
-    for breed, achter in ((1920, ""), (720, "-klein")):
+    for breed, achter in ((2560, ""), (960, "-klein")):
         pad = doel / f"{naam}{achter}.webp"
         if not pad.exists():
             k = beeld.convert("RGB")
             k.thumbnail((breed, breed))
-            k.save(pad, quality=80)
+            k.save(pad, quality=84)

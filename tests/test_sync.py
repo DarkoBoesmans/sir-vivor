@@ -1,7 +1,9 @@
 import json
 import pathlib
 import sys
+import tempfile
 import unittest
+from datetime import datetime, timezone
 
 import numpy as np
 from PIL import Image
@@ -10,6 +12,7 @@ W = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(W / "sync"))
 import foto  # noqa: E402
 import kaart  # noqa: E402
+import status  # noqa: E402
 import wereld  # noqa: E402
 from spel import Spel  # noqa: E402
 
@@ -31,6 +34,30 @@ class Hud(unittest.TestCase):
     def test_beeld_zonder_hud(self):
         glyphs = foto.sjablonen(np.zeros((128, 128, 4), np.uint8) + 255)
         self.assertIsNone(foto.lees_coordinaten(Image.new("RGB", (1920, 1080), "white"), [glyphs]))
+
+
+class Status(unittest.TestCase):
+    def test_stuurt_enkel_bij_wijziging_of_na_tien_minuten(self):
+        t = lambda m: datetime(2026, 12, 22, 20, m, tzinfo=timezone.utc)  # noqa: E731
+        aan = status.volgende(None, True, t(0), t(0))
+        self.assertTrue(aan["online"])
+        self.assertIsNone(status.volgende(aan, True, t(5), t(0)))
+        self.assertEqual(status.volgende(aan, True, t(11), t(9))["since"], aan["since"])
+        uit = status.volgende(aan, False, t(12), t(12))
+        self.assertFalse(uit["online"])
+        self.assertIsNone(status.volgende(uit, False, t(59), t(59)))
+
+
+class Geweest(unittest.TestCase):
+    def test_schat_pas_zichtbaar_als_je_er_was(self):
+        with tempfile.TemporaryDirectory() as m:
+            was = np.zeros((32, 32), bool)
+            was[10:21, 10:21] = True
+            np.savez(f"{m}/r.npz", was_hier=was)
+            r = {(0, 0): f"{m}/r.npz"}
+            self.assertTrue(wereld.geweest(r, 15 * 16, 15 * 16))
+            self.assertFalse(wereld.geweest(r, 20 * 16, 15 * 16))  # enkel in de buurt
+            self.assertFalse(wereld.geweest(r, 5000, 5000))
 
 
 class Prestaties(unittest.TestCase):

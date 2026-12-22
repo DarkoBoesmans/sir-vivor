@@ -17,6 +17,11 @@ const p: Record<string, string> = {
 };
 export const icoon = (naam: string) => `<svg class="c-icoon" viewBox="0 0 24 24" aria-hidden="true"><path d="${p[naam] ?? p.camera}"/></svg>`;
 export function icoonVoor(soort: string): string {
+  // namen van schatkaarten: "Cherry Grove Camp", "Woodland Mansion"
+  if (/ Camp$/.test(soort)) return 'kamp';
+  if (/ Village$/.test(soort)) return 'dorp';
+  if (/Trial/.test(soort)) return 'grot';
+  if (/Buried Treasure/.test(soort)) return 'kruis';
   if (soort.startsWith('village')) return 'dorp';
   if (soort.startsWith('shipwreck')) return 'schip';
   if (soort.startsWith('abandoned_camp')) return 'kamp';

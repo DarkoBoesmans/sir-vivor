@@ -3,6 +3,7 @@
 Toont nooit de gevonden waarde zelf."""
 import json
 import pathlib
+import re
 import subprocess
 import sys
 
@@ -39,7 +40,15 @@ def main():
 
     git = subprocess.run(["git", "-C", str(W), "ls-files", "-co", "--exclude-standard"], capture_output=True, text=True, check=True)
     paden = [W / p for p in git.stdout.splitlines()] + [p for p in (W / "site/dist").rglob("*") if p.is_file()]
-    lekken = {(str(p.relative_to(W)), n) for p in paden if p.is_file() for g, n in geheim.items() if g in p.read_bytes()}
+    inhoud = {p: p.read_bytes() for p in paden if p.is_file()}
+    lekken = {(str(p.relative_to(W)), n) for p, b in inhoud.items() for g, n in geheim.items() if g in b}
+    # schatkaarten waar de speler nog niet was, mogen nergens met coördinaten staan
+    bekend = {k["id"] for k in json.loads((W / "site/public/data/wereld.json").read_text())["gevonden"]}
+    kaarten = W / "maps.local.json"
+    for k in json.loads(kaarten.read_text()) if kaarten.exists() else []:
+        if k["id"] not in bekend:
+            patroon = re.compile(rf"(?<![\d-]){k['x']}\D{{1,14}}{k['z']}(?!\d)".encode())
+            lekken |= {(str(p.relative_to(W)), "schatkaart") for p, b in inhoud.items() if p.suffix not in (".webp", ".jpg", ".png") and patroon.search(b)}
     for pad, naam in sorted(lekken):
         print(f"LEK: {naam} in {pad}")
     if lekken:

@@ -15,8 +15,8 @@ if [[ "$(cat .cache/gepubliceerd 2>/dev/null)" == "$merk" ]]; then echo "Niets n
 (cd site && npm run -s build >/dev/null)
 python3 sync/controle.py
 
-git add logbook.json maps.json
-git diff --cached --quiet -- logbook.json maps.json || git commit -qm "Update logbook" -- logbook.json maps.json
+git add logbook.json
+git diff --cached --quiet -- logbook.json || git commit -qm "Update logbook" -- logbook.json
 git push -q origin main
 
 # gh-pages is telkens één verse commit, zodat foto's de geschiedenis niet opblazen

@@ -6,6 +6,7 @@ import './styles/main.scss';
 import { haal, type Wereld } from './lib/data';
 import { NAMEN, WORTEL, lees, link, tabs, type PaginaId } from './lib/adres';
 import { meta } from './lib/seo';
+import { haalStatus, toonStatus } from './lib/status';
 import { veilig } from './lib/tekst';
 import { overzichtPagina } from './paginas/overzicht';
 import { plekkenPagina } from './paginas/plekken';
@@ -50,6 +51,7 @@ async function toon(eerste = false) {
     kop.textContent = p === 'overview' ? wereld.naam : NAMEN[p];
     opruimen = await paginas[p](blad, wereld, deel);
     blad.insertAdjacentHTML('beforeend', VOET);
+    toonStatus();
   };
   balk.innerHTML = tabs(p);
   document.title = meta(wereld, p).titel;
@@ -102,6 +104,9 @@ try {
   await toon(true);
   addEventListener('popstate', () => void toon());
   setInterval(() => void ververs(), 180_000);
+  void haalStatus();
+  setInterval(() => void haalStatus(), 60_000);
+  document.addEventListener('visibilitychange', () => void haalStatus());
 } catch (fout) {
   console.error(fout);
   blad.innerHTML = '<section class="c-tegel"><h2 class="c-titel">The scrapbook will not open</h2><p class="c-notitie">The world data could not be loaded. Check your connection and reload the page.</p></section>';

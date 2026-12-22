@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Leest de wereld (alleen-lezen) en schrijft de data voor de site."""
 import json
+import math
 import pathlib
 import sys
 from concurrent.futures import ProcessPoolExecutor
@@ -20,7 +21,7 @@ WORTEL = pathlib.Path(__file__).resolve().parent.parent
 DATA = WORTEL / "site/public/data"
 CACHE = WORTEL / ".cache"
 LOGBOEK = WORTEL / "logbook.json"
-KAARTEN = WORTEL / "maps.json"
+KAARTEN = WORTEL / "maps.local.json"  # blijft op deze pc: verklapt plekken
 
 
 def laad(pad, anders):
@@ -67,8 +68,9 @@ def item(i, spel):
     return uit
 
 
-def schatkaarten(speler, spel):
-    """Kaarten met een kruisje. Eens gezien blijven ze bewaard, ook als ze in een kist liggen."""
+def schatkaarten(speler, spel, regios, plek):
+    """Onthoudt schatkaarten op deze pc, maar geeft enkel terug waar de speler echt geweest is.
+    Is er al een foto van die plek, dan staat ze al op de kaart."""
     bekend = {k["id"]: k for k in laad(KAARTEN, [])}
     for i in in_rugzak(speler.get("Inventory", []) + speler.get("EnderItems", [])):
         for d in i.get("components", {}).get("minecraft:map_decorations", {}).values():
@@ -76,7 +78,9 @@ def schatkaarten(speler, spel):
             bekend[id_] = {"id": id_, "type": kaal(d["type"]), "name": item(i, spel)["naam"],
                            "x": int(d["x"]), "z": int(d["z"])}
     schrijf(KAARTEN, list(bekend.values()))
-    return [{"id": k["id"], "soort": k["type"], "naam": k["name"], "x": k["x"], "z": k["z"]} for k in bekend.values()]
+    return [{"id": k["id"], "naam": k["name"].removesuffix(" Map"), "x": k["x"], "z": k["z"]} for k in bekend.values()
+            if wereld.geweest(regios, k["x"], k["z"])
+            and not any(p["dim"] == "overworld" and math.hypot(p["x"] - k["x"], p["z"] - k["z"]) < 150 for p in plek)]
 
 
 def plekken(shots, dims, spel, logboek, fonts):
@@ -198,7 +202,7 @@ def main():
                    "honger": speler["foodLevel"], "level": speler["XpLevel"]},
         "bed": {"x": int(bed["pos"][0]), "z": int(bed["pos"][2]), "dim": kaal(bed["dimension"])} if bed else None,
         "start": {"x": start[0], "z": start[2]},
-        "plekken": plek, "losseFotos": los, "schatkaarten": schatkaarten(speler, spel), "tegels": tegels,
+        "plekken": plek, "losseFotos": los, "gevonden": schatkaarten(speler, spel, regios, plek), "tegels": tegels,
         "prestaties": behaald, "prestatieGroepen": groepen,
         "dagboek": dagboek(prestaties, plek, spel),
         "biomen": [spel.naam("biome", b) for b in biomen], "biomenTotaal": spel.aantal_biomen(),

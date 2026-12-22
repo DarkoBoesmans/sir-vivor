@@ -13,4 +13,3 @@
   @include beweging { transition: scale 130ms var(--uit); }
   @include hover { scale: 1.015; }
   &:active { scale: 0.985; } }
-.c-schatten li { display: grid; padding: 0.3rem 0; a { width: fit-content; min-height: 1.75rem; color: var(--c-tulp); font: 400 1.35rem/1.3 var(--f-hand); } }

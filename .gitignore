@@ -6,3 +6,4 @@ config.local.json
 # gegenereerd uit de wereld; staat enkel op de gh-pages-branch
 site/public/data/
 site/public/share.jpg
+maps.local.json
