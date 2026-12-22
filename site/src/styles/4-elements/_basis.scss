@@ -1,5 +1,6 @@
-html { -webkit-tap-highlight-color: transparent; scrollbar-color: var(--c-kraft-diep) var(--c-spar); }
-body { min-height: 100svh; background: var(--c-spar); color: var(--c-inkt); font: 400 var(--t-basis)/1.6 var(--f-getypt); }
+html { -webkit-tap-highlight-color: transparent; scrollbar-color: var(--c-kraft-diep) transparent; scrollbar-width: thin; }
+::selection { background: var(--c-oranje); color: var(--c-inkt); }
+body { display: grid; grid-template: auto minmax(0, 1fr) / minmax(0, 1fr); width: 100vw; height: 100dvh; overflow: hidden; background: var(--c-spar); color: var(--c-inkt); font: 400 var(--t-basis)/1.5 var(--f-getypt); }
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 a:hover { text-decoration-thickness: 2px; }
 button, a, input, select, label { touch-action: manipulation; }

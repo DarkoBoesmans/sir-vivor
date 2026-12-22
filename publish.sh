@@ -15,8 +15,8 @@ if [[ "$(cat .cache/gepubliceerd 2>/dev/null)" == "$merk" ]]; then echo "Niets n
 (cd site && npm run -s build >/dev/null)
 python3 sync/controle.py
 
-git add logboek.json kaarten.json
-git diff --cached --quiet -- logboek.json kaarten.json || git commit -qm "Logboek bijgewerkt" -- logboek.json kaarten.json
+git add logbook.json maps.json
+git diff --cached --quiet -- logbook.json maps.json || git commit -qm "Update logbook" -- logbook.json maps.json
 git push -q origin main
 
 # gh-pages is telkens één verse commit, zodat foto's de geschiedenis niet opblazen
@@ -28,7 +28,7 @@ cp -r site/dist/. "$tijdelijk/"
 touch "$tijdelijk/.nojekyll"
 git -C "$tijdelijk" init -q -b gh-pages
 git -C "$tijdelijk" add -A
-git -C "$tijdelijk" -c user.name="$naam" -c user.email="$mail" commit -qm "Site $(date +%F\ %R)"
+git -C "$tijdelijk" -c user.name="$naam" -c user.email="$mail" commit -qm "Publish $(date +%F\ %R)"
 git -C "$tijdelijk" -c credential.helper='!gh auth git-credential' push -qf "$oorsprong" gh-pages
 echo "$merk" > .cache/gepubliceerd
 echo "Online gezet"

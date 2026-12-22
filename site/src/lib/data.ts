@@ -1,5 +1,5 @@
 export interface Foto { naam: string; tijd: string; notitie: string }
-export interface Plek { id: string; naam: string; soort: string; type: string; biome: string; dim: string; notitie: string; x: number; y: number; z: number; fotos: Foto[] }
+export interface Plek { id: string; naam: string; soort: string; type: string; biome: string; dim: string; notitie: string; basis: boolean; x: number; y: number; z: number; fotos: Foto[] }
 export interface Schatkaart { id: string; soort: string; naam: string; x: number; z: number }
 export interface Gebeurtenis { soort: 'prestatie' | 'biome' | 'plek'; tijd: string; titel: string; uitleg?: string; plek?: string }
 export interface Item { id: string; naam: string; aantal: number; schade?: number; ench?: Record<string, number>; werk?: number; inhoud?: Item[]; vak?: number }
@@ -17,7 +17,7 @@ export interface Enchantments { regels: Record<string, Regel>; items: { id: stri
 
 export async function haal<T>(naam: string): Promise<T> {
   const r = await fetch(`data/${naam}.json`, { cache: 'no-cache' });
-  if (!r.ok) throw new Error(`${naam}.json gaf ${r.status}`);
+  if (!r.ok) throw new Error(`${naam}.json returned ${r.status}`);
   return r.json() as Promise<T>;
 }
 

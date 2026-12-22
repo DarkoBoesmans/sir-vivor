@@ -1,0 +1,42 @@
+{
+ "places": {
+  "shipwreck-126-107": {
+   "name": "",
+   "note": ""
+  },
+  "abandoned_camp_flower_forest-155-158": {
+   "name": "",
+   "note": ""
+  },
+  "village_plains-109-146": {
+   "name": "",
+   "note": ""
+  },
+  "village_taiga-35-103": {
+   "name": "",
+   "note": ""
+  },
+  "village_plains-18-45": {
+   "name": "",
+   "note": ""
+  },
+  "ruined_portal-6-51": {
+   "name": "",
+   "note": ""
+  },
+  "ruined_portal-6-17": {
+   "name": "",
+   "note": ""
+  },
+  "spot-0-2": {
+   "name": "Current base",
+   "note": "",
+   "base": true
+  },
+  "spot-0-0": {
+   "name": "",
+   "note": ""
+  }
+ },
+ "photos": {}
+}

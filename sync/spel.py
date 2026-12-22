@@ -33,7 +33,6 @@ class Spel:
         self.zip = zipfile.ZipFile(prism / f"libraries/com/mojang/minecraft/{versie}/minecraft-{versie}-client.jar")
         self.namen = set(self.zip.namelist())
         self.en = self.json("assets/minecraft/lang/en_us.json")
-        self.nl = self._nederlands(prism)
         self._kleur = {}
         self._gras = self._beeld("assets/minecraft/textures/colormap/grass.png")
         self._blad = self._beeld("assets/minecraft/textures/colormap/foliage.png")
@@ -45,24 +44,14 @@ class Spel:
     def _beeld(self, pad, modus="RGB"):
         return np.array(Image.open(io.BytesIO(self.zip.read(pad))).convert(modus))
 
-    def _nederlands(self, prism):
-        for index in sorted((prism / "assets/indexes").glob("*.json"), reverse=True):
-            obj = json.loads(index.read_text())["objects"].get("minecraft/lang/nl_nl.json")
-            if obj:
-                pad = prism / "assets/objects" / obj["hash"][:2] / obj["hash"]
-                if pad.exists():
-                    return json.loads(pad.read_text())
-        return {}
-
     def vertaal(self, sleutel, terugval=None):
-        return self.nl.get(sleutel) or self.en.get(sleutel) or terugval or kaal(sleutel)
+        return self.en.get(sleutel) or terugval or kaal(sleutel)
 
     def naam(self, soort, id_):
         n = kaal(id_)
         for s in (soort, "block", "item"):
-            for taal in (self.nl, self.en):
-                if v := taal.get(f"{s}.minecraft.{n}"):
-                    return v
+            if v := self.en.get(f"{s}.minecraft.{n}"):
+                return v
         return n.replace("_", " ").capitalize()
 
     # --- blokkleuren -----------------------------------------------------

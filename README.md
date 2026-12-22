@@ -1,16 +1,17 @@
 # Sir Vivor
 
-Plakboek van een Minecraft-hardcorewereld: https://darkoboesmans.github.io/sir-vivor/
+The scrapbook of a Minecraft hardcore world, by BloatedVirus: https://darkoboesmans.github.io/sir-vivor/
 
-De site groeit mee: `publiceer.sh` leest de save (alleen-lezen), leest de coördinaten uit nieuwe screenshots en zet de site opnieuw online.
+The site grows along with the world. `publish.sh` reads the save (read-only), reads the coordinates from new screenshots and puts the site back online.
 
-- **Nieuwe plek**: maak een screenshot met de coördinaten in beeld.
-- **Eigen naam of verhaal**: vul `naam` of `notitie` in bij de plek in `logboek.json`. `"verberg": true` haalt ze weg.
-- **Foto zonder coördinaten plaatsen**: zet bij `fotos` in `logboek.json`: `"2026-12-22_21.49.34": { "x": 100, "z": 200 }`.
-- **Nu bijwerken**: `./publiceer.sh`
+- **New place**: take a screenshot with your coordinates visible.
+- **Own name or story**: fill in `name` or `note` for that place in `logbook.json`. `"hide": true` removes it.
+- **Moved house?** Move `"base": true` to another place in `logbook.json`.
+- **Place a photo without coordinates**: add to `photos` in `logbook.json`: `"2026-12-22_21.49.34": { "x": 100, "z": 200 }`.
+- **Update now**: `./publish.sh`
 
-`sync/controle.py` houdt elke publicatie tegen als de seed, een UUID, de spelersnaam of een lokaal pad in de output staat.
+`sync/controle.py` blocks every publication if the seed, a UUID or a local path ends up in the output.
 
-Lokaal: maak `config.local.json` met `prism`, `instantie` en `wereld`; daarna `python3 sync/sync.py` en `cd site && npm i && npm run dev`.
+To run it locally: create `config.local.json` with `prism`, `instantie` and `wereld`, then `python3 sync/sync.py` and `cd site && npm i && npm run dev`.
 
-Fanproject. Geen officieel Minecraft-product, niet goedgekeurd door of verbonden met Mojang of Microsoft.
+Fan project. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.

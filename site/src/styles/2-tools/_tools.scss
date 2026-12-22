@@ -1,4 +1,5 @@
-@mixin breed { @media (min-width: 62rem) { @content; } }
+// breed genoeg én hoog genoeg om alles in één scherm te leggen
+@mixin breed { @media (min-width: 62rem) and (min-height: 38rem) { @content; } }
 @mixin hover { @media (hover: hover) and (pointer: fine) { &:hover { @content; } } }
 @mixin beweging { @media (prefers-reduced-motion: no-preference) { @content; } }
 

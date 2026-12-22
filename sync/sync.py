@@ -18,8 +18,8 @@ from spel import Spel, kaal  # noqa: E402
 WORTEL = pathlib.Path(__file__).resolve().parent.parent
 DATA = WORTEL / "site/public/data"
 CACHE = WORTEL / ".cache"
-LOGBOEK = WORTEL / "logboek.json"
-KAARTEN = WORTEL / "kaarten.json"
+LOGBOEK = WORTEL / "logbook.json"
+KAARTEN = WORTEL / "maps.json"
 
 
 def laad(pad, anders):
@@ -72,10 +72,10 @@ def schatkaarten(speler, spel):
     for i in in_rugzak(speler.get("Inventory", []) + speler.get("EnderItems", [])):
         for d in i.get("components", {}).get("minecraft:map_decorations", {}).values():
             id_ = f"{kaal(d['type'])}-{int(d['x'])}-{int(d['z'])}"
-            bekend[id_] = {"id": id_, "soort": kaal(d["type"]), "naam": item(i, spel)["naam"],
+            bekend[id_] = {"id": id_, "type": kaal(d["type"]), "name": item(i, spel)["naam"],
                            "x": int(d["x"]), "z": int(d["z"])}
     schrijf(KAARTEN, list(bekend.values()))
-    return list(bekend.values())
+    return [{"id": k["id"], "soort": k["type"], "naam": k["name"], "x": k["x"], "z": k["z"]} for k in bekend.values()]
 
 
 def plekken(shots, dims, spel, logboek, fonts):
@@ -83,8 +83,8 @@ def plekken(shots, dims, spel, logboek, fonts):
     cache, uit, los = laad(cache_pad, {}), {}, []
     for pad in shots:
         naam = pad.stem.removesuffix("_4K")
-        eigen = logboek["fotos"].get(naam, {})
-        if eigen.get("verberg"):
+        eigen = logboek["photos"].get(naam, {})
+        if eigen.get("hide"):
             continue
         c = cache.get(naam)
         if not c:
@@ -98,7 +98,7 @@ def plekken(shots, dims, spel, logboek, fonts):
                 foto.bewaar(beeld, DATA / "fotos", naam)
         xyz = [eigen["x"], eigen.get("y", 64), eigen["z"]] if "x" in eigen else c["xyz"]
         f = {"naam": naam, "tijd": datetime.fromtimestamp(pad.stat().st_mtime).astimezone().isoformat("T", "seconds"),
-             "notitie": eigen.get("notitie", "")}
+             "notitie": eigen.get("note", "")}
         if not xyz:
             los.append(f)
             continue
@@ -109,15 +109,15 @@ def plekken(shots, dims, spel, logboek, fonts):
                     c.update(klaar=True, voor=list(xyz), dim=dim, structuur=st, biome=biome)
                     break
         st, dim = c.get("structuur"), c.get("dim", "overworld")
-        sleutel = f"{st['id']}-{st['chunk'][0]}-{st['chunk'][1]}" if st else f"plek-{round(xyz[0] / 64)}-{round(xyz[2] / 64)}"
+        sleutel = f"{st['id']}-{st['chunk'][0]}-{st['chunk'][1]}" if st else f"spot-{round(xyz[0] / 64)}-{round(xyz[2] / 64)}"
         if sleutel not in uit:
             biome = spel.naam("biome", c["biome"]) if c.get("biome") else ""
-            basis = wereld.structuurnaam(st["id"], spel) if st else (biome or "Onbekende plek")
-            e = logboek["plekken"].setdefault(sleutel, {"naam": "", "notitie": "", "origineel": basis})
-            if e.get("verberg"):
+            basis = wereld.structuurnaam(st["id"], spel) if st else (biome or "Unknown spot")
+            e = logboek["places"].setdefault(sleutel, {"name": "", "note": ""})
+            if e.get("hide"):
                 continue
-            uit[sleutel] = {"id": sleutel, "naam": e.get("naam") or basis, "soort": st["id"] if st else "plek",
-                            "type": basis, "biome": biome, "dim": dim, "notitie": e.get("notitie", ""),
+            uit[sleutel] = {"id": sleutel, "naam": e.get("name") or basis, "soort": st["id"] if st else "spot",
+                            "type": basis, "biome": biome, "dim": dim, "notitie": e.get("note", ""), "basis": bool(e.get("base")),
                             "x": round(xyz[0]), "y": round(xyz[1]), "z": round(xyz[2]), "fotos": []}
         uit[sleutel]["fotos"].append(f)
     schrijf(cache_pad, cache)
@@ -165,7 +165,7 @@ def main():
     klok = lees_bestand(save / "data/minecraft/world_clocks.dat")["data"]
     dims = {d: save / f"dimensions/minecraft/{d}/region" for d in ("overworld", "the_nether", "the_end")}
 
-    logboek = laad(LOGBOEK, {"plekken": {}, "fotos": {}})
+    logboek = laad(LOGBOEK, {"places": {}, "photos": {}})
     shots = sorted((instantie / "minecraft/screenshots").glob("*.png"))
     plek, los = plekken(shots, dims, spel, logboek, foto.lettertypes(spel, instantie))
     schrijf(LOGBOEK, logboek)

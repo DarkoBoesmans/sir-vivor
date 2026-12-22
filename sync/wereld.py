@@ -8,15 +8,12 @@ from nbt import chunks
 
 MIN_Y = -64
 STRUCTUUR = {
-    "village_plains": "Dorp op de vlakte", "village_snowy": "Sneeuwdorp", "village_taiga": "Taigadorp",
-    "village_desert": "Woestijndorp", "village_savanna": "Savannedorp", "shipwreck": "Scheepswrak",
-    "shipwreck_beached": "Gestrand scheepswrak", "pillager_outpost": "Plunderaarspost", "monument": "Oceaanmonument",
-    "mansion": "Landhuis in het bos", "igloo": "Iglo", "swamp_hut": "Heksenhut", "desert_pyramid": "Woestijntempel",
-    "jungle_pyramid": "Jungletempel", "ocean_ruin_cold": "Koude oceaanruïne", "ocean_ruin_warm": "Warme oceaanruïne",
-    "buried_treasure": "Begraven schat", "stronghold": "Vesting", "mineshaft": "Verlaten mijn",
-    "mineshaft_mesa": "Verlaten mijn in de badlands", "trail_ruins": "Verborgen ruïnes",
-    "trial_chambers": "Beproevingskamers", "ancient_city": "Oude stad", "fortress": "Netherfort",
-    "bastion_remnant": "Bastionruïne", "end_city": "Endstad", "nether_fossil": "Netherfossiel",
+    "village_plains": "Plains village", "village_snowy": "Snowy village", "village_taiga": "Taiga village",
+    "village_desert": "Desert village", "village_savanna": "Savanna village", "shipwreck": "Shipwreck",
+    "shipwreck_beached": "Beached shipwreck", "monument": "Ocean monument", "mansion": "Woodland mansion",
+    "swamp_hut": "Witch hut", "desert_pyramid": "Desert temple", "jungle_pyramid": "Jungle temple",
+    "ocean_ruin_cold": "Cold ocean ruins", "ocean_ruin_warm": "Warm ocean ruins", "mineshaft_mesa": "Badlands mineshaft",
+    "fortress": "Nether fortress",
 }
 
 
@@ -26,9 +23,9 @@ def structuurnaam(id_, spel):
         return STRUCTUUR[k]
     if k.startswith("abandoned_camp"):
         biome = k.removeprefix("abandoned_camp").strip("_")
-        return f"Verlaten kamp ({spel.naam('biome', biome).lower()})" if biome else "Verlaten kamp"
+        return f"Abandoned camp ({spel.naam('biome', biome).lower()})" if biome else "Abandoned camp"
     if k.startswith("ruined_portal"):
-        return "Vervallen portaal"
+        return "Ruined portal"
     return k.replace("_", " ").capitalize()
 
 

@@ -1,11 +1,16 @@
 @use '../2-tools/tools' as *;
 
-.c-plakwand { display: grid; gap: var(--r-5) var(--r-4); grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); padding-top: var(--r-2); }
-.c-plek { position: relative; display: grid; gap: var(--r-1); align-content: start;
-  &::before { @include tape(5.5rem, -4deg); }
-  > .c-foto { rotate: -1deg; margin-bottom: var(--r-1); }
-  &:nth-child(2n) { &::before { rotate: 5deg; } > .c-foto { rotate: 1.3deg; } }
-  &:nth-child(3n) > .c-foto { rotate: -0.4deg; }
-  &__knoppen { display: flex; flex-wrap: wrap; gap: var(--r-1); }
-  &__meer { display: grid; grid-template-columns: repeat(auto-fill, minmax(8rem, 1fr)); gap: var(--r-1); .c-foto { padding: 0.3rem 0.3rem 0.8rem; } } }
-.c-schatten li { display: grid; padding: 0.5rem 0; a { font: 400 1.75rem/1.2 var(--f-hand); color: var(--c-tulp); width: fit-content; min-height: 1.75rem; } }
+// fotomuur: de basis groot, de rest eromheen
+.c-muur { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 13.5rem), 1fr)); grid-auto-rows: 11.5rem; @include breed { min-height: 100%; grid-auto-rows: minmax(11.5rem, 1fr); } grid-auto-flow: dense; gap: var(--r-2); padding: 0.3rem 0; }
+.c-plek { position: relative; display: grid; grid-template: minmax(0, 1fr) auto / minmax(0, 1fr) auto; gap: 0 var(--r-1); align-items: center; padding: 0.45rem 0.45rem 0.3rem; border: 0; background: var(--c-foto); box-shadow: var(--schaduw); text-align: left; cursor: pointer;
+  img { grid-column: 1 / -1; width: 100%; height: 100%; min-height: 0; object-fit: cover; }
+  &__naam { padding-top: 0.25rem; overflow: hidden; font: 400 1.3rem/1.2 var(--f-hand); text-overflow: ellipsis; white-space: nowrap; }
+  &__xyz { font-weight: 700; font-size: 0.8125rem; font-variant-numeric: slashed-zero; }
+  &--groot { grid-area: span 2 / span 2; .c-plek__naam { font-size: 2rem; } }
+  @media (max-width: 30rem) { &--groot { grid-area: span 2 / span 1; } }
+  &[aria-pressed='true'] { outline: 4px solid var(--c-tulp); outline-offset: -1px; }
+  &:focus-visible { outline: 4px solid var(--c-zee); outline-offset: 2px; }
+  @include beweging { transition: scale 130ms var(--uit); }
+  @include hover { scale: 1.015; }
+  &:active { scale: 0.985; } }
+.c-schatten li { display: grid; padding: 0.3rem 0; a { width: fit-content; min-height: 1.75rem; color: var(--c-tulp); font: 400 1.35rem/1.3 var(--f-hand); } }

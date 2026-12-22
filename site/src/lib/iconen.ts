@@ -1,6 +1,7 @@
 /** Kleine inkttekeningen, 24 × 24. */
 const p: Record<string, string> = {
   dorp: 'M3 12 12 4l9 8M6 10v10h12V10M10 20v-5h4v5',
+  basis: 'M4 12 12 5l8 7M6 10v10h12V10M12 17.500c-4-2.500-2.500-5.500 0-3.500 2.500-2 4 1 0 3.500',
   schip: 'M3 15h18l-3 5H6zM12 15V3l7 9h-7',
   kamp: 'M12 4 3 20h18zM12 4l1-2M12 11l-3 9M12 11l3 9',
   portaal: 'M6 21V3h12v18M10 21V7h4v14M3 21h18',
@@ -21,5 +22,5 @@ export function icoonVoor(soort: string): string {
   if (soort.startsWith('abandoned_camp')) return 'kamp';
   if (soort.startsWith('ruined_portal')) return 'portaal';
   if (/mineshaft|trial|ancient|stronghold/.test(soort)) return 'grot';
-  return soort === 'plek' ? 'camera' : 'ruine';
+  return soort === 'spot' ? 'camera' : 'ruine';
 }

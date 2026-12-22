@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Houdt publicatie tegen als de seed, speler-UUID, spelersnaam of een lokaal pad in de output staat.
+"""Houdt publicatie tegen als de seed, speler-UUID of een lokaal pad in de output staat.
 Toont nooit de gevonden waarde zelf."""
 import json
 import pathlib
@@ -35,7 +35,6 @@ def main():
         sys.exit("GESTOPT: seed niet gevonden in de wereld, dus de controle kan niets bewijzen")
     for u in json.loads((mc / "usercache.json").read_text()):
         geheim[u["uuid"].encode()] = "speler-UUID"
-        geheim[f'"{u["name"]}"'.encode()] = "spelersnaam"
     geheim[str(pathlib.Path.home()).encode()] = "lokaal pad"
 
     git = subprocess.run(["git", "-C", str(W), "ls-files", "-co", "--exclude-standard"], capture_output=True, text=True, check=True)

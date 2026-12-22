@@ -25,7 +25,7 @@ function allesProberen(werk: number, boeken: Boek[]): number {
 describe('berekenPlan', () => {
   it('één boek kost level × boekprijs', () => {
     expect(berekenPlan('Sword', 0, [boek('Sharpness V', 5, 1)], 'levels')).toEqual({
-      stappen: [{ links: 'Sword', rechts: 'Boek: Sharpness V', kost: 5 }], totaal: 5, werk: 1,
+      stappen: [{ links: 'Sword', rechts: 'Book: Sharpness V', kost: 5 }], totaal: 5, werk: 1,
     });
   });
   it('is even goedkoop als alle volgordes proberen', () => {

@@ -1,25 +1,25 @@
-# Plan: Sir Vivor, plakboek van een hardcore wereld
-Level: Showcase · Start: geen design
+# Plan: Sir Vivor, scrapbook of a hardcore world
+Level: Showcase. Start: no design.
 
 ## Next step
-Darko: speel, maak een screenshot met de coördinaten in beeld, en kijk na 10 minuten op de site.
+BloatedVirus: play, take a screenshot with coordinates visible, and check the site ten minutes later.
 
-## Ontwerp
-- **Doel**: een plakboek dat meegroeit met wat Darko ontdekt. Geen spoilers, nooit de seed.
-- **Bron**: de save zelf, alleen-lezen. Geen Payload of database (afwijking van de vaste stack).
-- **Ontdekt** = een screenshot met coördinaten (pin), of een chunk waar Darko in de buurt was (terrein).
-- **Schatkaarten** in de rugzak = "nog te bezoeken".
-- **Online**: GitHub Pages, branch `gh-pages`, telkens één commit (geen groeiende geschiedenis).
-- **Stijl**: handschrift = wat de avonturier noteert, getypt label = feiten uit het spel. Kraftpapier, ruitjespapier, tape, kaart in inkt en waterverf.
-- **Niet**: seed, aantallen of locaties van onontdekte plekken, spelersnaam of UUID.
-
-## Overwogen
-1. Enkel lokaal: afgevallen, Darko wil online.
-2. Vercel: afgevallen, Darko koos GitHub Pages.
-3. Statische site + sync-script op de pc: **gekozen**.
+## Design
+- **Goal**: a scrapbook that grows with what is discovered. No spoilers, never the seed.
+- **Source**: the save itself, read-only. No Payload or database.
+- **Discovered**: a screenshot with coordinates (pin), or terrain near the travelled route.
+- **Treasure maps** seen in the backpack are "to visit".
+- **Layout**: a full-viewport bento (100vw by 100vh). Only tiles scroll. Phones stack the tiles inside the same viewport.
+- **Style**: handwriting is what the adventurer notes, typed text is fact from the game.
+- **Language**: English. Code comments are Dutch.
 
 ## Phases
-- [x] 1. Sync: wereld, foto's, kaart
-- [x] 2. Site: kaart, plekken, dagboek, rugzak, enchanten
-- [x] 3. Testen (seedlek, calculator, mobiel, toetsenbord)
-- [x] 4. Online + automatisch bijwerken
+- [x] 1. Sync: world, photos, map
+- [x] 2. Site: overview, places, diary, backpack, enchanting
+- [x] 3. Tests: seed leak, planner, 45 screens, click path
+- [x] 4. Online with automatic updates
+- [x] 5. Bento layout, English, current base
+
+## Decisions
+- 2026-12-22 GitHub Pages, scrapbook style (asked for)
+- 2026-12-22 Bento, English, credited to BloatedVirus (asked for)

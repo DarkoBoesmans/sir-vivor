@@ -1,8 +1,8 @@
 @use '../2-tools/tools' as *;
 
-.c-kaart { position: relative; padding: 0.7rem; background: var(--c-foto); box-shadow: var(--schaduw);
-  &::before { @include tape(8rem, 2deg); }
-  &__vlak { position: relative; height: clamp(23rem, 62svh, 46rem); overflow: hidden; background: var(--c-ruitjes);
+.c-tegel--kaart { display: flex; flex-direction: column; padding: 0.6rem; background: var(--c-foto); }
+.c-kaart {
+  &__vlak { position: relative; flex: 1 1 auto; min-height: 52svh; @include breed { min-height: 0; } overflow: hidden; background: var(--c-ruitjes);
     // vouwen van een uitvouwkaart
     &::after { content: ''; position: absolute; inset: 0; pointer-events: none;
       background: linear-gradient(90deg, transparent 32.9%, rgb(37 48 59 / 0.13) 33.3%, rgb(255 255 255 / 0.35) 33.6%, transparent 35%, transparent 66.2%, rgb(37 48 59 / 0.13) 66.6%, rgb(255 255 255 / 0.35) 66.9%, transparent 68.4%), linear-gradient(transparent 49.4%, rgb(37 48 59 / 0.11) 50%, rgb(255 255 255 / 0.32) 50.4%, transparent 52%); } }
@@ -10,7 +10,7 @@
   &__spelden { position: absolute; inset: 0; pointer-events: none; }
   &__knoppen { position: absolute; z-index: 3; right: 0.6rem; bottom: 0.6rem; display: flex; gap: var(--r-1); }
   &__muis { position: absolute; z-index: 3; left: 0.6rem; bottom: 0.6rem; padding: 0.1rem 0.5rem; background: var(--c-foto); font-weight: 700; font-size: var(--t-klein); &:empty { display: none; } @media (hover: none) { display: none; } }
-  &__balk { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--r-1) var(--r-3); padding: var(--r-1) 0.2rem 0; } }
+  &__balk { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--r-1) var(--r-3); padding: 0.4rem 0.2rem 0; margin-bottom: -0.2rem; } }
 
 .c-ganaar { display: flex; flex-wrap: wrap; gap: var(--r-1); label { display: flex; align-items: center; gap: 0.4rem; } input { width: 5.6rem; } }
 
@@ -19,8 +19,8 @@
   &--schat { --k: var(--c-tulp); border-style: dashed; }
   &--zelf { --k: var(--c-zee); }
   &--ik { background: var(--c-zee); color: #fff; }
+  &--basis { top: -1.45rem; left: -1.45rem; z-index: 1; width: 2.9rem; height: 2.9rem; background: var(--c-oranje); }
   @include hover { z-index: 2; background: var(--c-oranje); color: var(--c-inkt); }
   &:focus-visible { z-index: 3; }
   &[aria-pressed='true'] { z-index: 2; background: var(--k); color: #fff; outline: 3px solid var(--c-oranje); outline-offset: 1px; } }
 
-.c-kladje .c-foto { rotate: -1.2deg; }

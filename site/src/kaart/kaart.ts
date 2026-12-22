@@ -1,6 +1,6 @@
 /** Uitvouwkaart: tegels op canvas, spelden als echte knoppen erboven. */
 export interface Speld { id: string; x: number; z: number; html: string; label: string; klasse: string }
-export interface KaartOpties { tegels: [number, number][]; spelden: Speld[]; opKlik: (id: string) => void; opMuis: (x: number, z: number) => void }
+export interface KaartOpties { tegels: [number, number][]; spelden: Speld[]; opKlik: (id: string) => void; opMuis: (x: number, z: number) => void; begin?: [number, number, number] | null }
 
 const MIN = 0.04, MAX = 6;
 const css = (el: Element, naam: string) => getComputedStyle(el).getPropertyValue(naam).trim();
@@ -31,8 +31,10 @@ export class Kaart {
     this.luister();
     this.kijker = new ResizeObserver(() => this.teken());
     this.kijker.observe(vlak);
-    this.alles(false);
+    if (o.begin) this.naar(...o.begin, false); else this.alles(false);
   }
+
+  stand(): [number, number, number] { return [this.cx, this.cz, this.schaal]; }
 
   weg() { this.stop.abort(); this.kijker.disconnect(); cancelAnimationFrame(this.gepland); cancelAnimationFrame(this.animatie); }
 

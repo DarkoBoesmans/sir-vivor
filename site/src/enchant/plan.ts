@@ -50,8 +50,8 @@ export function berekenPlan(voorwerp: string, werkNu: number, boeken: Boek[], do
       const rechts = bouw(stapel, k.rechts[0], k.rechts[1], false);
       stappen.push({ links, rechts, kost: boete(k.links[1]) + boete(k.rechts[1]) + waarde[k.rechts[0]]! });
     }
-    if (!isGerei) return `Boek: ${naam(s)}`;
-    return s ? `${voorwerp} met ${naam(s)}` : voorwerp;
+    if (!isGerei) return `Book: ${naam(s)}`;
+    return s ? `${voorwerp} with ${naam(s)}` : voorwerp;
   };
   bouw(gerei, vol, einde[0], true);
   return { stappen, totaal: einde[1].kost, werk: einde[0] };

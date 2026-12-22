@@ -1,4 +1,5 @@
-// Opent elke pagina op 3 breedtes: screenshots, consolefouten, overloop, axe.
+// Opent elke pagina op 5 vensters en met 3 datasets (echt, leeg, extreem):
+// past alles in 100vw × 100vh, geen consolefouten, axe schoon.
 import { createRequire } from 'node:module';
 import { readFileSync, mkdirSync } from 'node:fs';
 const eis = createRequire(new URL('../site/package.json', import.meta.url));
@@ -6,28 +7,53 @@ const { chromium } = eis('playwright');
 const axe = readFileSync(eis.resolve('axe-core/axe.min.js'), 'utf8');
 const [basis = 'http://localhost:4175/', uit = '/tmp/sir-vivor'] = process.argv.slice(2);
 mkdirSync(uit, { recursive: true });
+
+const data = {
+  echt: (w) => w,
+  leeg: (w) => ({ ...w, plekken: [], losseFotos: [], schatkaarten: [], tegels: [], dagboek: [], biomen: [], rugzak: [], uitrusting: {}, stats: {}, verslagen: [], gedolven: [], gemaakt: [], bed: null, dagen: 0 }),
+  extreem: (w) => ({ ...w, dagen: 12843, dood: true, speler: { ...w.speler, leven: 0.5, level: 1284 },
+    plekken: Array.from({ length: 60 }, (_, i) => ({ ...w.plekken[i % w.plekken.length], id: `x-${i}`, basis: i === 7, x: -29999984 + i * 900, z: 29999984,
+      naam: i % 3 ? 'Jo' : 'The old mangrove lighthouse Aleksandra Wiśniewska-Kowalczyk and I built after the third raid', notitie: i % 2 ? '' : 'Bring at least two stacks of torches, the cave under the lighthouse goes all the way down to bedrock.' })),
+    verslagen: Array.from({ length: 70 }, (_, i) => ({ naam: i % 2 ? 'Zombified Piglin' : 'Bat', aantal: 10 ** (i % 7) })),
+    rugzak: Array.from({ length: 36 }, (_, i) => ({ id: 'iron_sword', naam: 'Waxed Lightly Weathered Cut Copper Stairs', aantal: 64, vak: i })) }),
+};
+const proef = [['echt', 1440, 900], ['echt', 1920, 1080], ['echt', 1280, 640], ['echt', 820, 1100], ['echt', 375, 760], ['leeg', 1440, 900], ['leeg', 375, 760], ['extreem', 1440, 900], ['extreem', 375, 760]];
 const b = await chromium.launch();
 let fout = 0;
-await Promise.all([[1440, 900], [820, 1100], [375, 760]].map(async ([w, h]) => {
-  const c = await b.newContext({ viewport: { width: w, height: h }, hasTouch: w < 900, reducedMotion: 'reduce' });
-  const p = await c.newPage();
-  p.setDefaultTimeout(6000);
-  p.on('console', (m) => m.type() === 'error' && (fout++, console.log(w, 'CONSOLE', m.text())));
-  p.on('pageerror', (e) => (fout++, console.log(w, 'FOUT', e.message)));
-  for (const pag of ['kaart', 'plekken', 'dagboek', 'rugzak', 'enchanten']) {
+const meld = (...a) => { fout++; console.log(...a); };
+await Promise.all(proef.map(async ([soort, w, h]) => {
+  const p = await b.newPage({ viewport: { width: w, height: h }, reducedMotion: 'reduce' });
+  p.setDefaultTimeout(9000);
+  await p.route('**/data/wereld.json', async (r) => { const a = await r.fetch(); await r.fulfill({ response: a, json: data[soort](await a.json()) }); });
+  p.on('console', (m) => m.type() === 'error' && meld(soort, w, 'CONSOLE', m.text()));
+  p.on('pageerror', (e) => meld(soort, w, 'FOUT', e.message));
+  for (const pag of ['overview', 'places', 'diary', 'backpack', 'enchanting']) {
     await p.goto(`${basis}#/${pag}`);
-    await p.waitForSelector(`main[data-pagina=${pag}] h1`);
+    await p.waitForSelector(`main[data-pagina=${pag}] .c-voet`);
+    if (pag === 'enchanting') for (const [e, l] of [['sharpness', 5], ['looting', 3], ['unbreaking', 3], ['mending', 1]]) await p.click(`[data-ench=${e}][data-level="${l}"]`);
     await p.waitForLoadState('networkidle');
-    if (pag === 'enchanten') for (const [e, l] of [['sharpness', 5], ['looting', 3], ['unbreaking', 3], ['mending', 1]]) await p.click(`[data-ench=${e}][data-level="${l}"]`);
-    await p.screenshot({ path: `${uit}/${pag}-${w}.png`, fullPage: pag !== 'dagboek' });
-    const over = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
-    if (over > 0) (fout++, console.log(w, pag, 'loopt over met', over));
+    await p.evaluate(() => { document.querySelector('main').scrollTop = 0; });
+    await p.screenshot({ path: `${uit}/${soort}-${pag}-${w}.png` });
+    const mis = await p.evaluate(() => {
+      const d = document.documentElement, m = document.querySelector('main'), uit = [];
+      if (d.scrollWidth > innerWidth || d.scrollHeight > innerHeight) uit.push(`pagina ${d.scrollWidth}×${d.scrollHeight}`);
+      const r = document.body.getBoundingClientRect();
+      if (Math.round(r.width) !== innerWidth || Math.round(r.height) !== innerHeight) uit.push(`body ${r.width}×${r.height}`);
+      if (m.scrollWidth > m.clientWidth) uit.push(`bento te breed: ${m.scrollWidth} > ${m.clientWidth}`);
+      if (innerWidth >= 992 && innerHeight >= 608) {
+        if (m.scrollHeight > m.clientHeight) uit.push(`bento te hoog: ${m.scrollHeight} > ${m.clientHeight}`);
+        for (const t of m.querySelectorAll('.c-tegel')) { const i = t.querySelector('.c-tegel__in'); if (i && t.offsetParent && i.clientHeight < 30) uit.push(`tegel ${t.dataset.vak} maar ${i.clientHeight}px hoog`); }
+      }
+      for (const i of m.querySelectorAll('.c-tegel__in:not(:has(.c-strook))')) if (i.scrollWidth > i.clientWidth + 1) uit.push(`${i.parentElement.dataset.vak} loopt opzij over`);
+      return uit;
+    });
+    for (const x of mis) meld(soort, `${w}×${h}`, pag, x);
     await p.evaluate(axe);
     const r = await p.evaluate(() => axe.run());
-    for (const v of r.violations) (fout++, console.log(w, pag, v.impact, v.id, v.nodes.length, v.nodes[0].target.join(' '), v.nodes[0].failureSummary.split('\n')[1]));
+    for (const v of r.violations) meld(soort, w, pag, v.impact, v.id, v.nodes.length, v.nodes[0].target.join(' '), v.nodes[0].failureSummary.split('\n')[1]);
   }
-  await c.close();
+  await p.close();
 }));
 await b.close();
-console.log(fout ? `${fout} problemen` : 'alles in orde');
+console.log(fout ? `${fout} problemen` : `alles in orde: ${proef.length * 5} schermen`);
 process.exit(fout ? 1 : 0);
