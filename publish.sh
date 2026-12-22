@@ -19,16 +19,23 @@ git add logbook.json
 git diff --cached --quiet -- logbook.json || git commit -qm "Update logbook" -- logbook.json
 git push -q origin main
 
-# gh-pages is telkens één verse commit, zodat foto's de geschiedenis niet opblazen
-oorsprong=$(git remote get-url origin)
-naam=$(git config user.name); mail=$(git config user.email)
-tijdelijk=$(mktemp -d)
-trap 'rm -rf -- "$tijdelijk"' EXIT
-cp -r site/dist/. "$tijdelijk/"
-touch "$tijdelijk/.nojekyll"
-git -C "$tijdelijk" init -q -b gh-pages
-git -C "$tijdelijk" add -A
-git -C "$tijdelijk" -c user.name="$naam" -c user.email="$mail" commit -qm "Publish $(date +%F\ %R)"
-git -C "$tijdelijk" -c credential.helper='!gh auth git-credential' push -qf "$oorsprong" gh-pages
+# gh-pages is telkens één commit, zodat foto's de geschiedenis niet opblazen.
+# De map blijft bestaan: zo gaan enkel gewijzigde bestanden over de lijn.
+pages=.cache/pages
+if [[ ! -d $pages/.git ]]; then
+  git init -q -b gh-pages "$pages"
+  git -C "$pages" config core.logAllRefUpdates false
+  git -C "$pages" config credential.helper '!gh auth git-credential'
+fi
+rsync -a --delete --exclude=/.git site/dist/ "$pages/"
+touch "$pages/.nojekyll"
+git -C "$pages" remote add origin "$(git remote get-url origin)" 2>/dev/null || true
+git -C "$pages" config user.name "$(git config user.name)"
+git -C "$pages" config user.email "$(git config user.email)"
+git -C "$pages" add -A
+opnieuw=(); git -C "$pages" rev-parse -q --verify HEAD >/dev/null && opnieuw=(--amend --reset-author)
+git -C "$pages" commit -q "${opnieuw[@]}" -m "Publish $(date +%F\ %R)"
+git -C "$pages" push -qf origin gh-pages
+git -C "$pages" gc -q --auto --prune=now
 echo "$merk" > .cache/gepubliceerd
 echo "Online gezet"

@@ -15,12 +15,22 @@ assert.equal(await p.locator('.c-speld--basis').count(), 1);
 await p.waitForTimeout(500);
 const plaats = () => p.$eval('.c-speld--ik', (e) => e.style.transform);
 let voor = await plaats(); await p.click('[data-doe=in]'); await p.waitForTimeout(80); assert.notEqual(await plaats(), voor, 'zoomen');
-voor = await plaats(); await p.focus('canvas'); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(80); assert.notEqual(await plaats(), voor, 'pijltjes');
-voor = await plaats(); const v = await p.locator('canvas').boundingBox();
+voor = await plaats(); await p.focus('.c-kaart__doek'); await p.keyboard.press('ArrowRight'); await p.waitForTimeout(80); assert.notEqual(await plaats(), voor, 'pijltjes');
+voor = await plaats(); const v = await p.locator('.c-kaart__doek').boundingBox();
 await p.mouse.move(v.x + 60, v.y + 300); await p.mouse.down(); await p.mouse.move(v.x + 160, v.y + 340, { steps: 4 }); await p.mouse.up(); await p.waitForTimeout(80);
 assert.notEqual(await plaats(), voor, 'slepen');
 await p.fill('[name=x]', '1694'); await p.fill('[name=z]', '2344'); await p.click('.c-ganaar button'); await p.waitForTimeout(600);
 assert.ok(await p.locator('.c-kaart__muis').count());
+// de blokken in: laden, draaien en weer terug
+await p.click('[data-naar]'); if (await p.textContent('[data-doe=blokken]') === '3D view') await p.click('[data-doe=blokken]');
+await p.waitForSelector('.c-kaart__vlak.is-schuin'); await p.waitForLoadState('networkidle'); await p.waitForTimeout(900);
+const kleuren = () => p.evaluate(async () => { // hoeveel verschillende kleuren staan er in beeld?
+  await new Promise((k) => requestAnimationFrame(k)); const d = document.querySelector('.c-kaart__blokken'), c = new OffscreenCanvas(60, 40).getContext('2d');
+  document.querySelector('.c-kaart__doek').dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowUp' })); await new Promise((k) => requestAnimationFrame(k));
+  c.drawImage(d, 0, 0, 60, 40); const a = c.getImageData(0, 0, 60, 40).data, s = new Set(); for (let i = 0; i < a.length; i += 4) if (a[i + 3]) s.add(a[i] << 16 | a[i + 1] << 8 | a[i + 2]); return s.size; });
+assert.ok(await kleuren() > 200, 'blokken in beeld');
+voor = await plaats(); await p.click('[data-doe=draai]'); await p.waitForTimeout(600); assert.notEqual(await plaats(), voor, 'draaien');
+await p.click('[data-doe=blokken]'); await p.waitForTimeout(600); assert.equal(await p.locator('.is-schuin').count(), 0, 'terug naar plat');
 await p.uncheck('.c-lagen [value=plek]'); assert.equal(await p.locator('.c-speld--plek:not([hidden])').count(), 0, 'filter');
 assert.equal(await p.locator('text=To visit').count(), 0, 'geen schatkaarten verklappen');
 await p.click('[data-vak=place] .c-foto'); assert.ok(await p.locator('dialog[open] img').count()); await p.keyboard.press('Escape'); assert.equal(await p.locator('dialog[open]').count(), 0);

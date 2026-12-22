@@ -88,6 +88,12 @@ class Spel:
                                    hex_("foliage_color", self._blad[y, x].astype(float)))
         return self._biomen[biome]
 
+    def waterkleur(self, biome):
+        pad = f"data/minecraft/worldgen/biome/{kaal(biome)}.json"
+        w = self.json(pad)["effects"].get("water_color", 0x3F76E4) if pad in self.namen else 0x3F76E4
+        w = int(w[1:7], 16) if isinstance(w, str) else w
+        return [w >> 16 & 255, w >> 8 & 255, w & 255]
+
     def kleur(self, blok, biome):
         blok = kaal(blok)
         getint = blok in GETINT_GRAS or blok in GETINT_BLAD

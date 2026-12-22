@@ -10,10 +10,12 @@ from PIL import Image
 
 W = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(W / "sync"))
+import blokken  # noqa: E402
 import foto  # noqa: E402
 import kaart  # noqa: E402
 import status  # noqa: E402
 import wereld  # noqa: E402
+from model import Modellen  # noqa: E402
 from spel import Spel  # noqa: E402
 
 CFG = json.loads((W / "config.local.json").read_text())
@@ -58,6 +60,31 @@ class Geweest(unittest.TestCase):
             self.assertTrue(wereld.geweest(r, 15 * 16, 15 * 16))
             self.assertFalse(wereld.geweest(r, 20 * 16, 15 * 16))  # enkel in de buurt
             self.assertFalse(wereld.geweest(r, 5000, 5000))
+
+
+class Blokken(unittest.TestCase):
+    def setUp(self):
+        self.m = Modellen(Spel(pathlib.Path(CFG["prism"]), "26.4"))
+
+    def test_modellen(self):
+        self.assertTrue(self.m.bak("oak_log[axis=x]")[0] and self.m.bak("grass_block")[0] and self.m.bak("spruce_leaves")[0])
+        for s in ("glass", "oak_stairs[facing=east]", "torch", "chest[facing=south]", "white_bed[part=head]", "oak_door[half=upper]"):
+            self.assertFalse(self.m.bak(s)[0], s)
+            self.assertTrue(self.m.bak(s)[1], s)
+
+    def test_grot_en_erts_blijven_geheim(self):
+        # 16 lagen steen met een donkere grot van glas en erts, daarboven lucht
+        def chunk():
+            ids = np.zeros((16, 16, 16), np.uint64)
+            ids[8:12, 4:12, 4:12] = 1
+            ids[10, 6, 6], ids[7, 6, 6], ids[15, 3, 3] = 2, 3, 3
+            data = (ids.reshape(-1, 16) << (np.arange(16, dtype=np.uint64) * np.uint64(4))).sum(1, dtype=np.uint64).view(np.int64)
+            hoogte = np.array([sum(80 << (9 * i) for i in range(7))] * 37, np.int64)
+            licht = np.zeros(2048, np.int8)
+            return {"status": "full", "Heightmaps": {"WORLD_SURFACE": hoogte}, "sections": [
+                {"Y": 0, "SkyLight": licht, "block_states": {"palette": ["stone", "air", "glass", "diamond_ore"], "data": data}, "biomes": {"palette": ["minecraft:plains"]}}]}
+        ruw, laag, hoog, staten = blokken.bouw({(i, j): chunk() for i in range(6) for j in range(6)}, self.m)
+        self.assertEqual((laag, hoog, staten), (15, 16, ["stone"]))
 
 
 class Prestaties(unittest.TestCase):

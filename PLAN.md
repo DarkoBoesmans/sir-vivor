@@ -19,6 +19,7 @@ BloatedVirus: play, take a screenshot with coordinates visible, and check the si
 - [x] 3. Tests: seed leak, planner, 54 screens, click path
 - [x] 4. Online with automatic updates
 - [x] 5. Bento layout, English, current base
+- [x] 7. 3D view of the discovered world
 - [x] 6. Achievements, real address per page, SEO and share card
 
 ## Decisions

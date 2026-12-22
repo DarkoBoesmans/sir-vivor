@@ -10,6 +10,7 @@ from datetime import datetime
 from PIL import Image
 
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
+import blokken  # noqa: E402
 import deelkaart  # noqa: E402
 import foto  # noqa: E402
 import kaart  # noqa: E402
@@ -180,6 +181,8 @@ def main():
         regios = {tuple(int(v) for v in p.stem.split(".")[1:]): r for p, r in zip(paden, pool.map(_lees_regio, paden))}
     tegels = kaart.maak_tegels(regios, DATA / "kaart", CACHE / "tegels.json")
 
+    n3d, vers = blokken.maak(regios, dims["overworld"], prism, level["Version"]["Name"], DATA, CACHE)
+
     behaald, groepen = spel.prestaties(prestaties)
     for p in behaald:
         if "tijd" in p:
@@ -214,7 +217,7 @@ def main():
     schrijf(DATA / "wereld.json", w)
     deelkaart.maak(w, DATA, WORTEL / "site/public/share.jpg")
     schrijf(DATA / "enchantments.json", spel.enchantments())
-    print(f"{len(plek)} plekken, {len(los)} foto's zonder coördinaten, {len(tegels)} kaarttegels")
+    print(f"{len(plek)} plekken, {len(los)} foto's zonder coördinaten, {len(tegels)} kaarttegels, {n3d} blokkentegels ({vers} vernieuwd)")
 
 
 if __name__ == "__main__":
