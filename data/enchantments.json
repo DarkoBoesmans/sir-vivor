@@ -1,0 +1,686 @@
+{
+ "regels": {
+  "aqua_affinity": {
+   "naam": "Aqua Affinity",
+   "max": 1,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  },
+  "bane_of_arthropods": {
+   "naam": "Bane of Arthropods",
+   "max": 5,
+   "kost": 1,
+   "vloek": false,
+   "botst": [
+    "breach",
+    "density",
+    "impaling",
+    "sharpness",
+    "smite"
+   ]
+  },
+  "binding_curse": {
+   "naam": "Curse of Binding",
+   "max": 1,
+   "kost": 4,
+   "vloek": true,
+   "botst": []
+  },
+  "blast_protection": {
+   "naam": "Blast Protection",
+   "max": 4,
+   "kost": 2,
+   "vloek": false,
+   "botst": [
+    "fire_protection",
+    "projectile_protection",
+    "protection"
+   ]
+  },
+  "breach": {
+   "naam": "Breach",
+   "max": 4,
+   "kost": 2,
+   "vloek": false,
+   "botst": [
+    "bane_of_arthropods",
+    "density",
+    "impaling",
+    "sharpness",
+    "smite"
+   ]
+  },
+  "channeling": {
+   "naam": "Channeling",
+   "max": 1,
+   "kost": 4,
+   "vloek": false,
+   "botst": [
+    "riptide"
+   ]
+  },
+  "density": {
+   "naam": "Density",
+   "max": 5,
+   "kost": 1,
+   "vloek": false,
+   "botst": [
+    "bane_of_arthropods",
+    "breach",
+    "impaling",
+    "sharpness",
+    "smite"
+   ]
+  },
+  "depth_strider": {
+   "naam": "Depth Strider",
+   "max": 3,
+   "kost": 2,
+   "vloek": false,
+   "botst": [
+    "frost_walker"
+   ]
+  },
+  "efficiency": {
+   "naam": "Efficiency",
+   "max": 5,
+   "kost": 1,
+   "vloek": false,
+   "botst": []
+  },
+  "feather_falling": {
+   "naam": "Feather Falling",
+   "max": 4,
+   "kost": 1,
+   "vloek": false,
+   "botst": []
+  },
+  "fire_aspect": {
+   "naam": "Fire Aspect",
+   "max": 2,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  },
+  "fire_protection": {
+   "naam": "Fire Protection",
+   "max": 4,
+   "kost": 1,
+   "vloek": false,
+   "botst": [
+    "blast_protection",
+    "projectile_protection",
+    "protection"
+   ]
+  },
+  "flame": {
+   "naam": "Flame",
+   "max": 1,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  },
+  "fortune": {
+   "naam": "Fortune",
+   "max": 3,
+   "kost": 2,
+   "vloek": false,
+   "botst": [
+    "silk_touch"
+   ]
+  },
+  "frost_walker": {
+   "naam": "Frost Walker",
+   "max": 2,
+   "kost": 2,
+   "vloek": false,
+   "botst": [
+    "depth_strider"
+   ]
+  },
+  "impaling": {
+   "naam": "Impaling",
+   "max": 5,
+   "kost": 2,
+   "vloek": false,
+   "botst": [
+    "bane_of_arthropods",
+    "breach",
+    "density",
+    "sharpness",
+    "smite"
+   ]
+  },
+  "infinity": {
+   "naam": "Infinity",
+   "max": 1,
+   "kost": 4,
+   "vloek": false,
+   "botst": [
+    "mending"
+   ]
+  },
+  "knockback": {
+   "naam": "Knockback",
+   "max": 2,
+   "kost": 1,
+   "vloek": false,
+   "botst": []
+  },
+  "looting": {
+   "naam": "Looting",
+   "max": 3,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  },
+  "loyalty": {
+   "naam": "Loyalty",
+   "max": 3,
+   "kost": 1,
+   "vloek": false,
+   "botst": [
+    "riptide"
+   ]
+  },
+  "luck_of_the_sea": {
+   "naam": "Luck of the Sea",
+   "max": 3,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  },
+  "lunge": {
+   "naam": "Lunge",
+   "max": 3,
+   "kost": 1,
+   "vloek": false,
+   "botst": []
+  },
+  "lure": {
+   "naam": "Lure",
+   "max": 3,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  },
+  "mending": {
+   "naam": "Mending",
+   "max": 1,
+   "kost": 2,
+   "vloek": false,
+   "botst": [
+    "infinity"
+   ]
+  },
+  "multishot": {
+   "naam": "Multishot",
+   "max": 1,
+   "kost": 2,
+   "vloek": false,
+   "botst": [
+    "piercing"
+   ]
+  },
+  "piercing": {
+   "naam": "Piercing",
+   "max": 4,
+   "kost": 1,
+   "vloek": false,
+   "botst": [
+    "multishot"
+   ]
+  },
+  "power": {
+   "naam": "Power",
+   "max": 5,
+   "kost": 1,
+   "vloek": false,
+   "botst": []
+  },
+  "projectile_protection": {
+   "naam": "Projectile Protection",
+   "max": 4,
+   "kost": 1,
+   "vloek": false,
+   "botst": [
+    "blast_protection",
+    "fire_protection",
+    "protection"
+   ]
+  },
+  "protection": {
+   "naam": "Protection",
+   "max": 4,
+   "kost": 1,
+   "vloek": false,
+   "botst": [
+    "blast_protection",
+    "fire_protection",
+    "projectile_protection"
+   ]
+  },
+  "punch": {
+   "naam": "Punch",
+   "max": 2,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  },
+  "quick_charge": {
+   "naam": "Quick Charge",
+   "max": 3,
+   "kost": 1,
+   "vloek": false,
+   "botst": []
+  },
+  "respiration": {
+   "naam": "Respiration",
+   "max": 3,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  },
+  "riptide": {
+   "naam": "Riptide",
+   "max": 3,
+   "kost": 2,
+   "vloek": false,
+   "botst": [
+    "channeling",
+    "loyalty"
+   ]
+  },
+  "sharpness": {
+   "naam": "Sharpness",
+   "max": 5,
+   "kost": 1,
+   "vloek": false,
+   "botst": [
+    "bane_of_arthropods",
+    "breach",
+    "density",
+    "impaling",
+    "smite"
+   ]
+  },
+  "silk_touch": {
+   "naam": "Silk Touch",
+   "max": 1,
+   "kost": 4,
+   "vloek": false,
+   "botst": [
+    "fortune"
+   ]
+  },
+  "smite": {
+   "naam": "Smite",
+   "max": 5,
+   "kost": 1,
+   "vloek": false,
+   "botst": [
+    "bane_of_arthropods",
+    "breach",
+    "density",
+    "impaling",
+    "sharpness"
+   ]
+  },
+  "soul_speed": {
+   "naam": "Soul Speed",
+   "max": 3,
+   "kost": 4,
+   "vloek": false,
+   "botst": []
+  },
+  "sweeping_edge": {
+   "naam": "Sweeping Edge",
+   "max": 3,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  },
+  "swift_sneak": {
+   "naam": "Swift Sneak",
+   "max": 3,
+   "kost": 4,
+   "vloek": false,
+   "botst": []
+  },
+  "thorns": {
+   "naam": "Thorns",
+   "max": 3,
+   "kost": 4,
+   "vloek": false,
+   "botst": []
+  },
+  "unbreaking": {
+   "naam": "Unbreaking",
+   "max": 3,
+   "kost": 1,
+   "vloek": false,
+   "botst": []
+  },
+  "vanishing_curse": {
+   "naam": "Curse of Vanishing",
+   "max": 1,
+   "kost": 4,
+   "vloek": true,
+   "botst": []
+  },
+  "wind_burst": {
+   "naam": "Wind Burst",
+   "max": 3,
+   "kost": 2,
+   "vloek": false,
+   "botst": []
+  }
+ },
+ "items": [
+  {
+   "id": "diamond_sword",
+   "naam": "Sword",
+   "kan": [
+    "bane_of_arthropods",
+    "fire_aspect",
+    "knockback",
+    "looting",
+    "mending",
+    "sharpness",
+    "smite",
+    "sweeping_edge",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "diamond_pickaxe",
+   "naam": "Pickaxe",
+   "kan": [
+    "efficiency",
+    "fortune",
+    "mending",
+    "silk_touch",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "diamond_axe",
+   "naam": "Axe",
+   "kan": [
+    "bane_of_arthropods",
+    "efficiency",
+    "fortune",
+    "mending",
+    "sharpness",
+    "silk_touch",
+    "smite",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "diamond_shovel",
+   "naam": "Shovel",
+   "kan": [
+    "efficiency",
+    "fortune",
+    "mending",
+    "silk_touch",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "diamond_hoe",
+   "naam": "Hoe",
+   "kan": [
+    "efficiency",
+    "fortune",
+    "mending",
+    "silk_touch",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "diamond_spear",
+   "naam": "Spear",
+   "kan": [
+    "bane_of_arthropods",
+    "fire_aspect",
+    "knockback",
+    "looting",
+    "lunge",
+    "mending",
+    "sharpness",
+    "smite",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "mace",
+   "naam": "Mace",
+   "kan": [
+    "bane_of_arthropods",
+    "breach",
+    "density",
+    "fire_aspect",
+    "mending",
+    "smite",
+    "unbreaking",
+    "vanishing_curse",
+    "wind_burst"
+   ]
+  },
+  {
+   "id": "trident",
+   "naam": "Trident",
+   "kan": [
+    "channeling",
+    "impaling",
+    "loyalty",
+    "mending",
+    "riptide",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "bow",
+   "naam": "Bow",
+   "kan": [
+    "flame",
+    "infinity",
+    "mending",
+    "power",
+    "punch",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "crossbow",
+   "naam": "Crossbow",
+   "kan": [
+    "mending",
+    "multishot",
+    "piercing",
+    "quick_charge",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "shield",
+   "naam": "Shield",
+   "kan": [
+    "mending",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "diamond_helmet",
+   "naam": "Helmet",
+   "kan": [
+    "aqua_affinity",
+    "binding_curse",
+    "blast_protection",
+    "fire_protection",
+    "mending",
+    "projectile_protection",
+    "protection",
+    "respiration",
+    "thorns",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "turtle_helmet",
+   "naam": "Turtle Shell",
+   "kan": [
+    "aqua_affinity",
+    "binding_curse",
+    "blast_protection",
+    "fire_protection",
+    "mending",
+    "projectile_protection",
+    "protection",
+    "respiration",
+    "thorns",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "diamond_chestplate",
+   "naam": "Chestplate",
+   "kan": [
+    "binding_curse",
+    "blast_protection",
+    "fire_protection",
+    "mending",
+    "projectile_protection",
+    "protection",
+    "thorns",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "diamond_leggings",
+   "naam": "Leggings",
+   "kan": [
+    "binding_curse",
+    "blast_protection",
+    "fire_protection",
+    "mending",
+    "projectile_protection",
+    "protection",
+    "swift_sneak",
+    "thorns",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "diamond_boots",
+   "naam": "Boots",
+   "kan": [
+    "binding_curse",
+    "blast_protection",
+    "depth_strider",
+    "feather_falling",
+    "fire_protection",
+    "frost_walker",
+    "mending",
+    "projectile_protection",
+    "protection",
+    "soul_speed",
+    "thorns",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "elytra",
+   "naam": "Elytra",
+   "kan": [
+    "binding_curse",
+    "mending",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "fishing_rod",
+   "naam": "Fishing Rod",
+   "kan": [
+    "luck_of_the_sea",
+    "lure",
+    "mending",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "shears",
+   "naam": "Shears",
+   "kan": [
+    "efficiency",
+    "mending",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "brush",
+   "naam": "Brush",
+   "kan": [
+    "mending",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "flint_and_steel",
+   "naam": "Flint and Steel",
+   "kan": [
+    "mending",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "carrot_on_a_stick",
+   "naam": "Carrot on a Stick",
+   "kan": [
+    "mending",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "warped_fungus_on_a_stick",
+   "naam": "Warped Fungus on a Stick",
+   "kan": [
+    "mending",
+    "unbreaking",
+    "vanishing_curse"
+   ]
+  },
+  {
+   "id": "carved_pumpkin",
+   "naam": "Carved Pumpkin",
+   "kan": [
+    "binding_curse",
+    "vanishing_curse"
+   ]
+  }
+ ]
+}

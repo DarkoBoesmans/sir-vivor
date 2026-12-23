@@ -1,0 +1,2369 @@
+{
+ "naam": "Sir Vivor",
+ "versie": "26.4",
+ "hardcore": true,
+ "dood": false,
+ "dagen": 28,
+ "gespeeld": 24085,
+ "bijgewerkt": "2026-12-23T18:01:30+01:00",
+ "speler": {
+  "x": 20,
+  "y": 64,
+  "z": 115,
+  "dim": "overworld",
+  "leven": 20.0,
+  "honger": 20,
+  "level": 25
+ },
+ "bed": {
+  "x": 20,
+  "z": 113,
+  "dim": "overworld"
+ },
+ "start": {
+  "x": 0,
+  "z": 0
+ },
+ "plekken": [
+  {
+   "id": "shipwreck-126-107",
+   "naam": "Shipwreck",
+   "soort": "shipwreck",
+   "type": "Shipwreck",
+   "biome": "Cold Ocean",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": 2022,
+   "y": 63,
+   "z": 1731,
+   "fotos": [
+    {
+     "naam": "2026-12-22_21.49.34",
+     "tijd": "2026-12-22T21:49:36+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "abandoned_camp_flower_forest-155-158",
+   "naam": "Abandoned camp (flower forest)",
+   "soort": "abandoned_camp_flower_forest",
+   "type": "Abandoned camp (flower forest)",
+   "biome": "Flower Forest",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": 2484,
+   "y": 66,
+   "z": 2535,
+   "fotos": [
+    {
+     "naam": "2026-12-22_22.11.15",
+     "tijd": "2026-12-22T22:11:17+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "village_plains-109-146",
+   "naam": "Plains village",
+   "soort": "village_plains",
+   "type": "Plains village",
+   "biome": "Plains",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": 1694,
+   "y": 71,
+   "z": 2344,
+   "fotos": [
+    {
+     "naam": "2026-12-22_22.19.40",
+     "tijd": "2026-12-22T22:19:42+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "village_taiga-35-103",
+   "naam": "Taiga village",
+   "soort": "village_taiga",
+   "type": "Taiga village",
+   "biome": "Taiga",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": 561,
+   "y": 67,
+   "z": 1652,
+   "fotos": [
+    {
+     "naam": "2026-12-22_22.29.07",
+     "tijd": "2026-12-22T22:29:09+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "village_plains-18-45",
+   "naam": "Plains village",
+   "soort": "village_plains",
+   "type": "Plains village",
+   "biome": "Plains",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": 319,
+   "y": 71,
+   "z": 739,
+   "fotos": [
+    {
+     "naam": "2026-12-22_22.37.03",
+     "tijd": "2026-12-22T22:37:05+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "ruined_portal-6-51",
+   "naam": "Ruined portal",
+   "soort": "ruined_portal",
+   "type": "Ruined portal",
+   "biome": "Plains",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": 100,
+   "y": 118,
+   "z": 826,
+   "fotos": [
+    {
+     "naam": "2026-12-22_22.41.01",
+     "tijd": "2026-12-22T22:41:03+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "ruined_portal-6-17",
+   "naam": "Ruined portal",
+   "soort": "ruined_portal",
+   "type": "Ruined portal",
+   "biome": "Plains",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": 100,
+   "y": 88,
+   "z": 277,
+   "fotos": [
+    {
+     "naam": "2026-12-22_22.45.15",
+     "tijd": "2026-12-22T22:45:17+01:00",
+     "notitie": ""
+    },
+    {
+     "naam": "2026-12-23_01.50.00",
+     "tijd": "2026-12-23T01:50:01+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "spot-0-2",
+   "naam": "Current base",
+   "soort": "spot",
+   "type": "Forest",
+   "biome": "Forest",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": true,
+   "x": 21,
+   "y": 63,
+   "z": 109,
+   "fotos": [
+    {
+     "naam": "2026-12-22_22.46.27",
+     "tijd": "2026-12-22T22:46:29+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "spot-0-0",
+   "naam": "Taiga",
+   "soort": "spot",
+   "type": "Taiga",
+   "biome": "Taiga",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": -1,
+   "y": 92,
+   "z": 1,
+   "fotos": [
+    {
+     "naam": "2026-12-22_22.47.58",
+     "tijd": "2026-12-22T22:48:00+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "trial_chambers-6-9",
+   "naam": "Trial chambers",
+   "soort": "trial_chambers",
+   "type": "Trial chambers",
+   "biome": "River",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": 53,
+   "y": -38,
+   "z": 166,
+   "fotos": [
+    {
+     "naam": "2026-12-23_00.48.57",
+     "tijd": "2026-12-23T00:48:59+01:00",
+     "notitie": ""
+    }
+   ]
+  },
+  {
+   "id": "spot-0-1",
+   "naam": "Forest",
+   "soort": "spot",
+   "type": "Forest",
+   "biome": "Forest",
+   "dim": "overworld",
+   "notitie": "",
+   "basis": false,
+   "x": 9,
+   "y": 86,
+   "z": 33,
+   "fotos": [
+    {
+     "naam": "2026-12-23_01.49.43",
+     "tijd": "2026-12-23T01:49:45+01:00",
+     "notitie": ""
+    }
+   ]
+  }
+ ],
+ "losseFotos": [],
+ "gevonden": [],
+ "tegels": [
+  [
+   -1,
+   -1
+  ],
+  [
+   -1,
+   0
+  ],
+  [
+   -1,
+   1
+  ],
+  [
+   0,
+   -1
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   0,
+   3
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   1,
+   2
+  ],
+  [
+   1,
+   3
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   2,
+   2
+  ],
+  [
+   2,
+   3
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   3,
+   2
+  ],
+  [
+   3,
+   3
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   3,
+   5
+  ],
+  [
+   4,
+   3
+  ],
+  [
+   4,
+   4
+  ],
+  [
+   4,
+   5
+  ],
+  [
+   5,
+   4
+  ],
+  [
+   5,
+   5
+  ]
+ ],
+ "prestaties": [
+  {
+   "id": "adventure/adventuring_time",
+   "groep": "Adventure",
+   "titel": "Adventuring Time",
+   "uitleg": "Discover every biome",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAsUlEQVR42mNgGPKAEV2Az97sP4z96eApRlxiWAGfvdn//////1/4+8V/DlWF/4TEGRgYGJjQDVn05yVWwxf9ecmw8tNHDHEmbIqxKcQmhtUAXApxAawuuHbjDukG8Nmb/bdZtxinQpihEgumMiAHJBO65ms37jD8evoJw4BfTz8xXLtxh0FLQwXFECZkG2Ca31VXomp+9gouhm4BPKH8evYKLvjj9gOsiQU9DeBSN8QAAEcPZkeuzf9LAAAAAElFTkSuQmCC",
+   "stap": [
+    19,
+    57
+   ]
+  },
+  {
+   "id": "adventure/avoid_vibration",
+   "groep": "Adventure",
+   "titel": "Sneak 100",
+   "uitleg": "Sneak near a Sculk Sensor or Warden to prevent it from detecting you",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA5UlEQVR42u2SMUvFMBSFv6Y1tU9K0Q4iurzFQcQ3OIiL8FYnf5H4B92cnDrI65ShFhpSa+NQcong5voOhJt859zhXgJ77QVJun3yWZ4LmJwjy3OpMQ8KPoAC8LuGyTn8riE1LQCpaYW7xwdS08qJc4m+ufPf9ZmAWAd9/+v9VZYAxPnk+HztAUZdoEfL5+WGw+YdAD1a4XEmrsnR+sqrzpAVq2VWO/y5rODHmaxYLTsIMBhzVUt4rmqGzb14kx2Yq5qL1zcmO6BUZyQYGlVn6F+e5R5GGnUh7OP2etlBeXLq//MPfgBNXnghHsjiJQAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "adventure/blowback",
+   "groep": "Adventure",
+   "titel": "Blowback",
+   "uitleg": "Kill a Breeze with a deflected Breeze-shot Wind Charge",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABN0lEQVR42t2ST0rDQBTGfwndpA1lIq1IwF1FqLr2AAUFdx7AC4hHcOkRxAt4AOuyha5EtNhdV/0DCkIobUlGTTIbcVyEhrak0K2+zcybee/7vvnewJ8PY9XFzW1Dz+fnZ8fGWgDdgdZbJZhOPQCkDJBS8jqKMkHM5YOH5yajKZRKLlbBRQgHIQTloskk0Lo70AvKcrNNq63100udctEkh8dwGKRFQjhUKntECu4bdTIBNjeS1c5bSBkghAMkSiIFnc4jYaxSstqhYSx48OZpXbCSwoRVpCxSSsJYMfn84aR2xFcEBztLAPMGRgpU5KUGhrFiv1rFKrgLzZlTuLq+07vbNnbeSpUI4fCNy9iHmfSVAK221r1+k3LRxM5b6bt77yGXF6fGWh9pNqqxD71+E/8jzmz+J/ELeE+DfoZuprQAAAAASUVORK5CYII="
+  },
+  {
+   "id": "adventure/brush_armadillo",
+   "groep": "Adventure",
+   "titel": "Isn't It Scute?",
+   "uitleg": "Get Armadillo Scutes from an Armadillo using a Brush",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAwUlEQVR42u2RsQqCcBCHP8NVcdKGaAhprKFmZ1/HF2joBXqJHkJoM4jGoKYQadUGRcvVhviXlopr0G+64+67+3EHPy+prbi07ULEC9et7ZXb4OGgj27ozxyKuiFSEzyfTQDQFBWAJEvZbPesPE/q5CAKo0quKSrT8QgHivIQucv2s++jKSr5/dbtBuXtAkyyFIBrnFZ6e59wnOfohs7YNLkEwQuMwojdyWd9PEidHAgXAgS+4MYvOJZVlK3WgX+99QAPq1NVmwGd5wAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "adventure/bullseye",
+   "groep": "Adventure",
+   "titel": "Bullseye",
+   "uitleg": "Hit the bullseye of a Target block from at least 30 meters away",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACIklEQVR42nWTsWvbQBTGf8mdpRjJyERYNZHJ0BQ6hA5e0oyFDIGO7dKldOnQvyH/SqHQrUsh0HZoSNeuKWQwJU0DIQLjs92olnHk6KQOihQ7prfcfe/eve+7u+8tqc5BZvttri4DVuo+UXCE+3CH8OKYlbpfxpM4Qpr2HLbcdaS0PH7vPGU0nVIzDEbTKaHv0w8CaobBUZbRSFMcrakZBhdas9Fs0g8CNg/3kcm4x2g6ZfNwH8tdZ/DzG7bfxr0MkFUHr39CoXAWnz7ZRZo2y9LyqBkGySQEQFoepr2ar017AQMlBpAAF1qzBsTRkC/PXrPteZx2uzhaEwpBSwiOsoz20hJrH98C4GidqwJoCYGsOgA00hT/w3vcywCn9Yjx4ByAtUnI4M1eyfyrUmGz6iCLg3elzY5COoCsOsTRkAfX1/kb3E12tC4LdR5v8333eYljpUqiUAhMezUvYDYai6xVp4zH0ZD/5hWL4hdmx/3Pn7g3OMe0V0niaEFpHA2RV/2TMhhHQ0IhiKMhySQsmQuCWCmu+idI0yYUIlcgLY9YKZJxD+o+AMGLV5x2u2w0m3NzS4jSF47Wub2TcS/3wc3G1v47Vuo+zk1PuDc9UTgzmYTl1yaTcOYNxr1buXGEtLzbxDgq92fzZNXJr9ASgq8v9+aapnDeXJMJgVpeppGmqEqFLXcdVOcgG6mz7M/5j2zyV2Wqc5ClqV7AI3VWxmfnf0KaN5/QW/OjAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "adventure/crafters_crafting_crafters",
+   "groep": "Adventure",
+   "titel": "Crafters Crafting Crafters",
+   "uitleg": "Be near a Crafter when it crafts a Crafter",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAB00lEQVR42nWTv2sUQRTHP5mbszjuWGYYxyaFzd6VaSzTpUxjbxECJpDAgaInJoeKClpYWFoIgrWNdcDOf+K4NtUy7LDk2ITsZmMRd27XnN/qzWPej+9737f26N769WlxyebBHjWMMTjnMMawCs45fn/5ynr3DvK0uGR+cc7d2QwAay3ee5RSOOfw3gOQ5zmLxSIkmV+cA7A2nU6vZ7MZ1lqUUreqaq1b7zRNmc/nJEnCaDRCAvT7feI45vubdwBEshsCsrII76wsANgeHwaqwhhDr9cLAdvjQx6+OgJg82CPnbevGXRksOvAGhJAKRUqG2PQWjPoSIbD4Y1fiOCPZBetdYiR/07414dPREIQCcGP50dEQgT/2VV5ayMCwHuP1pqsLNjY3+XBy2cAwc6qio393UCtiVYHkeyGtrOqalEI/r+DbCXI8zw4vj2dMOhIIiE4eTElq6q2LbukaRoEJZr7rSe/dTwB4P7jHbaOJ2RVFewatcAkEBSWlcVKCmdXZdhCVhY458jzHKXUcgbOOQA+j58E4TTtn+8/tvgvFguMMcsE3vsglFUybvKu23fO3SSw1pIkCUmShJuoPzWH3Dwma+2ygziOieM40Giq838nXeMPvP7QCdayIhEAAAAASUVORK5CYII="
+  },
+  {
+   "id": "adventure/fall_from_world_height",
+   "groep": "Adventure",
+   "titel": "Caves & Cliffs",
+   "uitleg": "Free fall from the top of the world (build limit) to the bottom of the world and survive",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABK0lEQVR42q2TsUrDUBSGvxQxqGCuESIIhVsoFEuHLhk75RXi5BP0YTI7ZshYXyFTtt4lkyUScYtbbAWRuLRTJSa3FalnPJz/O/z/uRcOLEPXdF13resrpVrzRzqh53kASCmb8+smyKiLPc9jtvA5OzFxrhyWyxUAX1UFwMdnxe3NA3Ecf0M6dfxs4dOTXUZDiXN5ihAWAKOh5Ng06ckus4W/24JdTFkV8HJ9z4U4RwgLISyenl95W75jPN5h78sgiiLSNCUIplDAqubTBiaTCf1+nzAM9QCA8XhMFEUApGkKQFmW5HmuPWNH1xwMBjvvbtv2bsB241/qB2A+n/8qKMtSD1BKGUmSAJBlmVa8DbD+kFoZNG00N+61oJQygiBoQfI8127/l890cG0AmENvP9XLhkoAAAAASUVORK5CYII="
+  },
+  {
+   "id": "adventure/heart_transplanter",
+   "groep": "Adventure",
+   "titel": "Heart Transplanter",
+   "uitleg": "Place a Creaking Heart with the correct alignment between two Pale Oak Log blocks",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACB0lEQVR42l2TS2vbQBSFvwhTPWJmPDLGgSxs50cUCoUQgglkkQfZ5y+WdhEIwRhDIBC66a6r2iqEYowsa1AkeZUu3LlVezc6c+65D82du3d7c/XWMTGL+Q+GoyM22RqAjokB5LzZbBiOjoTrmJhNtsZzwmQxRyslwc9Pj8ymEzompmNihqMjtFLMphMGg6Ek9Rz5v6koEDybTphNJ+TWApBbK515ubX0Yy2OwWDI929fAejHmtl0Qj/WhIHPbDohDHy0UtJVC8CWtYjDwEdFAV2jSbOcMPClIxUF2LIGQCtFkizwnp8eJSAMfKp6S9do2vshXaPlN5r44f5O7qrlnO39EIAw8AW7yras6RpN12hsWaOigIf7O1QU0OoZJQE9o2hHO1y8VhRlRddofP/djisrRof93fdPRy1XqXitaEchRVmJuGlFWXHQiwUX5U7fWmX2b9WyYpXtRuWSzV+WkuSgF/9TaP6yxFNRICIXvMosaZazyiwqCqjqrXQJkGY5P3+tGB328QCqekua5VT1lvHZOe8/fMSWNaPDvlysigLSLCfNcuHSLMdzc12ucy4ur0mSBc2kDrtpOb3jvPHZOReX1/ISm7Zc5zIBW9YUZcX47JzlOhdNy73r45NTId07v7i85svnT1KgWeT45BStFHu3N1dvzulWtIkHgyFJspB1bq5yx8T8Bh7RFERgHa4PAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "adventure/honey_block_slide",
+   "groep": "Adventure",
+   "titel": "Sticky Situation",
+   "uitleg": "Jump into a Honey Block to break your fall",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABZ0lEQVR42m2TMW6DQBBFn9l1HIptjIQQSpU0QWl8AJrcwUqXE+YMVhrX6SIqtwgh4YYCEwxJgWe94PyKXebP/D8zu/j5eNhxgQojusc3AIZTjl9X43edAdCXBf1xvLt7fgFACxGgjVM45czRxqlNJujLYkygwoi+LFg+vdqfEtyYAL+uWOV7BofkqtBz8irf05UFKozwSW7UCFlUaNejT0InVcrCelbrYEKUc3+sxgSC7vB5U0XOah1Ypbapxwo9D5YKLlGFEZ6Z2pHGa5HzX6AKM/qywDMJQ51NxijxWjK5o5kmiegOnzdEge4vHZfsY+D3xIq7OG2cMtzHdtkWv1/vO2mKq2TedYDzZovnkAF0YwI7b0mkwsiqEpw325sVb0wwjlE2zjMJjbnKXrG3/Vg672Jw+uRJsBDdnW/jdKJsbtWvK7RfV5bsbqTAjs+xo8KIoc7wTDJa8OvKBrojkrv5O7iOtOAPSPPs9alCcKEAAAAASUVORK5CYII="
+  },
+  {
+   "id": "adventure/kill_a_mob",
+   "groep": "Adventure",
+   "titel": "Monster Hunter",
+   "uitleg": "Kill any hostile monster",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA3klEQVR42rWRMQrCQBBF/4qVpSAsaWyEadLYWIcwjZfKJRK29QRb2+UUKSaWEsJewHqsIlGii0F/twt/5s3/BjPEzIq5YmYdZK3VWea6rr8f8DOziPzJzMz6mi4zq4h8NC/GDyJ6VMTMWlUV+r5HkiTIsgwhBBPFdc6ptVZFRJ1z0ZsXU59FUaAsS+R5Ht1spiiICG3bommaKPYTwfGw0d3qAu89ACBNU8QqW47N2X6N07lDCDcDQIchAPQdyXJIfbu64HTuINebATBGjxMQEbxvhs1PimVgxjdGe57QHdtPrucQZhe8AAAAAElFTkSuQmCC",
+   "tijd": "2026-12-22T18:24:35+01:00"
+  },
+  {
+   "id": "adventure/kill_all_mobs",
+   "groep": "Adventure",
+   "titel": "Monsters Hunted",
+   "uitleg": "Kill one of every hostile monster",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABD0lEQVR42mNkIAPw2Zv9ZyAX8Nmb/V/y98P/JX8//OdQVfjPRKrmaft2MbSf2kO+zdrH18BtJ0uz8evTNNLMZ2/2Hz10+ezN/hu/Po1XM0ogsqvIw6OIz97sv+qaqQw/7jxk4FCRZ7hqFcrw4/YDRoLOlesq/8+hqvDf+PXp/3Jd5QT9zIhugIC3IwMDAwPD95v3GOQ6ygjazIjNFewq8gw/7zxk+PXsFUFno4SBp5no/yj+FwyfD51mYGBgYGCTEmMgFGUsyJodDIUY5m9/wvDj0VdGBgaG/zBDGBgY/uNyCQss1OX5XzDM3/6E4QZEM7LTCbuAXUWeYcGhVzCbUQChMGD59ewVw69nr8jOnQAPcZ16N2XJuwAAAABJRU5ErkJggg==",
+   "stap": [
+    6,
+    42
+   ]
+  },
+  {
+   "id": "adventure/kill_mob_near_sculk_catalyst",
+   "groep": "Adventure",
+   "titel": "It Spreads",
+   "uitleg": "Kill a mob near a Sculk Catalyst",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAB8ElEQVR42l2SMWvbUBSFPwsNsbEQqoqbYmMIaHKwPcST7AwJhIK9NkvXDm3J0D9QMIEOXT2Ukv/Q1YUsyeBaU4ZGoYZCICBsHGQLI2LsQE3dQbwXyW95j3PPOffcy0tpz16siR01nZHvuW6QDWfMdYOt+1GiLrCUMFDTmQRx0wxgtVzwuJ0nG84kpsS7Wd1zHrfzCcGm+O/7t8x1Q+IpI7+zFsS4u8BEsmw4kyZb9yPUdIZqo4VSbbSkWzyaiL9aLqQYkCOulgs67SZKp91MkFfLBXPdoNpoJRampjOJnajpDNd/fqH4wUiSBSEbzrj+2ZWRre45c91IjCWSqwAHhwUqxTe4Xkj/xpEz7h0dA9BvvYrGAPaOjqkUdUxL4+VzMzKwSya5/QoAH0+hj0O9bNNpN5+wG4d6oyUxP4h2kTo9+7K2S6acLWfmqb3+xI+zD4k/0Hz3javvn6UQwBkEUQJnEGCXTMbTCQD1ss3mqZdtKR5PJ9z5CsHtA8rlxTABjqcTKkVdYuIWmDMIpKnrhVGC4PYB0NjJ/ZPFuPjOV2KYIrsDqJWijuuFRCvUZEGQTCvCXC/EtDREQ9cLOTgsoJiWRs8f4nqhFIu3EAthXNzzh0//4KS2y9er3wD0/CH7uUIsFVxeDCPBBVJ4UtsF4D+mGQr6QbemngAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "adventure/lighten_up",
+   "groep": "Adventure",
+   "titel": "Lighten Up",
+   "uitleg": "Scrape a Copper Bulb with an Axe to make it brighter",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABrUlEQVR42n2TP28TQRDFf7GMD690Pv852ZECUqwU1FQgpaKJ3PAJUqZNQZeCVHT5EHwACgq6KB0SkUyDRREEOkW2ZDnClp07e2HPmytCYW5v7Th51WnezOybN3Mb/XeHt/yH1CGuU0HqEADXqbAKqUNmOuEmVgzCP+QBBrMRADex4qR9ZpKPWnu4ToXjTx9M7ODlCwCiOEGqObmU2CrVieIEvyR4tuXjlwTjaEp32AMwsWZjmyhOTMNc+nKnF/D7emqImivwyx6Folgawc5TWi9GeN/+ahL8UlYw08kdDz5+/7b46MPz+pNFg7Sw5mbFE6mML7aqmiuYSMV4tojn7e5pUYru1eheLkXedtYve0Z292rEMJyabYyj6VJhoShoXwTZFuyZbdmrsDdgFNgm2jhq7QFwcnq2lt99uvOwibZsm7f9yD1koo11xUsmNhvbdHoBn7s/l5TYM0+k4s2r13R6AfWql5kYxcmdS0xRLj5ae4mp0XmAv3ONVHM2qx7n/UtzJPYZ/xqMAahXPdNUOA4bP97u3365uMQVj5Fqbm5cOA5KaxoVL/uVV3iAf3Uz029IbcphAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "adventure/lightning_rod_with_villager_no_fire",
+   "groep": "Adventure",
+   "titel": "Surge Protector",
+   "uitleg": "Protect a Villager from an undesired shock without starting a fire",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAn0lEQVR42sWSMQrCQBAAJ0eOE8ELWKTQKq2Nv7LyFYJPsfcZ1taCoGCRIiEXlCxXaKMPyF7h9Ds7C5vdd9s3X3ppWe0PGSPIf4NBIt5ZxmIAgkSujxoNppcW7yzraqkS5EEi58uNzfGUqQoAZtMJWox3lmpR6gUkYgDqptMLgsSkgtw7C/MirUD7RACmbjr616A/oZwXPAf5X4FJ2Q7wAYTOOq3teJWiAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "adventure/minecraft_trials_edition",
+   "groep": "Adventure",
+   "titel": "Minecraft: Trial(s) Edition",
+   "uitleg": "Step foot in a Trial Chamber",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABxUlEQVR42pWTX2vTYBTGf2tC/oe0FLZot4plSNnwQmGgXnnjlVd+Eu/01k/njeAuRsooo0LWsjIJbUjerYmm9SLmNZkV3Ll6zzmc5zzPk5ydDx/fbwCC8YhXz0+IU8F9cmXv0cNPG9Xlx88VtmlxcRlyn3zn7bs3G783JJwEaLrC/0SeFWi6gt8bogKEk0A2toWmK+imU6uk5FnBfHZeArhtj2QZA9AfHNO1WwBEYk04CcizgnbHBeB2laCbDroJ2W1aApiGS0IJsLqJOZ1M0XSFdueBlHU9n25lpt4tGpZHf+BJWX5v2GBULalA1TpanhVyUNMVDMtjdRMTzK4a/lTsANTKnKpgWN5fG/OsYNffl1vrYGqyjKX+MqaEWzYtF1fy3fDAbXuYhothebLRtVucnp2RZwWG5fHsaafG6I+ZuumUDDI9xf+tFwC7I90PJ4FkVN+8XJS+qK9fviBOBZ5jM/pWAsy+Lzh+ctQYqvwAGOy5xKkgGI9Q41RwcRlyeNDn6PE+jq01BlOR49ganshlLU4FkViXEqD8oyKxJhIJXbtFMB41vv/nr19kHok189k5fm/I4UG/PKb6kVQa7x7Ov/q/AFyw8TU4nhsFAAAAAElFTkSuQmCC",
+   "tijd": "2026-12-23T00:48:32+01:00"
+  },
+  {
+   "id": "adventure/ol_betsy",
+   "groep": "Adventure",
+   "titel": "Ol' Betsy",
+   "uitleg": "Shoot a Crossbow",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABhElEQVR42p1TMUvDYBB9n9QUhVYSSgsuLbWDdIiCQ4eOzeIQZ3+CBDo5dHCteyFD/A9uFdGh/gOHohAEKTQgQkqItEubdDgHvZC2KVIPAgl37917jwuwYemqTPFvsQlg4M3QONzD0Atw9/IlACAVH7Ysi2zbhmmaQldlalSzP8BRAAAo5dIYekHyJsuyok2aptH95RHVK5noqe7vEPcSCZrNJrFkBhcVaWF4LTg+0DkvUr2SIV2VSVfliIQXLFcqHlYj947bZx/KbiryDACtdocMw0gMfItfSrk0Hl/H+PAXAzu9uMbDzRWW7Swo0FWZDvJpPL2N4fihAEAAIjArAUC//VUL8XL8ULTaHWLw0AvWkkQEg1EA+3MqODDDMATLjpO4kxCOHy4qGHgz8NFomkamaQpWwnaYpFbOwJ3MIxVCV2Xi5jR/gl6vt5J2UZGokN1GrZzB0AvgTkK4kzkcPxQCAPjK2MK6YqJCVkIpl0a37//9MyWRnB0r6PZ9/LuKihRd6Dd17L272vbQdAAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "adventure/overoverkill",
+   "groep": "Adventure",
+   "titel": "Over-Overkill",
+   "uitleg": "Deal 50 hearts of damage in a single hit using the Mace",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABUklEQVR42p2SPUtCYRiGr1NO0lAh2XIU7OsotAmRk9hgNIQKFYSbBEnQ3tDUEDS1RDRECTlE4dYQhrUFfQ02nExz0CFE/PgFvg3mQaVj6j29w3PdL8/FA13E4w0Ijzcg6Cceb0CcRGLi/u1bK1kJhrW34T94bT3IXTwOwO7+EZm0KlJqkmqlDMBAN3BKTZLP5/l8fyRynaBaKZPLqpJuQTNcKhZY9q8iyzLTs/Ps7Wwx53Jjsdk7r/D6/MKMooCiAGgwQKlYYM7lBhB/FiRuYxLUJY2Nm5FlWYMzaZXhkVFtVuok0WKzi8UlP5n0RwtsMpnJpFVyWVUa1IN9oUOx4N4kdnVATdQwGoeoiVoLrOvAFzoUDquTy4doffBXWDus+/NN9ElMeMKifZ2G+Z7hrtIvbGjctMPqZPv0jK/EsdRTAcDklMLF+UZnOTqRmsX0U/ADTs2ndCpsM7cAAAAASUVORK5CYII="
+  },
+  {
+   "id": "adventure/play_jukebox_in_meadows",
+   "groep": "Adventure",
+   "titel": "Sound of Music",
+   "uitleg": "Make the Meadows come alive with the sound of music from a Jukebox",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABRUlEQVR42pVTsWrDMBB9NYbGIJAdiokhlCYl0OxeuucD+j/9nP5B5wydstjQ0QZDZYJBxZSkAoPTqR1iKSenJOQt1jvp6e6ezlfPT4+/N+wanHmgUE1r1v09vf/V/MC9VKyFGm6Sl9YBfxjge7M1a9TK7Ok4hasF/jBAPB3to/rbRxdPPz6Nxp2FHMlma8T9Eil0u/F0hOVmi1nI4XDm7UvtxEle4n7kQ1QSq1xAVNLw1zQ3/vjDAJx5cKg5SV5iEc/x8vaOyThCxAZHnFanmvZwAWceFvEcyzQDAIhK/stFJa0XcmiPpzJTTuHQNz+VmXKqcfSgqKY9m1lzqrFamIyjsx5obiqgZJWLyz3oD4uo5FElfW6NMjVkfhthFvL91D3c2VPY8aJWlolu0f0sRa2QrSWytUTEBuaAbHaGy2ZnXVrUCn/Jtthi4vYSuQAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "adventure/read_power_of_chiseled_bookshelf",
+   "groep": "Adventure",
+   "titel": "The Power of Books",
+   "uitleg": "Read the power signal of a Chiseled Bookshelf using a Comparator",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABMElEQVR42q2SQUvDQBCFPzWCiSldgj0ET4IIglBP4t/yb/ljBEEQxMbQSw6lYdtss4FS9LBmu5sY6MG5hPd4mZ03b45enp+++S1VrQCIR2O6nMu7XADw+vFpCS0VQxWK2NPc3V6ZBgDTm2vbfVYsPFzrHVk+72lqvTMNtFRWqLe19yPQ41oMcOz6OcSGq4nCk72FtrPcNB4GelyL7RJDEZPlc++FQpa9aQpZ9qYL4tGY6Wg8HGE6sbsAiNKJF2ugqhXLdWViOo2odel7dRZmsNEZS6WZYFYsjFcaO2KbeddGKGIkZgepSPYxPj7c27Hf3r/8OxAJWT73NO2jgev33+7AHX+I01Kht/U+RjdjLRW1SA6/Ay0VWSffP++gg+WmIViuK9LLC68rgDg/875D9QN5vg2Ev/Jm/QAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "adventure/root",
+   "groep": "Adventure",
+   "titel": "Adventure",
+   "uitleg": "Adventure, exploration and combat",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACIklEQVR42oWTP0gbURzHPwkBB5tEiuFwqVAoHVxKqUunu6ldK4RkMRRChpAOjVVqC/XfkrZq0sF0OYP2CiUhYMHBpUPEuf8yFAdBiIuIVznvckPI8DqEe81Vsd/p3rvf+77v9/v7vQDA2vyk4BI8WfwY4D8IeR+5/LTvR7m0wlXkAI7T/ksA4NjnGBWdRDLuEYpEMs7A4BAd1+Lk5BRFicn6dX2DoLcwj1sYFR1VU1nXNzCPWySScWrVOkZFp1atA1Cr1hkYHGJgcMhvoVatk0pn6LiWXOfy09KaY58DoAJGRSeVzvgJUukM4UiUcCTK7NzCpZ47riUtHB0eYJ5ZPQLHaXN0eICixKS0cCR6IVBVUxm7cw9AEoUKU49E7mm+LyQYHhn1HfYOlksr7DZ2pXyAUDh8Td622+jlYB63ZIGqqdy4eQvHPieRjEsrr9+UkH0WVlOszU8K+2hPCKsphNUUS+Nj4sPDu+J0f1sIqyne378tlsbHxOn+tnj2WBMXBulf3xPLU2zNFNnJ9wI1uyGyRoHhkVFmn+cBxOpmIxAE+PXzq5wFD4oSI2sUcG2X1u8OE8tTeLVe0ABBx2mjKDFUTaVWrVMurcie7+QXMLs9kXsv38pJ7FcaBCSjqqkkknEW5+b58f0bru2SNQpkjQJmN8TWTNHXIZlB+V1JbphnFqubjQAgHuSS8tZXXz753oyHK59rf9r9GL7eU/yi+DnwB9ZY86Ti4rO5AAAAAElFTkSuQmCC",
+   "tijd": "2026-12-22T18:24:35+01:00"
+  },
+  {
+   "id": "adventure/salvage_sherd",
+   "groep": "Adventure",
+   "titel": "Respecting the Remnants",
+   "uitleg": "Brush a Suspicious block to obtain a Pottery Sherd",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABPElEQVR42r2Sv0sCcRTAP3dEpZuJEKgQBQ5FusQhQTjfEg1Gg0VjQyBBU/9ATi21uDa4lFObg9AoEoU2FUcGd/aDujMIuqLh23SHptlJ0Ju+fN/7fHiP9+CPIXkpymUzwnnv7BekgQS5bEZsLKcwdRujZVG50miXDXmBnUjEwyTiYUzdplipAiD3g9NJBQBTtwlGfW6uWKm6o8j9OghGfdTqzY6/Wr1JOqmwvb4ofhWYuu2KHDgSGOuokfu1b7QsF2iH86Uye4cn0o9bKKgxAaCsbWK0LO6sF5SpSfKlMoAL9xQU1JhYWVpFTM9xtLsF8yrnWqML7ClQlZBYSAS4v/gkHQtRvH5ieGa2J9glcODLm1cioVHeNTg4a0ieTtmBm88f+Edkjk8fuX1483TmHVsYFOb7/BPjfsF/xxeW4HwHLQvFkAAAAABJRU5ErkJggg==",
+   "stap": [
+    0,
+    2
+   ]
+  },
+  {
+   "id": "adventure/shoot_arrow",
+   "groep": "Adventure",
+   "titel": "Take Aim",
+   "uitleg": "Shoot something with an Arrow",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA00lEQVR42qXRoQrCQBzH8e/JyrAJhhVhFoUlg2bDFV/AV/BZfIBl38GFlQWzyTJYGzhBQYxqGmca7OY2d/hvx/0/9//9OfizhEnzajFU5XN4vAvLBC1nA9LrGwDXsUlvLyV+wQK5js0uvGg9yfkpRBMez9fkWcDh9NAAgJRSRVEkAKwm7HkeMZDsfW1IGQP0GnEc4/vtuDZBngXE0Al/Rd9uJmo66qvqnZRSNTltheKLTCZrD7iObYRb47fFrk1Qjt95cnUFU6w9UOxvgrWq+74u9QH24GnZtjpxygAAAABJRU5ErkJggg==",
+   "tijd": "2026-12-22T19:34:36+01:00"
+  },
+  {
+   "id": "adventure/sleep_in_bed",
+   "groep": "Adventure",
+   "titel": "Sweet Dreams",
+   "uitleg": "Sleep in a Bed to change your respawn point",
+   "soort": "task",
+   "icoon": "",
+   "tijd": "2026-12-22T19:24:13+01:00"
+  },
+  {
+   "id": "adventure/sniper_duel",
+   "groep": "Adventure",
+   "titel": "Sniper Duel",
+   "uitleg": "Kill a Skeleton from at least 50 meters away",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAiklEQVR42tWSMQoCMRBFP2In1kIKQSzWzsZ+IIxn2bPsBZLSY9hZ5gwpB5Rc42+l2E622t8/3is+sLqllEiSqkoA2HrAGCMAIOfsN6sqp3FgrfVndxXcz288nh/sry+/fRoHXo47fku64UXmlcBmxlKKC978w601hBBwON382SJCM6OIsPvni+DezTajRniklA27AAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "adventure/spear_many_mobs",
+   "groep": "Adventure",
+   "titel": "Mob Kabob",
+   "uitleg": "Hit five mobs in the same Charge attack using the Spear",
+   "soort": "goal",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA30lEQVR42sXRsUoDQRDG8f9JUkjSClMZsFkDW4r9wjYibHMEYmWZZu9B8hyp7wXkigTyAnZ3b7CBpPEFxu5AkFzcFE47/OabYQoyynuv5ELvvbZtq6qqIqKjvyRWVYUxBmMMMUYARpdA5xxlWdJ1XY/ruialVNwMpTvnsNYCEEIgxsjheOr7ZzdomqYA1FrbJx+OJ/a7LSmlYnAAwPjrkxACi+Xbr/2zJ7w83+lMbpnPpux3W4Af6Qzh9cro4/2k/7mIqIhoFr64/g+v5pPr8Mf7kzoZ5+HN60MeBrgKA9+vC2m94JIKjwAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "adventure/spyglass_at_parrot",
+   "groep": "Adventure",
+   "titel": "Is It a Bird?",
+   "uitleg": "Look at a Parrot through a Spyglass",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABU0lEQVR42r2SP0tCYRyFH1NqcNKspsgCQb3ZIgVKZNBaLZf8Ai5mHyEQ+gai4OxYQxBGbXe4cziJf4awG07XbrboUBC/ButSmH8g6Ewv/N7ncOAc+KMc035s5ePy0OwCsFds2pxrWni3us6CEmYzEkHjRL6bjFUp6ZGekZJoLidpTRMRkbSmiZYJysQEpaRHdrZDADzV6twBx5+31aAXgJlJ8OJhiE65Qf30fWBSrXJ7fjE5ejYRk56REhGRnpGSVj4uPSNlv8e2kE3EJOxfYf/MDUCn3OCrgaLe5rLWtznnKBjgqnRPwGmNhH9NcBQKiLoVpW480uhYgxq7z/h9r0PwkIGquOVAmaWgO1jzzttwxew6Ji5RVdySSSwD0LZMCvrgNA62d6AqblF8G8ALbcvkuvZGxexPtTQXgGHNofhAr3m4aXamhn8ouuSV6JJX+G99AMqIoa6naxXeAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "adventure/throw_trident",
+   "groep": "Adventure",
+   "titel": "A Throwaway Joke",
+   "uitleg": "Throw a Trident at something.\nNote: Throwing away your only weapon is not a good idea.",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAvElEQVR42tXSvwnCUBDH8e8TJ7AQQlohYBHELhOkTSNYZYGXWezysHEQXUCrkCoc6ACJS5xVLJRgTEDw2uPzg/sDvyjnnKqqjsIiogAi0j+sCzvn+gcMxgDWWg3TRF9x7zHCNNHtYadhmrxha60CTD6F1LcrM99jfzkhIhoEAVmWkee5ATBdcB5HulyvqIoSgM1i/ey1uDMgTBOd+R5VUXI/ns1Xd2/nnsfR94/zn9iMWhgwrZuGumkGYYAHLLym5ldQkQ0AAAAASUVORK5CYII="
+  },
+  {
+   "id": "adventure/totem_of_undying",
+   "groep": "Adventure",
+   "titel": "Postmortal",
+   "uitleg": "Use a Totem of Undying to cheat death",
+   "soort": "goal",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABX0lEQVR42qWTMUgCYRTHf0ZtFw653dBRSItLuLV0hGCJNDkELjlE0GJLU4tE7kljgzYEDY6RuZgQ1HLS1HBIncvHDd0NqZvBNfmR5ymF/+39v/e9977//30wI0JBZCW76gXx+zfvY/nzQZdThVxgtwplz19krIAQDgBL2hEAg14NgK5rybOpBQBsw8Q28qwlt+m6FrZhTtRgLoiMZUocb65g1h+wDVPGQQicIPFZ4vHthVjmlkGvJuPEXwucXz+haCqDXo2ua3FhfNDvfNOcZKPfNiEc9GScaGYLgHa1QbPeQlUjY7ZKDVKFHOvpDYRwOLg6QdFU2tUG7WoDRVPRk3GEcIjGlmXeyCIV9bAHoKoR9i7PWFjckU8YOvN69ywvnja/QiMaDIlKNuJ1XQu7nh8Zt98RCOHIvKmLdF8oz/YXinrYSx/u0u8IyTXrrbHuExfJD0VT/zfBb1H9GvnxA4kYmdCkRHFxAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "adventure/trade",
+   "groep": "Adventure",
+   "titel": "What a Deal!",
+   "uitleg": "Successfully trade with a Villager",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA20lEQVR42mNgGGjAiFMmmOE/Cn8tdrUsuDTfXvOaIe3LTAYGBgaGa6/uMbxkmPcfmyFMuDRf+fcILvTy7CkG8a4kBgZdNFdhGIBFM4ohGzANwfDClX+PGDIeTGVgYGBgmKGQzcDAwMCwn2EFA8Prvwwvz55iIOwFNHD55wMI49l7rPJMlEYjE1G2Q4G4sRnpLtj/9zoDw8U3DAxSgkQmpGCG/wzhOgwMr/8i/C0lyNCU2MJQZx7MwHAZT+JDMWSVzn+GqZr/Gaol/ovfTfqPLQ3gT8roGoiyeSAAALZUULcK9JKEAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "adventure/trim_with_any_armor_pattern",
+   "groep": "Adventure",
+   "titel": "Crafting a New Look",
+   "uitleg": "Craft trimmed armor at a Smithing Table",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAB5UlEQVR42oWTMWgTURjHfxdbCh2aa4ZGerYN0hLwwA4xFFQoFtwlg4NDQaGDXYoIBengVAoFsV2qtJLBIYND6CIUitiAguG8IUoo4UIg0UtNoHhJIRpSeg7pPXLxQt/0eO/7fv//+77vSfRY2U9bNkC1ZHDnwUupV5znxcfEE3tkfIrL4SgNywQgr6U8QZ6A0PaerU4Ps97SGQqOivO8lqJmmdxbfCf1BDjqyRuPAIh9jQMIkAPJ5oqsbKalPi8HQ8FRFk++8yun8ePWY7RmU4Amo7PktRRqGFaXsKVu9cno7H/AQVlhvnAGwHpLp1oyhAtfZ2DtvGCO1XqlDEDDMnkdOOLtVR/L/RFX3CVns7t13/bLCgElhL6fQHr4hg/B69z0/aH19wSA42KOu2dHzB/PMXa4y8pmWnI5GBmfAsAvK2jNJl8yGddTqiUD49sBG6dxdxtD23s2wPtrBVHEQVkhELjCz0JaBOv7ifaQnXcAaNdg4zSOOj3Mcn8EgHqlTMMyRXK9UiavpTwnUbRxQX+BX1ZIxtaIDgww9vmVq/9O4TrVBSCbK6KGJ6hZJreTzwBIxtbEIFVLBhf+hdWlGRtADU/glxWhuhN52lbO/GYh+9yl7jnK3aBO68DFgG5Q5+pOBvgHcYTTg0SAl1oAAAAASUVORK5CYII="
+  },
+  {
+   "id": "adventure/under_lock_and_key",
+   "groep": "Adventure",
+   "titel": "Under Lock and Key",
+   "uitleg": "Unlock a Vault with a Trial Key",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABQElEQVR42pWQz0oCURjFfzcGjHRUkBRHUSJKxWVEkEGUVhCFC3uJXqJFr+Br1KoHCBcuxGjTYvwDSaIzhCioLXLTtLCCppuOBy5czr3nx/k+gURHp4eW3es8G+i1mrD7iiys+n3kc9lpsGtgDoaofh+AZYcosgZbqRTVJ/2Xp4U0dPQ/f5dkAHMwpJg0MF6n5/sukxQAUChBPpdFC2kUStMGMgmZuZPZtiLxKN2XDgCReBT9UXe2RIBRfwx0OF9+B+DuC+R4BG9AZdQfE1TdP0BvQHUOqJSrIueZABBU3aQZUSlXxUJLBEisfDBPMwGraxtzIcqsx81Ygl6ryXEyRtjjsgCKDy3huAFAZv+MvfQ6lye7mG+TxRoANNp1rm7vAbipGWIhQKNdB+C6cECv1STscVn2EcR/4YukZsl8e4tPFI9sNKCoCLUAAAAASUVORK5CYII="
+  },
+  {
+   "id": "adventure/use_lodestone",
+   "groep": "Adventure",
+   "titel": "Country Lode, Take Me Home",
+   "uitleg": "Use a Compass on a Lodestone",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAB+klEQVR42l2TMWsbMRiGnwYv4S4gnBwaRA5C8FBTQxYv5QZDC0e3brH9E/rD2pou6dQaU8hgaOGglMZQREiHu3ow1wsC3+GxHYI+29Ei6dP3vXr0Snry4ePnf5t1zeFRCMBmXVOVBcfRKVVZsNt87Dg6BeDwKKTlFxffvzKdXgPQbp9IURxH5HlJHEdgLXle0u8/47zTY7OuaW3WNXe3NwBcXDwlDEOCIKBpGum73ZC6rtFai/Dd7Q3nnd4DQZYtZDdfNJ9ne/hpOqBpGnz+/f1f3nR6HPiEbveMMAxpmgZjDABJ0idNByJijEFrTbd7BkBVFhx4fGMMQRBgjGEyuSJNB0KTpgOm02ucc5LrfWp5dEBMTJI+SikmkyvBT5K+rF9evhaqA4A8L1kul1IcBIEUe2FjjBzHkzjnHgS8ee32CUEQoJQSxHb7RMY+7s1USm1N9C3LFiyXS4bjkRQOxyOcc8xmc/EgjiOcc9uH5BMB3r99hzFG5lVZkGWLvXmel2ittwSr1YqqLLi7vWE4HjGbzanKgqossNYyHI/4+eObPLo4jlBKbQm01jjnUErJH7DWCl1VFhhjsNayWq0k3gJ48erhWr58ukIptXecXQHv/vPkpcRaSin+/P4lidZatNZ7u+9SPhZseexdZX9Fj7/0cXTKeae3l/MfnVftgP26+iIAAAAASUVORK5CYII=",
+   "tijd": "2026-12-22T23:24:27+01:00"
+  },
+  {
+   "id": "adventure/walk_on_powder_snow_with_leather_boots",
+   "groep": "Adventure",
+   "titel": "Light as a Rabbit",
+   "uitleg": "Walk on Powder Snow... without sinking in it",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAYklEQVR42u2Ruw3AMAhEz97Jk7Cbt3DFIAyB97hUaRLIr0qkvAo9TugkgM9TtkJEuM5jjJK5EBGhmdHM2FrjmQeAeqfunHPn6tVg5MIDWTAjbODuz16iqlRVHu1778TPy1gAN682SEG/sZMAAAAASUVORK5CYII="
+  },
+  {
+   "id": "adventure/what_goes_around_comes_around",
+   "groep": "Adventure",
+   "titel": "What Goes Around Comes Around",
+   "uitleg": "Kill a Frostbite using an Ice Ball",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABRUlEQVR42s2SsUsCcRTHPxcOcpxcHocEggg6CJFFRkQ0NdQSSFNODtG/0dTW2t7QdE0RNDU52lGQm5CRSUIch3aUV02/htNLz9O13vb7vd/n+977vh/8dUjTkqXDWxG8M45WRpjINGB9Y5nNee/96xucHJ+PFYkELw72CszN4kN3T5CMgxIN7zIyXD2by6FEPchxBZbtktBlQCIZh4XtHcAQl2clf4yZYbWELvPxNQqrsgdXaj2ajRaxTJ5i2RChI6iyRKXW88UGcLsLzUYLx+4A8P3uhnuQjIPjyiPndhceWr2Jm/IFPp8bKNECqxmJqxuvXbOfS2dTpLMpanYHVdewXiZswXwUmNW63+ogBuDi2hIA1n11XKDvrIhl8qi6Nibi2B2aATj0JxbLhvDW9Wucqms+eH2xL00V2No9FWFmBcH/Ez9QYn0j4XUnAgAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "adventure/who_needs_rockets",
+   "groep": "Adventure",
+   "titel": "Who Needs Rockets?",
+   "uitleg": "Use a Wind Charge to launch yourself upward 8 blocks",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABN0lEQVR42t2ST0rDQBTGfwndpA1lIq1IwF1FqLr2AAUFdx7AC4hHcOkRxAt4AOuyha5EtNhdV/0DCkIobUlGTTIbcVyEhrak0K2+zcybee/7vvnewJ8PY9XFzW1Dz+fnZ8fGWgDdgdZbJZhOPQCkDJBS8jqKMkHM5YOH5yajKZRKLlbBRQgHIQTloskk0Lo70AvKcrNNq63100udctEkh8dwGKRFQjhUKntECu4bdTIBNjeS1c5bSBkghAMkSiIFnc4jYaxSstqhYSx48OZpXbCSwoRVpCxSSsJYMfn84aR2xFcEBztLAPMGRgpU5KUGhrFiv1rFKrgLzZlTuLq+07vbNnbeSpUI4fCNy9iHmfSVAK221r1+k3LRxM5b6bt77yGXF6fGWh9pNqqxD71+E/8jzmz+J/ELeE+DfoZuprQAAAAASUVORK5CYII="
+  },
+  {
+   "id": "husbandry/balanced_diet",
+   "groep": "Husbandry",
+   "titel": "A Balanced Diet",
+   "uitleg": "Eat everything that is edible, even if it's not good for you",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABM0lEQVR42r1SPUsDQRB99wHDgR6CiFscSrDJ9YJWBqwCtvkHafwDaS3T5C9Y+ANSGrAKmMrCPgYkh2AROMGPBJdNLm6KcJu7vTvOQhxYdmbfvDfD7AD/Ya2qKYsws4x8deLKIKJC3C4T4J8zdJ9/jCI8F7je2ZcAMGIhgohQsQUAoPOUFTJ14u3ugWy222AWIYgI9TcXl+9HqIUeWlVT6vMwkmRmES6cbeD8DDg93mQ9PAL9AXp8ivu911Q3+TPoD9YnYePFfC0eekok9xfGi3nmjn0A8G1C8LKVFRixEAAwjIQi9PgUw0io919/YzLZtykV60KGvnG10MslxvHN9we6/Mso7GCyFGDWhuzbpCpPlqJ8kRqOK+vkgFmkCLF/J3iqeuEmNhxXVg5nKo6nrpP/xFYgQ4tP+ztMDwAAAABJRU5ErkJggg==",
+   "stap": [
+    7,
+    40
+   ]
+  },
+  {
+   "id": "husbandry/bred_all_animals",
+   "groep": "Husbandry",
+   "titel": "Two by Two",
+   "uitleg": "Breed all the animals!",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABWklEQVR42q2TMU/CUBSFv9amER1MWyZWXLoSJxN10c3BKAl/gMTECUZ+gSOurmwkQgxhZJLRhLCYhgiLQwfSQlyANNjn0IAgLWL0TDfvvXPPuefmwR8hrbvMX2wLANv1KTe90LfyugbFx4lkuz4JQ+bKVMWsaeYoqAGUMGLmSBUJQ+at46+cA0ydHxyUm55kuwF51kiJB7Xt+lSsr3EiR/h42eK+dMLN5S4zVdv16XS8+TiRIdaymji8PsBP6gC81xsUciO6ypikoaLEg4YVy5MiHfhJnbhWBEAzU9ze7bA/jdFzPaYO9NzAiRKmbh7Lc7LcGzC0WlhPQSZJQwWg3Udq973wLeydn+IM83MyQKk6oauMaVtIixkoYerflUvVCQ+D8TyvxS2sONDMFMN6A4BCbgSwRI5ELasJ5/lMvJYMUctqIq3HxCZ/YcnB0Gr9TnURaT22seq/4hOJd5s7WYccHAAAAABJRU5ErkJggg==",
+   "stap": [
+    2,
+    26
+   ]
+  },
+  {
+   "id": "husbandry/breed_an_animal",
+   "groep": "Husbandry",
+   "titel": "The Parrots and the Bats",
+   "uitleg": "Breed two animals together",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABaklEQVR42pWTMWvCUBSFv5ToINVCByE0iJMhhE5CK4LgUOhW6uKPyOogdMlWcHDtj3DRH+AgCGJdi0icJCgBBwcFBzOkQ3mPWKK1d3nvPt6559zz7oMLo92shHHnV38B67VS6NjFUMtlYwtdnQMCmFqAYeXxvTWOXQwbraESVaWeY3fsYphJpzD0JL4HhpXHsQlFwUZrqJxUYGoBmXSKallnMFqi5bL43poo+GwLhpUH4CZ1/ZPryaO13ayE9VopPGtitawDoOWyDEZLqQbgcx7Q6Y4V9VTvgn0y30gPRDEAc7egXivFm2hYeSn1oXDLZL6R7NvdnpmfABJ0umNFiWOf+Qne7XsAJvMNvreOAKHTHUucGgc2tYC3jy9en+5wpwvJ+FhIsN3tjwgVMTSmFvDyXMBdHuj1V0eXBKMYruiZKt5cgEXvv6XG5bJAJp3CXR5wpwvcKdKgSz6ZnINefyVN+ndEe4vuL4lv6Byfila2R58AAAAASUVORK5CYII=",
+   "tijd": "2026-12-22T19:23:43+01:00"
+  },
+  {
+   "id": "husbandry/complete_catalogue",
+   "groep": "Husbandry",
+   "titel": "A Complete Catalogue",
+   "uitleg": "Tame all Cat variants!",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABDUlEQVR42qWTIU/DQBiGnyObx0w0WWaa2boZ0r+whCAn+AUV4PgJOBzVIFCE8AdwB6auDVSQM0uTEzP1FYdg1/TorTD2uUve9/2e77s7IYTgkDraR/x6d2Ger8/MvwOOw5h5vCJNlmbvgHf5aABqJQmm4zZk5BNbzNOrJ2GFtZJs9BoAXTWtduQzz+MVAGnSmGgR9oxFqXYH2KqVxJonwYyNXlOUituXDzG4RF01fMoHAMfcxe6WQ5AmSxMtwtZsRwGJrtTf3kGefQutuVaSPFNefIeg2z3PFNGWYhe6l+Dk/AaAYDrubd3XvRfwdn8JwCSYtaMMmZ0RilI5ne1dD5mdgK3Q/Dj/WuLQ7/wF8+CM1jsyhgQAAAAASUVORK5CYII=",
+   "stap": [
+    0,
+    11
+   ]
+  },
+  {
+   "id": "husbandry/fishy_business",
+   "groep": "Husbandry",
+   "titel": "Fishy Business",
+   "uitleg": "Catch a fish",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA+klEQVR42sWTLWvDQBjHf1c2EWrCIBAxkqhRO5HA3MSZwNinyGAfZraxs7NVMxHxMVlV3ULaQk0gDFr7TKWUNdeXMdiZg4Pf/+XhOfiPkySJaK0F4OI38HI6YbHaADA4B9Zay3I6wXet7dvgHPjy64P72yvysuH65u50gV349X3BrF6rkxOY4CAIjgsccj6aoIN91+qFbds2C+zCedn0Ordta44eR448P3oy8oZi2gVjhThyxHctHp7GvIzfCMNwT6Sqqv4ZxJEjAHnZUM/nxtlkWbatpH7Cn6sNs3qtOueiKBSAiIhSSnX3nvLIGxo7A6RpKiIif/4zvwG/ZH4XllmhFQAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "husbandry/make_a_sign_glow",
+   "groep": "Husbandry",
+   "titel": "Glow and Behold!",
+   "uitleg": "Make the text of any kind of sign glow",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA+UlEQVR42mNgGPKAkViF4gEB/2Hslxs2wPUxEau5SoKfYZmNIUOVBD+KYUQZ8HLDBsa2Fx8Zrty5x9D24iMD08OHDCS74J+yCkPbi48YcizE+FnC3ZOBW06S4TYDAwPT3Tv4DYBpzFxfwLB+xk0GbjlJBgYGBoYbO/YwMLOxMTA9fMjw/Px5RqyxIB4Q8F86MJCBQ0QQxdAbO/YwWBb6MJwpmoZhADOyQj5OzoYPXNwMHMxsDGz8vAxuXnwM71gYGZ6fe8DwfMVODM0YXnh+/jyjJAPD/1f79jL8k5dnOK2ZxfD++g8Gln174fJEJyRJQ8P/yAYzDF8AALYzV/npWyjOAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "husbandry/obtain_netherite_hoe",
+   "groep": "Husbandry",
+   "titel": "Serious Dedication",
+   "uitleg": "Use a Netherite Ingot to upgrade a Hoe, and then reevaluate your life choices",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAzklEQVR42mNgoBAw4pP00rT7D2Nvu34Iq1oWfJptgjwQAusY/mMzBK8LpEVE/zMwMDCEBkcziImIMaxZs5Dh76/fDIbCAgwLzpxjJGgAskFOTh4MwoLCDMz3LjOsOH+J4emb14wMDAwMTMQY8PTNa8ZLp48yvH3/luHO99/EewEG9BWV/hsKCzDsfvAYbiDR0aSvqPS/2NX5Pyw8SAL6ikr/E0yMyNdMkc3ODsRpZsSmmUdCkuHB7VtEBRYTumYReUWiNVPPz7DURrZmSgAAFCpW4CFs8fIAAAAASUVORK5CYII="
+  },
+  {
+   "id": "husbandry/place_dried_ghast_in_water",
+   "groep": "Husbandry",
+   "titel": "Stay Hydrated!",
+   "uitleg": "Place a Dried Ghast block into water",
+   "soort": "task",
+   "icoon": ""
+  },
+  {
+   "id": "husbandry/plant_seed",
+   "groep": "Husbandry",
+   "titel": "A Seedy Place",
+   "uitleg": "Plant a seed and watch it grow",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABaklEQVR42pWTMWvCUBSFv5ToINVCByE0iJMhhE5CK4LgUOhW6uKPyOogdMlWcHDtj3DRH+AgCGJdi0icJCgBBwcFBzOkQ3mPWKK1d3nvPt6559zz7oMLo92shHHnV38B67VS6NjFUMtlYwtdnQMCmFqAYeXxvTWOXQwbraESVaWeY3fsYphJpzD0JL4HhpXHsQlFwUZrqJxUYGoBmXSKallnMFqi5bL43poo+GwLhpUH4CZ1/ZPryaO13ayE9VopPGtitawDoOWyDEZLqQbgcx7Q6Y4V9VTvgn0y30gPRDEAc7egXivFm2hYeSn1oXDLZL6R7NvdnpmfABJ0umNFiWOf+Qne7XsAJvMNvreOAKHTHUucGgc2tYC3jy9en+5wpwvJ+FhIsN3tjwgVMTSmFvDyXMBdHuj1V0eXBKMYruiZKt5cgEXvv6XG5bJAJp3CXR5wpwvcKdKgSz6ZnINefyVN+ndEe4vuL4lv6Byfila2R58AAAAASUVORK5CYII=",
+   "tijd": "2026-12-22T18:59:22+01:00"
+  },
+  {
+   "id": "husbandry/remove_wolf_armor",
+   "groep": "Husbandry",
+   "titel": "Shear Brilliance",
+   "uitleg": "Remove Wolf Armor from a Wolf using Shears",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA+ElEQVR42tWRMU4DMRBFnyO6SKlSQThB5DIiEp0l7mCOQJW9Q+pIewgKd3Q0EWVYt+zILYKCAghdJOhMg6NdeZO0ZDrP6D3P18C/r9lkHJ1zMYQQQwjROReb894hWF1eobUGQESw1qqm5GQfPBr0OZ9OMzgJdwpmk3G8OB3Su75Ba70T7hQk+P75haH3ABksIhyMAFCWpQJIsIjgvWf9cNctaP5+K68q9f3fJtViztfPpjXLNnjbfGeR4mpJtVpmMEDrkc5TLebb3mjQB+Dp4z2DWwLnXLTWKoCiKOKZPG5BoBNuRUg5Aeq6Zv25H+wsY0w0xkSOqn4BHHKJQZsLnxkAAAAASUVORK5CYII="
+  },
+  {
+   "id": "husbandry/repair_wolf_armor",
+   "groep": "Husbandry",
+   "titel": "Good as New",
+   "uitleg": "Fully repair damaged Wolf Armor using Armadillo Scutes",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABE0lEQVR42uWRMUvDQBiGn0iX9AdEwcWhdKsUdPIPGJxdhCCdhQ7dFMWh4OIPEAQHNxe7FxyF4ip0KsWtNHcWIv2Sy3gOMVG0ti7i4AMHd/d+PN93HPw1zsdD2/ftabfrdFpNKyJ4yx6pSXHLLjtn584sQQmg02pat+ySmpRgFFoRwSQx4CEiuGWXoFa31dUVNjfW0UpTrVTYOjxxSgAiAoAKx4V5EsWsASaJ0Sq7i4xBK/0mz1gCaFxdOyocM4mywCQxg1GIVvrbt7/I9F0AcHBz66SeLbrn9PrDYv8cTXkcPNHrD7m7f/hqvTxuWICgVrefV15ztL9tf/xFs4rzJr/Hxd6unTfmopy2788dcVH+H3kFVFOAIINlyZoAAAAASUVORK5CYII="
+  },
+  {
+   "id": "husbandry/ride_a_boat_with_a_goat",
+   "groep": "Husbandry",
+   "titel": "Whatever Floats Your Goat!",
+   "uitleg": "Get in a Boat and float with a Goat",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABuklEQVR42q2TP0gbYRjGfyc6hEIIx0WEJBDkEIl0EQImlUMcjGCFDEXQ4RACnQIuzWgHHe2YNUsWHRwCYlAHh+CfIUtBjVKDCCrIJRzhINx4HeJ95kxqh/ZdPng/nt/7vB/PB/9Y0tvG2sqUA3Bz3+TwrC79DTDYr7n0eYaN/C7L8x+dt3fbBxfSHx2srUw5i1qMQqkKwNx0FICIEgRgr1LDMNseiNQtNsy2R7hTvvZMz+laD0R6Tyj7fQAMyx8AMMw2mXScQqkqAIOG2e4rNC2brL5AvriPIg+9eOiATMsWrgZMy2ZsdIKd8jWy3yemAmzkd8mk49TqLYAu0GsNAPy6u+J79ouwG1MDjEcVxqMKW8WKgIRHAhRKVSzD9gIAbMsgqy+IKe7ZDTk6uSeTjhNV5V6AC5lNfvLkYVGLCUhMDfDQbJBJx0VGJICEGnI2v6WE0Ocfxl3NfdycrvHQbPD43FklogQplKodB+f1J2n9x6HncVzxz1oDy7DZKlaIKEHCIwEen1v9k5hQQ87X1UnGRic4PjulfHCHOwAglVSdnK51epe31Oqt3s+UUEMi/66wu1JJ1eF/1m95JrZoYPbMRwAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "husbandry/root",
+   "groep": "Husbandry",
+   "titel": "Husbandry",
+   "uitleg": "The world is full of friends and food",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABq0lEQVR42nWTy47aMBSGv1igMMRI1ESKsgJUdnRVqWq3o676PPMWs+w79F16WbMbiWGFIoEHNZcmRYO7oMc1tPXm5D832yefo/u7mXvz7gWr1Z7lcsK3z0/cvh/z5atluZx4/25bkeb6Qs8WCWo4OhGuaw2w21YUtgMgMzEAhe14fKjpNaVitdr7QFMqqjryhU2pKOhoSsVuW7HeHIGzHwPRpw+vnBs47KHFjAd+V3to/XdddSQ6/ituxgN6T2+/k5kYZY/ERrHeHJlP+yh7JDMxhe1YmBsK213E280zh1GJAkhzTWZi0lwzHJ1Ic01TKm9lSVxWZmJ6cncAnbiLYerEMZ/2SXP9z3iaa5RMN+wqiTLMUMtJJU+FBf9rdH3C0O8vGJ5Edhb/tQ7z1LWjsJ0HJ+RBtHAidaopFY8PtQdFph7qwv4BSRqKjT7evnSAhyRqI/btDyaDG9zAeR3mXIDUvn5mPu2z3tT+9+QmZr2pfvvP4BS248CRplQMRyfaUhFPf14+pvm074EJwREtzIhNc32eQQhGUyp04jxxojMTM1skDEcnb3Xi+AWC8gXt4n6w7wAAAABJRU5ErkJggg==",
+   "tijd": "2026-12-22T18:38:32+01:00"
+  },
+  {
+   "id": "husbandry/safely_harvest_honey",
+   "groep": "Husbandry",
+   "titel": "Bee Our Guest",
+   "uitleg": "Use a Campfire to collect Honey from a Beehive using a Glass Bottle without aggravating the Bees",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABDUlEQVR42mNgGGjAiE/ySq7nfwYGBoart+4whO+8zUiSAVeefv//49Q6OP+5gjuDr6EIhnoWXAbcf/WV4duMBgYGBgaGdx8+MsjMuEa6/zaff/OfgYGBIbb/0H9capgIGfJ/oth/skL3ytPv//9f1oXgiWL/cbmCEZdm7XdmDFv+7GdQWaADF29TWMWwuNCOEa8XkDWzT9BnePyBmUFD6R+DhtI/hqoHYRjhwULIK7ICfxkYnMQhnHuvCQfi/VdfGRj2vYQ7XUPpHwMDAwNDz63FDI8/MBM2YNWBa6i2MzAwMOx7SVoMxPYf+v9/otj//xPF/l/Pl/jfvfbC/+v5ElhjghGfIehi6DFAFQAAJuR1Ks4/HZoAAAAASUVORK5CYII="
+  },
+  {
+   "id": "husbandry/silk_touch_nest",
+   "groep": "Husbandry",
+   "titel": "Total Beelocation",
+   "uitleg": "Move a Bee Nest or Beehive, with 3 Bees inside, using Silk Touch",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABiklEQVR42o2Sz0oCURTGfxNjIaYiLUyhwVq0kKRMgnITtOgFBF+jPyD0LK2jIugBWrRpkxElEgVWDDJEESSDM8kQWdNimvFOTtm3Ofd+955zz3e+K1mXqzbfkGOzDMLFQQ2AQjkPwJB42DXqfQldo+7xFwc1CuU8hXLeKyQ1dkr2zyQla3pr7SYKgK61SShx3z1dayOtlYo2gNmxAIhGwr+2b3YsYvIHAKnxJI2HF6T3+4rdNeqe/iAZcmyWyvoRzaeWxy3ls2xuzSGrVRUlG5zYk6Ayv7CIcXru8amJSdSqiqxrbXStl+Dq1LX2N+PGMZ/E6ZCKruHMwOxY3oG4FpFORFhemYHmlUNkcuwdng12QZSiDyk9onlFQokj+9t1JGg30b4iStZE4bpX8NORKovJYjFxLsFw7snbJy2ikbDP49HQB4/W8J9/woVU3d2w93eP+zxenhJGk8k5w3Oj+EeAQI/JRPxPZXL+6BZ4NbreRvT49m4qsOV0cgSAx+c3R8JaqWj/5vF/8AWUoKho3Dq9+gAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "husbandry/tadpole_in_a_bucket",
+   "groep": "Husbandry",
+   "titel": "Bukkit Bukkit",
+   "uitleg": "Catch a Tadpole in a Bucket",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABMUlEQVR42sWTsUrDUBSGv8S0FRRag6NDpYGsWeKWoeQtfAWfwq0IAX2CgnkMKQEDUnqXjIamTg4KcjO4pMFSp0qa3CqC4Bl/zv8dzn/uhf8uTSW6rrtW6UKIRr+hMvq+D0C/36/3r+sgrWr2fZ+ozNENg9bhAatiCcDefodVseSjKBi2j5hMJl8QvYqPypxOr4tuGDyOrrho5cyvb7ifTkkXCzq9LlGZqzOo7m0Mzzh/n/P2vOD4ZMClbGMPBpR3D408tjIIw5AkSQiCgFsATHjJOQXKp1c8z8OyLMbjsTpEAMdxCMMQgCRJAJBSkmWZ8oy6SrRte+fdTdPcDdhM/E1tAWaz2Y8GKaUaIITQ4jgGIE1TpXkTYPUhNTKor1Gf+O0KQggtCIIGJMsy5fQ/+UyfQj1+4QFIrekAAAAASUVORK5CYII="
+  },
+  {
+   "id": "husbandry/tame_an_animal",
+   "groep": "Husbandry",
+   "titel": "Best Friends Forever",
+   "uitleg": "Tame an animal",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABIElEQVR42mNgGGjAiC7Q6ib9X1PXAEXsx5dPDPfv32Oo3vWUEa8BMM3XL19gYGBgYLj58itczsNCF6shLMicmy+/MmjqQtiYtl3+H+BizdDKwPAfWY4J3UnXL19gUFRUwvDroosfGDfsOcqgqWvA0Oom/R+rAYsufmC8+fIrw/379xiWpdv+RzdEXZyb4ceXTyheY8FmU5w+w/+bLy9jGHL//j0GDh4+BpxhgGwIzN/IthsktTB8/PyFgWHPUfwGYBrEwBCnz/Bf8fMXhjNHD6KIsxCbYNTFuRk4buxgeHP+KIo4E1WTJbaQb3WT/r+u2Pv/snTb/3H6Av8JpkRFRSV4SP/48omBg4ePYQM00JD9jjUM2LRcGHbs34g3MKkOAHRXek0i2buhAAAAAElFTkSuQmCC",
+   "tijd": "2026-12-22T21:30:46+01:00"
+  },
+  {
+   "id": "husbandry/uh_oh",
+   "groep": "Husbandry",
+   "titel": "Uh-Oh",
+   "uitleg": "Have a Sulfur Cube absorb a TNT block",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABIklEQVR42sWSv0rDUBSHv4YscilxsZQ0oGS4hQ6OLYKb79BBcNc3cHHq4uyii1Ohu9ZZwQe43QIJWCrEICWDQe58HEJLMziEDj3b97vn3z3nNJZnbQEococoa3JyXFCH3SJ3AIiyJov2kl6+V4vL6C1s9wkaIiKz2QxPqXI41gKs+T8NINQaREQ+4lgG/aEM+kPp+KdrNsaIMaairXyMMSIi4syThM844f7hmjTNmL7crSteXd4CEAQ+hbVMxiMA3t8e8ZRiniS4odYU1uIpRRD4lTYn4xHnFzeVr6RpRmEtP+kXh11dDtFTqvK4GbDqbNM8pdgPOoRa03h9nspWW3g66ArAor0E4Oi7RR12e/5vmSprladak3d/iW6UNStCXf4DnsnDyRQKsIQAAAAASUVORK5CYII="
+  },
+  {
+   "id": "husbandry/whole_pack",
+   "groep": "Husbandry",
+   "titel": "The Whole Pack",
+   "uitleg": "Tame one of each Wolf variant",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA2klEQVR42r2SsWnDUBRFj2QPkMK4McETpEihxhNkB4+QEUxs7JARMoIgpUtP8FMolYQHEOIbWUjgXhI3lVT/H4Jv+eDAvY8D90xiYpU2VWJiDbfQB35cPjGbLzieDJvtqwCmPg1m8wWT6QP7twN1ZQEU+s7ouxt1ZSnyDIDAtf5z9ALA7n073j8On4ET3LWNurbRsNvr6/eHExPrT3BpU5U2ldRL6v3hrm1GWOqd4RCgyDPqyvLz/QXA9XJ2nhwCRKt1UOQZx5PhejmPkrhkVDlarQcp5CzJf+QXkZijt093ZMgAAAAASUVORK5CYII=",
+   "stap": [
+    0,
+    9
+   ]
+  },
+  {
+   "id": "nether/charge_respawn_anchor",
+   "groep": "Nether",
+   "titel": "Not Quite \"Nine\" Lives",
+   "uitleg": "Charge a Respawn Anchor to the maximum",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACuklEQVR42m2TO28TWRiGn5mxZ+LbjO+JSRCsczHgAYlbECgyBRIUKLTuadh/ARUVvyESJdpmlS222oIsAgQEUeTCzbkY2zgOmSSejJOxMzMUVhwCnOo7r875dN7vPY9QvH7fm288w3t/Gb2gcLDmZuwj+5/1+cYz8ukJBP30Dc9qGr0DITXeq3+nF5cfM5WY7GlC8fp979Xnae5pT6jUd5g1FvHwGOnL0q+FUcMysytV+oMqCLBkrtHytqkPPiJYu4VE+eqDa3tFvm5JLJpLiPjIR4Y5N5Zitd7EL0mYuzZ7zj7nx/oJeUFq1hbu0Dz6mSyiXlB4mnrI6l4Vl31y4RNcuTjAuw8NPlhLvKmt0OgYlNvLvFiokk4GuJgc7VkTDwoHh1xwhHO5JAsLm3zcLSHiYw8LVYrgJ0C1XeXtpzq6HjvaIKTGyfgGyGai1GotZhvdy5oYxY9CnyRzXDmGgES5XWb6/08Ulx8zN2MfvqCxv8FiZYOlbwY+/Mj0Ybomw+FjBCQ/EUUhGxhCIcQ3Z42pxCR6Qek2sJoGAmA7HQDifhUXlzYWYUUmm4ly9lSCtuNgs4uAdGhhbsYmpMZRRY0LJzMcj0UxOk0kJKJCis3WLnhQLu8QlhUSUhJN/GEGekHBahoY7jrvVuuMjWqMD/5BzKcRVyIEZZkv6yaZgRDpaBDT2WHb3ex9rN4Q/ShUOiv8+/IzuTMa+cE0nufhE0VyJ2PIisjLSgkbk6SU+jXGwonTBIix5lT4679FZFlEVfrYsdtsbdn8/WqhG6mQ4ualLJdKf3ZTmJuxsZoGmurn6tAwQeJsuF94XlplrdVku93iTbWM6a0TEaLcvpCj03Z5mnqIXlCOwnR34x+mEpM9fwd6SI1jNY3f6r58eoJ5umiW1l8wPnLnkN30IcLjP6L+3kY49Zp8eoLvgh4fjIf2oDcAAAAASUVORK5CYII="
+  },
+  {
+   "id": "nether/distract_piglin",
+   "groep": "Nether",
+   "titel": "Oooh, Shiny!",
+   "uitleg": "Distract Piglins with gold",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABEUlEQVR42mNgGDJgU4rg/00pgv/RxVkIaYKxPYosIWIMx//7zXnPCBNnxKfJe6IfVoO35m9igBnCiM0mZnlRvN75+/A1Q3XQDobuG/8YGTelCP73nXme4d+PeqLCgomjkYGBgYHh3496hgrjxZAw+H0zi4FVfRpOQ2CaYBrvL9zCIOdgjhqI/37UMzBxNMINQdf0Zs82hs9P/zHgjYXfN7MYWDW3MjD8e4hTE680E4OgqimqAe9vn2YQkfeC2PYtgaDG6qAdDAwMDAzdN/4xsvjNec+4iUHwvznDNhSTkTUyMDAw9JS/ZWBgQGjESAebUgT/m/uyMAiqmjK8v30aSRMDhiZkwIgtER0+8hGvpsEFAN+zd9aH7THkAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "nether/explore_nether",
+   "groep": "Nether",
+   "titel": "Hot Tourist Destinations",
+   "uitleg": "Explore all Nether biomes",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAw0lEQVR42t1PsQqDMBQ8pbgIgi4dI+iQFiz1O9wc/HXHQpEWoSSaIC0u6WSJTVLo2N727t27uwf8F0pKVU5S5drnJFUlpau9rw/y/kBdNbCZ5CRVddXg0vdwGgDA9XZ1NmxPrcH5NmFGCLZxrPT0jBCrqWEwyAFBGBlCG+ds8A18veZuXwAA5kkYwoU7FofVe77tmHFmGDDOME8CQRitTDbvCYwznLtudSzFCClGJHFiBHhLAynGF9lz7tn+1at/0v0YnpfIUzbDMrBjAAAAAElFTkSuQmCC",
+   "stap": [
+    1,
+    5
+   ]
+  },
+  {
+   "id": "nether/fast_travel",
+   "groep": "Nether",
+   "titel": "Subspace Bubble",
+   "uitleg": "Use the Nether to travel 7 km in the Overworld",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABb0lEQVR42o1TPUvDUBQ9KYEONW0oCZcqpFBwcnHwL4izP0AXcaqDFRcncXLyY9BJoQXd/Qn+gQ5dOhUKzVIeCeUlrxky1SG8Z16bVu+Ud++5595zLjEA4OX2ZIENcXH3YayrmfKj3bkuBIg4AoDCAULMfwlyYFjVmnqnCcfp2TnShIOxAESuwr+/dXUC2Zh/W9UaRByhXLHhtWykCUe5Yq9K2BTLxP54BK+1qxOIOFoBLstLEw4AIHLhj0cIZzwjEGIOfzwCkavWWydHkhFl+dL91fGifdkBkQvGAqQJ/3MTAGqQaVlbqsFrZclwOtFAyyEvonmQn7puA+kDYwG6vU889L6Nf10h3+w0mlq+BADDQV9pK2qUNafRhIgjjaQkxFydRYJFHCGcTjAc9DVTw+lkRZ4pzSKCOiUAMBZgb/9AERatrwhen58Qzjicuo1wxlXx6NDH9o4HIldrzss1bx6/jA3eFf6FTt2GU89O/AOAIK5k/5rMogAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "nether/find_bastion",
+   "groep": "Nether",
+   "titel": "Those Were the Days",
+   "uitleg": "Enter a Bastion Remnant",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABX0lEQVR42oWST2vCQBTEf9GFQuIiEdpS8Q/Yg4X00oP9/l9C6KWHJGBJhQTdJCAo6SG+ddVA3yW7b99OZmfG+3j/bKbzGQB5bhiN9L9rgMoU7H8zlDQrUxDokDROcAErU1DXG7YZ+P4YqUCHFwCA6XxGnhsCHZLnhm22xvfH1PUGaC8HOsQtc9ihAh1SmcLSkv3jc2T/5PYDHVpwgB5wpri2IFLSExbCwH2Kt1xMGrcpw109eZJ8j2W/1eBY9tmXGWpwQvaytoODk13XtF9z2OG9Ps0bEQRAPwzpqttz2atotSLPDdGNzwA/31+owQnfH/Oi32wW3GyoNE7Ob4zu1HY9d8UVoDRO6IkokgVXbXPY2bNAh1dpFEAlfndlwQVN48QycBn2bi/X9eaKrmgioDIj80qGXf9lL4q7lMXKLW0aveVi0ojPx7J/Z19XXzICoCQQmqH11vVbzt3SXLLyB9EaDXKopngzAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "nether/find_fortress",
+   "groep": "Nether",
+   "titel": "A Terrible Fortress",
+   "uitleg": "Break your way into a Nether Fortress",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABL0lEQVR42p2Ty07DMBBFT4Oxo6oVRa1asSgSKvwG//8fXUWwKG0I9mC3LIKD47RCMCvPXD/m3ExGz/ePJ601IsL2sGM9naG1JoaIdOvtYcdmvuzV1MvHO0YsJQXWe0SEvVjyuKQXN1fXALyFT0qlsBwBcCHgQug2Rj2/fHQ3nZ0ASqW6ovV+2MEFXT3dLgbMkbFyDevprKfFvSJC5RoUQF3XXetpWO/RWvd0myBY7ylEZHA48pdK9Q67ECgpftZKMXq4XZz+wpzramXGVDRs5ksiTuXavK7r1guy3DWszLi9wHLEet/n/H4xzQe6afUibzfm8bXImvoU97sQWg9S1pz9t1zlrCszZjKZ9DrKvehqBtRrve+7bSCtxc8WvUo1oB2kdObzmTg3YGf/hf/GF+sD7PCJaawkAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "nether/obtain_ancient_debris",
+   "groep": "Nether",
+   "titel": "Hidden in the Depths",
+   "uitleg": "Obtain Ancient Debris",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAB9UlEQVR42m2ST2vUUBTFf8FMTQaJixcbQlqhlJlVikVCcaW407orbrtxpZt+Br+FfgFdSXdFF6XQdlPKLAr+gxmljDNDTMnbBGxCZnRcTN9rZtq7ecnjnXPvOecam1E4toQLwGDQI88ybMcBIEklnisIgkUACpliCZcf37+yMO9hCRdTgQuZEgSL+JGP12yQtDsc7u1OAS3hUsgU23H0t7EZhWMu6sHGBkm7QxzHAPi+TxzHFDKlWrLIEZYNgLEeLo+FZVOdZLb6Z4keefXRw4m8i0ameqSAssgBEJZN/ywhK4c4czWWwhUATvYPppqYeZaBZfOt38dzBVG0htds6Acf3r4hK4ecfvl8rQxjPVwe51lGVg559uSp1q88UIa2Wsd6MgWWRX4pAZgCq391pyJVEtWpCZy52lRk6lR3L7a2psiTdmdCEEVr7Hz6iDNX0+bMgpfCFU72D7iujMd374yzcsj9e6ta89H29hWzFGG1CpleShgMelQXSkXGoIcscoIKSJFZwp1MoIAL854msYSL7/sc7u1iO86VKZRc8/nLV9qUVutYr2ghU05lSlYOsWe6K1+8ZoMbgWm8NsoSr9ng9k2bn7+61M2a1v/nPOdWvU4+GlE3a4zy8wnZ33/87nYnHqi8q+ssLFtnP7udO+/faU/+A8fmB9XKAwQXAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "nether/obtain_crying_obsidian",
+   "groep": "Nether",
+   "titel": "Who is Cutting Onions?",
+   "uitleg": "Obtain Crying Obsidian",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACH0lEQVR42lWTMU/bQBiGn4vDldgeHFSJwa4lRNEN3kBIIJMf0A2pqFQVg39AO3QiSyemDhUDf4AhYsnSH9Etgo2hYogEeIiECAPEVdr06xDu5J50ku8k+32/532ttBfIdDbBrkwdctU4wW+1mVRjprMJuXnLXTViWF4AsBKv87K1zF01Au0FAkq0F0gUJgJKMtWVTHUFlORmT6IwEe0FUui+mLTz313Tqm++fgPAXTXi8vor2vMx8c5cBfBbbVb/bPP9/jMswcNjifZ8yFRXcrMnJu1IFCYShYmYtCOF7juVKEzkaPHWOS103zlUoMSkOzRvcsqgR/x0MHe0sAHAamMbgC+/Xs0Vn9cH75SzWQFW9WjxVgrdF1BO2e5C951Le2cdUOi+HC3eOqsWUm72JFNdsZBN2hFQTsTCdilEYeLo1h05pdrL1o1jALismzc571985Ftzi+WlFQCaNzmbCxucTt9h0h1G90PHopGpQ6IwZm24z8/rH5RBD4Dd6TEAo/shV40TAKIwdmXanR7PgUdh4opT52FB2Wc7RhQmbhSTduYjRGHMpBqz9vcTZdBjd3rM2axwda6XzNq3cTe155PFWwBclj0eHksG6hw/aLveA6wN9xk8fzR+OqAMekyqMZi041poM68nY7dNxKZiO0H9UK9vvTT23mX/zEN7gTQsWftTPTyWjv5KvI7fajP4fc6kGqM9n6vGCZk6dLX+B+T9QQigSqt7AAAAAElFTkSuQmCC",
+   "tijd": "2026-12-23T01:46:31+01:00"
+  },
+  {
+   "id": "nether/return_to_sender",
+   "groep": "Nether",
+   "titel": "Return to Sender",
+   "uitleg": "Destroy a Ghast with a fireball",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABe0lEQVR42s2Sv0sCYRzGPxcKhSiUl8bd8E5Sag63lENQoJDQ0qCODe1tTf0BTW7tQmstLUENDW3XkoPoCbYcqKTdFRgHgoINYvgjq62e6X35vs/zPs/7PvDXkGYNNiNr/dH9Q7ki/Urgk+iREI5BV2g0rA44/S+F5qbIHglFLJBYVUh4QA2GOEgnUcTCQDSw3J8pAKDI86jBELuLOr30Eb6ezXotT8oqoMjzUxHmJm9XgyF8PZvYtpd6sczuos7tW5xiNEtyZ4sT8TLmYsyBcAxipQvUWITcVZTj/RKX73u0XX58PZv78zNuZI2ZEbpCw1xNsF7L03b5yV1FyXivCYeDPD3eEdjIzo7wbNk0rA5tl5/btzgZ7zVqLEJFd6gXyyQ8UG9WBz8yAtdwYbZeJKBfl6v4/EtUdAcj2qTlQNd+xZA1UlaBU3N5eHZcYIiG1cFt3mEIDZpV3COzPGHA+r5IwxdeETKHGNzIgyI9m9ao05+rPFmYSeL/wQcLQYwNSM0XXgAAAABJRU5ErkJggg==",
+   "tijd": "2026-12-23T17:03:43+01:00"
+  },
+  {
+   "id": "nether/ride_strider",
+   "groep": "Nether",
+   "titel": "This Boat Has Legs",
+   "uitleg": "Ride a Strider with a Warped Fungus on a Stick",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABM0lEQVR42r2TsUsCYRiHn5MkpCGJEonQm0LIpcGiqYZbXBqaAifhAv+BhgjaCvoP2lwKWo8TWhys9RZ1cgvuNMQ4OASFprchTk66ywuib3tfeJ7f9718L/z30XVdNE0Tv176LTzoGvSH01kvERfWNE0GXYN8NjXXT8SFk+MOR7trtNouW9sH8QVBuP7Up2dPlNg3iIJVVV0sWJT8o8CH89lUKJxOp6MFQbjVdiOTL6onEioIg9cb15KpVgQgc3UjnudhOePv1vLehtSOc9IwTWmYppRKJQGQ+5rIGZKpVqS8X5z7iYkgDNBqu9iOM29+vgPgo7DJJFuk2WzOnqUE4dfhlJ49Ufxky7IUgNXbc0nufA3u3bjkcHTKi/GozASF3IoAkQPzJQDLvTcARvUH5U+28xPKBpjcNlgb8QAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "nether/root",
+   "groep": "Nether",
+   "titel": "Nether",
+   "uitleg": "Bring summer clothes",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABSElEQVR42p2TsW7CMBCGPycuJUWpUKAwdeEBOiExVbxFX6JPylKpYxcWxtCoJQomCbE7gCMnAVXtTfff7zvffz6L19HU9KXP4VixSrYsojF96WPtcKxqf5VsWU6mjZh8+04YCI8oCCiMJi5zkp2ibZY/HCs+dl91XLzcD02iFJnRlJVmKCUAmdEADIRXY5evCzwhDEDvfBCgOCe7do2Xz6NJR3Nc5gCs05RFNK65uMx5uLmt/XWaIgE2ak+iuroLo+lLv8G75wqj8eIy7yRnRpMZTU94jeTMaKIgqP2e8BBz4Zu/aG7zchaGrNOU5WSKlWPxRu3rWbTxLAxPBRKlKIxutGpvdPE13mu3a7G9zWp159RzdkPMhW9crW3tv2F5SdtjcNfoqD0LNybfk8/OtN2YfTY7K5cDTouUOc/U3olLC3bxL/zXfgBAoPxRjXCH3gAAAABJRU5ErkJggg==",
+   "tijd": "2026-12-23T01:48:04+01:00"
+  },
+  {
+   "id": "nether/uneasy_alliance",
+   "groep": "Nether",
+   "titel": "Uneasy Alliance",
+   "uitleg": "Rescue a Ghast from the Nether, bring it safely home to the Overworld... and then kill it",
+   "soort": "challenge",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAVUlEQVR42mNgGAV4gUVExH9zL6//ZGveevv2//mHD+M1hAWfIVJiYgwU2X7+48f/5z9+xOsKJny2G/DxEbQMpwHPXr1CoUkG5l5eRAUiQUPI1jyCAAA+UjOaGjtY/gAAAABJRU5ErkJggg=="
+  },
+  {
+   "id": "story/cure_zombie_villager",
+   "groep": "Minecraft",
+   "titel": "Zombie Doctor",
+   "uitleg": "Weaken and then cure a Zombie Villager",
+   "soort": "goal",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABLElEQVR42r1SMWvCUBD+8hBiSkGege5CB9+atZDJbk4lcydx7uLQ/gCX/oOOmaWDODqpmQquKQTJ1qGUhEBIDUiuU54mJmRpe8u7e++++753d8B/2KTPqO6NNYHnI07+Qf0bdgBQ6lgBYL2J4B9U9FopAOD5PVMa5Xq2Thl9kGfrZF1rNB9x+nq7Jc/WadJnVFaknIKFydAZDnB5cYO2asmkfTpDnDiIFku8TMOCmlaVkjhxECdOsdu7AJ3hAGMci1ROge2CszP3AYALA/6nel5gvYkAAKG7lYBosUTobuV9lVV+4TSZC6MQlwsp5ZmPn3glMI8fHxLMgm+lVoG7yiBMJsFcGJLZXWXNi2R1Nbq/a0OYTAJy337dF9hrN9HqatS7SmWcd70M/hX7AR48kA6s1URNAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "story/deflect_arrow",
+   "groep": "Minecraft",
+   "titel": "Not Today, Thank You",
+   "uitleg": "Deflect a projectile with a Shield",
+   "soort": "task",
+   "icoon": ""
+  },
+  {
+   "id": "story/enchant_item",
+   "groep": "Minecraft",
+   "titel": "Enchanter",
+   "uitleg": "Enchant an item at an Enchanting Table",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABp0lEQVR42q2TPUhbURTHfy9cPzBGI5EkDr7wtIJ0EUHEQdKlHUonBxE3Fwc/EESpdu9gQQjERXAwm4WSURzcpUOhkKFIaHvJk4gYgx8vos+Evg7xRd97ioV6pnsv5/87/8M9B/4zlKcS+jVh2efvsuLJF08JtUAzoc6G29ei5YZ4iLORiAVwGDHvCe/i24+iw4lwVxzytwOg5VtIdf5GHpnVe7QKG3gZcjhR3FZPjQpvf72g99oHQGrIC7nvxOfusy0g2On+yX7jHwAmvnY5hHaERD39mrB8ANIoUTyoVpFHpgfyKtdeg8isgcwaRAZH7hwATH7aonhgokUbHBDZcUHf+wJzYxYyazC6mGAhmSYejwPgy58qaIFmYrGYA2K3kzJl9btKgoVkGlVV0XWd9ZUZXvc0WQpAOFhnDat+Pn7eI5fLsbE0zsXVDQCjiwn8a0nyl5cElz+wvjJDSNSTKZSdc+CG6LqOqqoAZKanANgVxzXh8VlZ8QzSQ5Avq/O8qYTZN0psV85rwkcn0YbYLWQKZd6JVjZPTpR/XqZwsK62QO6Kzx5/AbNzvnBwkROZAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "story/enter_the_nether",
+   "groep": "Minecraft",
+   "titel": "We Need to Go Deeper",
+   "uitleg": "Build, light, and enter a Nether Portal",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABFUlEQVR42q2RIY7DMBBFX1YrhVuqmUFVkhQUpBcI8xF8j7LcI4doeUlhLlBSXBkFVbIUEGA0i1olWVVJVzvMkv/T/Dfw32OtFWutLP3/PQ0fDofnUy6XSzIH+JqG27alqiq22y1FUchHGwDUdc31ek0A+bhC27asViuAJ4TFFf46I8DtdhsJnTrQWstbwOPxAMA5h7VWnHNMw2VZ/oK8HAzFOeeGMtFai1KK+/1O13XvJT4hTdOMwsYYNpsNeZ7T9z3ee4kxzkvWWkuWZbLf7+V4PEqWZaK1ljRNXzWSOUBZluR5zul0IoQAgFIK7z0xxmTRGc/nMyEElFIYY9jtdizaACBNU1mv14QQRgIXORhChr2H8wNEe3yimtaRSAAAAABJRU5ErkJggg==",
+   "tijd": "2026-12-23T01:48:04+01:00"
+  },
+  {
+   "id": "story/follow_ender_eye",
+   "groep": "Minecraft",
+   "titel": "Eye Spy",
+   "uitleg": "Follow an Eye of Ender",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABVUlEQVR42sWTQUsCYRCGn60IAgnFg5Ws6IpQIIi5Zh28662fUBQd+gMR0TGiP9Bf0UOHoEOaayIEQrIa2qYbyIYIQRTbycXF1ToEzXG+eZ9h3pkP/juEaY/xvX2zp1UBaOVLjrVzk4QAYlBCDErDtOkEEpzEYlDCt/Q+BlYKHXpa1QaZGS0IZJKW+GB3h+2sSnhVxeVRAJA3l/H6YwQySdMRAFji1+4prZ6Hy7M6L9qHDdJ//mQMEMgkTa8/BmCJz4/u+GrXuc31bZBQKoE7GjcdTXR5FK4K4PP9bo1jIwwMGYDKvW43d91nNXAEtPIloadV0bsLDAyZFf88hycRZsUIxxcb6LqBWkszMGSaxTJvDxXBcYT2UwOQABlQ2Mou8lhvoNbShNduuM75p1+iOxo3Q6nE6AFZ21EKHVv3iac8dDiUSli5ZrEMYBP/+BeGICfhn8U3xnCGVeeWKDwAAAAASUVORK5CYII="
+  },
+  {
+   "id": "story/form_obsidian",
+   "groep": "Minecraft",
+   "titel": "Ice Bucket Challenge",
+   "uitleg": "Obtain a block of Obsidian",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABjklEQVR42m2TMWvzMBCGH1VBYMWDEwoeHAyGgoZuhUIhyQ/o3P7kDp2ydehkKHgwhCRDsMFg9A3mVDn9DgzW6U5373OSMnrph7EjNqMtNlnR9WeGsWPr3jj2LXVzAKAqnrhPco59C0YvPShv9NJn6caD8lm68eLfuvewNnrpXbmf+RZS/fnhFYBj3/L984HRFlfupiqATVZcrg3tqYY1XK4NRlvUVGVqsT3VAOTriro5BBmS/D95CpR35S4kAyH41oy24X8Yu6mDSfc8MUsLuv48S35+eJ2BFOkLCej6M1lakK8r7pM88KibA8PYzdhIstH2dwpZugl042mA+vNt3bt35d6D8mpywi1IgQmELgBueSlX7n17qv/or4onANpTHYjLnkwBmCDKQsiKxYHSgRwyjB2u3E1jjKnLzON5x5csbh9gYbTlsXgB4Kv55HJtyNIiBIiUr+YztP9YvIS1mmj+ao0vSnzQ7Z4rd9TNgbvvn49ZgE1WgXbXn2f++NVKXoAoFWP9+bpCJhTDje0fMSkmI7QUx08AAAAASUVORK5CYII=",
+   "tijd": "2026-12-23T01:34:09+01:00"
+  },
+  {
+   "id": "story/iron_tools",
+   "groep": "Minecraft",
+   "titel": "Isn't It Iron Pick?",
+   "uitleg": "Upgrade your Pickaxe",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA5klEQVR42sVSIQ7CQBCca4JocCTkThVJLSFBIy4kGILrDwDRj/ADHI6kFoNoReuQkFRcbYOpwJCgF9UGaKEHCMbdbWZ2ZneBf4O9Kkgp6fkvCAKmJSClJN/3kSQJsiwDAHDO4bouGpcjOsLEapuyWgdxHBdvz/MAAPvNDOvdCSq9so+yjgdtUkpRFEUkhCjiGbrkjjAxHfUBAGEYIhcxdMjDXgvh4QyVXpnjOMVcagXyzu8yG7qd72uc83rbi4lFttUs3YIQgojoYZAl8nLerSTfi1QeUp65yrbWquo6v4VtNb8n/4Ib3/NpNJlv+JYAAAAASUVORK5CYII=",
+   "tijd": "2026-12-22T21:36:37+01:00"
+  },
+  {
+   "id": "story/lava_bucket",
+   "groep": "Minecraft",
+   "titel": "Hot Stuff",
+   "uitleg": "Fill a Bucket with lava",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABR0lEQVR42q2Tv0vDQBTHP6mdhC4ZjEu3QJcWbrCCs5AhIAgOgqObHTp1FHRwtIuDgwjdCoKVUMHhcOtQyHXo4BLI1qURGgf/gDqUhiY561AfHBxf3vu8H/cONjRDJ9br9blOV0oZawHLwJfTbd6/D7BKWwDsyB4AF1+lHMhYDW64h9SGHru3ewDM5WTh5JSZywmRjPh0Trh6kgmkuFpBbehhOVYSbDjl1N0CkD2glMQUVgHh+TWP/RnT1ijRpq1RAopkhH/cTM0gVYEQAhqXvN7fQH+2OBQ5ao2wHItu1cXODLGYnaoQAvHwDMB4PAbAj2P2vTuogmmaKf+C7rkqlUpO61Zd7R6kAMuMOjv7ePsb4Pv+r4BlBXEc6wFKKWMwGAAQBIEWYts2nU4ntUi5GWTbyGZc24JSymi32zlIGIba7P/ymTa2H+YQeTuljnOXAAAAAElFTkSuQmCC",
+   "tijd": "2026-12-23T16:57:23+01:00"
+  },
+  {
+   "id": "story/mine_diamond",
+   "groep": "Minecraft",
+   "titel": "Diamonds!",
+   "uitleg": "Acquire diamonds",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABMklEQVR42sWTsUsCYRjGf8px1HKhHDS4NIiIQ4uHa2PgtV3QIvdHCA25RENu1dwS2NYQTY7hVENUtBicYyE55EUaBhq8Tcqd3ocOQc/28b3P877P+z0f/DdiqotEuSLB88dxNbawaqJckSCaMpBpwbnkYteTYteT2qgjTRnI2k1dTNeRhcm1UWdCro06Uux6kSJxlZirrWJpBjmWsTQDgFw2PVOnBbv7R4fYfot6MoPttwDYMVYAeLp+RE8Z6FvbmCDv55cx5QTPfIfIAPG3fuSkMwL1ZAb7thEiX/Q+ARi2e2oL4867/iu5bJq9q0aoULdSAPzct9VBMl1HCifVid8ghu0eesrg6/SMsf9ICy999VMfFPLzo2y6jizlN1kvbYQWuX/3MNNd+RdUiZsm/wl+AXx5lNlV9yUEAAAAAElFTkSuQmCC",
+   "tijd": "2026-12-22T19:14:00+01:00"
+  },
+  {
+   "id": "story/mine_stone",
+   "groep": "Minecraft",
+   "titel": "Stone Age",
+   "uitleg": "Mine Stone with your new Pickaxe",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA6ElEQVR42mNgGGjAiEvCXFPgP7rYyesfMNSz4NIcaCvG8PbTb4avP/4yMDAwMHBzMDMwMDD8F+JlZVCU4mSYtuERI0EXvHz/C873shBhYGBgYJAT42BYsOMpw41HXxlxugCbc+8/+/5fR4mH4dGrHww/fiF8x0RMQHmaif5XlOJk2HzsFQMDAwNDqIM4g4IE13+iDPA0E/1vbyDIsO/cW4Ybj74ybjvxBh4uBA2A2YzsZ3TARKzNyHLQGMFtACGbhflY8Tu7I03tv4Yc939camABiJEOYDZjczZRUUXIZrxAQ46bfM2UAAAMeGJyVa/fgwAAAABJRU5ErkJggg==",
+   "tijd": "2026-12-22T18:18:51+01:00"
+  },
+  {
+   "id": "story/obtain_armor",
+   "groep": "Minecraft",
+   "titel": "Suit Up",
+   "uitleg": "Protect yourself with a piece of iron armor",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA2UlEQVR42sWRsQ2EMAxFP4glmIACWcoMrMAUmYgJaLMCHTUSikQmSINYwVc5SiDhmpPuV0n8/ndkA/9WBQBExPfCvu9VfH9liIiZmY/j4HVdOQeXmFoA5xyu6wIAaK2TjkTEWuuEETVyiAvDMAAApmliCVRKPcxJwDzP6PseSil0XZcExcZt22CtTQPO84QxJpiccw+jyFob2LAFUdu2vCxL0QwA4zjCex989R0oGeX7d9U58C3ka0Cuy9t7kxtSSbla8gPvfWWMyYIy/XiAjy3E28i9380/0QfgjYi58HdRQAAAAABJRU5ErkJggg==",
+   "tijd": "2026-12-22T19:13:58+01:00"
+  },
+  {
+   "id": "story/root",
+   "groep": "Minecraft",
+   "titel": "Minecraft",
+   "uitleg": "The heart and story of the game",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAACZUlEQVR42mWSsW/TUBCHP7sFEuq0sUNkt8glTQGJASVKNqRKEV2qSh0ZQAwVMwNDF7YubAgBAwsI8T+UAYZKkTpTJd2QSJpiFNskjU3qJG4l1wzIVlLedHr3u3f3/e4JW5/XQ1EUCYKAk5MTAJLJJK7rkkqlUBQF3/fxPI8gCBBFEd/3cRwHXdcRBUFgOByiXpa5fjWLLqn8fvWLZDLJcDjk6OgIXVK5nc0hSRK+7zMzM4OqqpyfnyNqVxSO35goioLh2bRHXQASiQSj93/IZrN0gz6iKHIzs4j/oU+n0+H09JTeWwvh4cqdMFNY5bi+C4C2tYj18ifRufxE4uyjx7VnC3Rft8lpMi3LASCnyQjvnq6Hhu2iq2mW5xU+ffnGSmEJw3YBYjFAprBKyt5HV9Ps1Q/JaTLThu3Sshx0NU3D7JHT5P8K47v6LilNxrBdcppMpZhH+PricVitNWPxbGmD/v4OAJViHoBqrTkR62qaaOopPSNtR+KcJjNsf2dOStAf+LQshyAMOWiYpGYSON6I/sCnP/DR1TQAYhRUa00aZi9mjzAM22WlsAQwkdurH2LY7j8PIlPGk+Ps44UXUcRxoyrFfIyyuVZGV9O0LCe+b1kODbNHw+wxW9rAsF2mHt2/ux11CMIQxxtRurVAtdZkTkow0MpMe20cb4QoCBw0TG5oMp0fB7QsB+H5g3thy3Li3UeeLM8rjG/n4olQRGDi4zS7Zxi2S8PsxY9FGNHfqBTzMYoY7TQSXQqGsft79UMqxTyba2WqtWa8jfHJpqNgc6080XW2tEFuf4eG2YvF44hR078+ukK5sZHeWQAAAABJRU5ErkJggg==",
+   "tijd": "2026-12-22T18:16:29+01:00"
+  },
+  {
+   "id": "story/shiny_gear",
+   "groep": "Minecraft",
+   "titel": "Cover Me with Diamonds",
+   "uitleg": "Diamond armor saves lives",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABC0lEQVR42mNgGGjAyMDAwMBnb/YfXeLTwVOMyHy8avjszf7//////8LfL/57vb35H5tiXGqYYAoW/XnJsPLTRwYGBgYGobZ6FBv57M3+C7XVo6iBAbgByBKNZsZwQ2CatTRUMDQzMDAwsMAYF/aeY2CT5mPQ0lBhiGMRZ2AwM2Zg2LMJw/BrN+4w/Hr6CdUFv569YnhXXcnw6+knhnA+foZFf17CNaLb+uvpJ4jaZ68QsQADHKoK/2deO4FhKzLYZ+HO8OP2A0aMMMAWFujg2o07GGJM2BTiM4SgAdhswSfOgi7w6+knhmsM2BUjhz5WF/y4/YARFhvYNL+rrkQJQIxYQI4NbOLomqkCAMNdk1z32QLCAAAAAElFTkSuQmCC"
+  },
+  {
+   "id": "story/smelt_iron",
+   "groep": "Minecraft",
+   "titel": "Acquire Hardware",
+   "uitleg": "Smelt an Iron Ingot",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA4UlEQVR42tWSsY2EMBBFv08UQEANTEpEETRA5iaoA3qAzKSUQIYTZ2gskRLTgTeaPe8eWgj3XmSN9b5HMwb+DVrroLUO7/XkSpJzVVUAgCzLQtd1SurqSiqK4uXeOYdlWSAh6o70ThySaK1D3/dg5luzICIQkTwSfgDAGAMiupSICMyMpmngnMM8z79DNMagrutnJ3EgM2McRxzHAQBI0/R8CxJyJgllWf5do/ceeZ7fEr33mKYJAGCtVckwDEq2ICEx0m7bts+atVa9dBCHCPu+Y9u2UylGnX2idV0/St/FAzIEeXsjUmkUAAAAAElFTkSuQmCC",
+   "tijd": "2026-12-22T19:13:59+01:00"
+  },
+  {
+   "id": "story/upgrade_tools",
+   "groep": "Minecraft",
+   "titel": "Getting an Upgrade",
+   "uitleg": "Construct a better Pickaxe",
+   "soort": "task",
+   "icoon": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA4ElEQVR42sWRrQ7CQBCEvzYYWlUSklNUgsVUYysbHqK6CU+A4wFIOFWLxtTyACRFohtEDani7CGAhlD6ExCMu9vdmdkd+DeMuoLv+/r9L0mSSn+vbjgIAoqiQCkFgGVZAJrLAVf02ewyo9VBmqblOwzDO1G+JU7OnLJrM0GF0Bvq2XyBUgopJXmeGwBm12FX9InXSwCiKEIIoTsR+N5Qz6YD9scLp+xqSCnLu7QSlMovO7/D7Kr8WnskUk/Qpuw4TrPtVTjWk5Gt63qeB6zE+FT+ZLtTVG3KjZiM7O+Hf8ENIAdjzFF2UXEAAAAASUVORK5CYII=",
+   "tijd": "2026-12-22T18:33:09+01:00"
+  }
+ ],
+ "prestatieGroepen": [
+  {
+   "naam": "Minecraft",
+   "klaar": 10,
+   "van": 16
+  },
+  {
+   "naam": "Nether",
+   "klaar": 3,
+   "van": 23
+  },
+  {
+   "naam": "The End",
+   "klaar": 0,
+   "van": 9
+  },
+  {
+   "naam": "Adventure",
+   "klaar": 6,
+   "van": 48
+  },
+  {
+   "naam": "Husbandry",
+   "klaar": 4,
+   "van": 31
+  }
+ ],
+ "dagboek": [
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T18:10:34+01:00",
+   "titel": "Taiga"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T18:10:48+01:00",
+   "titel": "Forest"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T18:16:29+01:00",
+   "titel": "Minecraft",
+   "uitleg": "The heart and story of the game"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T18:18:51+01:00",
+   "titel": "Stone Age",
+   "uitleg": "Mine Stone with your new Pickaxe"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T18:24:35+01:00",
+   "titel": "Monster Hunter",
+   "uitleg": "Kill any hostile monster"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T18:24:35+01:00",
+   "titel": "Adventure",
+   "uitleg": "Adventure, exploration and combat"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T18:33:09+01:00",
+   "titel": "Getting an Upgrade",
+   "uitleg": "Construct a better Pickaxe"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T18:38:32+01:00",
+   "titel": "Husbandry",
+   "uitleg": "The world is full of friends and food"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T18:59:22+01:00",
+   "titel": "A Seedy Place",
+   "uitleg": "Plant a seed and watch it grow"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T19:05:44+01:00",
+   "titel": "River"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T19:12:58+01:00",
+   "titel": "Plains"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T19:13:36+01:00",
+   "titel": "Dappled Forest"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T19:13:58+01:00",
+   "titel": "Suit Up",
+   "uitleg": "Protect yourself with a piece of iron armor"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T19:13:59+01:00",
+   "titel": "Acquire Hardware",
+   "uitleg": "Smelt an Iron Ingot"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T19:14:00+01:00",
+   "titel": "Diamonds!",
+   "uitleg": "Acquire diamonds"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T19:14:47+01:00",
+   "titel": "Meadow"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T19:23:43+01:00",
+   "titel": "The Parrots and the Bats",
+   "uitleg": "Breed two animals together"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T19:24:13+01:00",
+   "titel": "Sweet Dreams",
+   "uitleg": "Sleep in a Bed to change your respawn point"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T19:34:36+01:00",
+   "titel": "Take Aim",
+   "uitleg": "Shoot something with an Arrow"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:24:19+01:00",
+   "titel": "Cherry Grove"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:24:41+01:00",
+   "titel": "Ice Spikes"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:25:00+01:00",
+   "titel": "Frozen River"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:25:02+01:00",
+   "titel": "Snowy Plains"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:25:21+01:00",
+   "titel": "Snowy Beach"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:25:48+01:00",
+   "titel": "Frozen Ocean"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:26:18+01:00",
+   "titel": "Deep Frozen Ocean"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:29:30+01:00",
+   "titel": "Snowy Taiga"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T21:30:46+01:00",
+   "titel": "Best Friends Forever",
+   "uitleg": "Tame an animal"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T21:36:37+01:00",
+   "titel": "Isn't It Iron Pick?",
+   "uitleg": "Upgrade your Pickaxe"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:37:45+01:00",
+   "titel": "Stony Shore"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:40:01+01:00",
+   "titel": "Cold Ocean"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-22T21:49:36+01:00",
+   "titel": "Shipwreck",
+   "plek": "shipwreck-126-107"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T21:59:14+01:00",
+   "titel": "Beach"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T22:02:15+01:00",
+   "titel": "Flower Forest"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-22T22:11:17+01:00",
+   "titel": "Abandoned camp (flower forest)",
+   "plek": "abandoned_camp_flower_forest-155-158"
+  },
+  {
+   "soort": "biome",
+   "tijd": "2026-12-22T22:16:11+01:00",
+   "titel": "Ocean"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-22T22:19:42+01:00",
+   "titel": "Plains village",
+   "plek": "village_plains-109-146"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-22T22:29:09+01:00",
+   "titel": "Taiga village",
+   "plek": "village_taiga-35-103"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-22T22:37:05+01:00",
+   "titel": "Plains village",
+   "plek": "village_plains-18-45"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-22T22:41:03+01:00",
+   "titel": "Ruined portal",
+   "plek": "ruined_portal-6-51"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-22T22:45:17+01:00",
+   "titel": "Ruined portal",
+   "plek": "ruined_portal-6-17"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-22T22:46:29+01:00",
+   "titel": "Current base",
+   "plek": "spot-0-2"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-22T22:48:00+01:00",
+   "titel": "Taiga",
+   "plek": "spot-0-0"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-22T23:24:27+01:00",
+   "titel": "Country Lode, Take Me Home",
+   "uitleg": "Use a Compass on a Lodestone"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-23T00:48:32+01:00",
+   "titel": "Minecraft: Trial(s) Edition",
+   "uitleg": "Step foot in a Trial Chamber"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-23T00:48:59+01:00",
+   "titel": "Trial chambers",
+   "plek": "trial_chambers-6-9"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-23T01:34:09+01:00",
+   "titel": "Ice Bucket Challenge",
+   "uitleg": "Obtain a block of Obsidian"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-23T01:46:31+01:00",
+   "titel": "Who is Cutting Onions?",
+   "uitleg": "Obtain Crying Obsidian"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-23T01:48:04+01:00",
+   "titel": "Nether",
+   "uitleg": "Bring summer clothes"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-23T01:48:04+01:00",
+   "titel": "We Need to Go Deeper",
+   "uitleg": "Build, light, and enter a Nether Portal"
+  },
+  {
+   "soort": "plek",
+   "tijd": "2026-12-23T01:49:45+01:00",
+   "titel": "Forest",
+   "plek": "spot-0-1"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-23T16:57:23+01:00",
+   "titel": "Hot Stuff",
+   "uitleg": "Fill a Bucket with lava"
+  },
+  {
+   "soort": "prestatie",
+   "tijd": "2026-12-23T17:03:43+01:00",
+   "titel": "Return to Sender",
+   "uitleg": "Destroy a Ghast with a fireball"
+  }
+ ],
+ "biomen": [
+  "Cold Ocean",
+  "Flower Forest",
+  "Dappled Forest",
+  "Beach",
+  "Forest",
+  "Taiga",
+  "River",
+  "Stony Shore",
+  "Snowy Plains",
+  "Snowy Taiga",
+  "Ice Spikes",
+  "Frozen Ocean",
+  "Frozen River",
+  "Deep Frozen Ocean",
+  "Ocean",
+  "Cherry Grove",
+  "Meadow",
+  "Snowy Beach",
+  "Plains"
+ ],
+ "biomenTotaal": 57,
+ "rugzak": [
+  {
+   "id": "copper_sword",
+   "naam": "Copper Sword",
+   "aantal": 1,
+   "schade": 70,
+   "vak": 0
+  },
+  {
+   "id": "copper_axe",
+   "naam": "Copper Axe",
+   "aantal": 1,
+   "schade": 162,
+   "vak": 1
+  },
+  {
+   "id": "bow",
+   "naam": "Bow",
+   "aantal": 1,
+   "schade": 219,
+   "ench": {
+    "unbreaking": 1
+   },
+   "vak": 2
+  },
+  {
+   "id": "stone_pickaxe",
+   "naam": "Stone Pickaxe",
+   "aantal": 1,
+   "schade": 11,
+   "vak": 3
+  },
+  {
+   "id": "shears",
+   "naam": "Shears",
+   "aantal": 1,
+   "vak": 4
+  },
+  {
+   "id": "bread",
+   "naam": "Bread",
+   "aantal": 11,
+   "vak": 5
+  },
+  {
+   "id": "compass",
+   "naam": "Compass",
+   "aantal": 1,
+   "vak": 8
+  },
+  {
+   "id": "arrow",
+   "naam": "Arrow",
+   "aantal": 3,
+   "vak": 9
+  },
+  {
+   "id": "golden_axe",
+   "naam": "Golden Axe",
+   "aantal": 1,
+   "ench": {
+    "unbreaking": 1
+   },
+   "vak": 10
+  },
+  {
+   "id": "lead",
+   "naam": "Lead",
+   "aantal": 2,
+   "vak": 11
+  },
+  {
+   "id": "bundle",
+   "naam": "Bundle",
+   "aantal": 1,
+   "vak": 12
+  },
+  {
+   "id": "torch",
+   "naam": "Torch",
+   "aantal": 7,
+   "vak": 13
+  },
+  {
+   "id": "shield",
+   "naam": "Shield",
+   "aantal": 1,
+   "vak": 14
+  },
+  {
+   "id": "blue_bed",
+   "naam": "Blue Bed",
+   "aantal": 1,
+   "vak": 17
+  },
+  {
+   "id": "bucket",
+   "naam": "Bucket",
+   "aantal": 1,
+   "vak": 18
+  },
+  {
+   "id": "stone_axe",
+   "naam": "Stone Axe",
+   "aantal": 1,
+   "schade": 11,
+   "vak": 19
+  },
+  {
+   "id": "bundle",
+   "naam": "Bundle",
+   "aantal": 1,
+   "vak": 20
+  },
+  {
+   "id": "diamond_pickaxe",
+   "naam": "Diamond Pickaxe",
+   "aantal": 1,
+   "schade": 987,
+   "vak": 21
+  },
+  {
+   "id": "bundle",
+   "naam": "Bundle",
+   "aantal": 1,
+   "vak": 22
+  },
+  {
+   "id": "iron_sword",
+   "naam": "Iron Sword",
+   "aantal": 1,
+   "schade": 4,
+   "vak": 27
+  },
+  {
+   "id": "stone_axe",
+   "naam": "Stone Axe",
+   "aantal": 1,
+   "schade": 62,
+   "vak": 28
+  },
+  {
+   "id": "bundle",
+   "naam": "Bundle",
+   "aantal": 1,
+   "vak": 29
+  },
+  {
+   "id": "stone_pickaxe",
+   "naam": "Stone Pickaxe",
+   "aantal": 1,
+   "vak": 30
+  },
+  {
+   "id": "bundle",
+   "naam": "Bundle",
+   "aantal": 1,
+   "inhoud": [
+    {
+     "id": "bread",
+     "naam": "Bread",
+     "aantal": 10
+    },
+    {
+     "id": "potato",
+     "naam": "Potato",
+     "aantal": 17
+    },
+    {
+     "id": "cooked_beef",
+     "naam": "Steak",
+     "aantal": 37
+    }
+   ],
+   "vak": 32
+  }
+ ],
+ "uitrusting": {
+  "head": {
+   "id": "copper_helmet",
+   "naam": "Copper Helmet",
+   "aantal": 1,
+   "schade": 28
+  },
+  "feet": {
+   "id": "iron_boots",
+   "naam": "Iron Boots",
+   "aantal": 1,
+   "schade": 33
+  },
+  "legs": {
+   "id": "copper_leggings",
+   "naam": "Copper Leggings",
+   "aantal": 1,
+   "schade": 28
+  },
+  "chest": {
+   "id": "iron_chestplate",
+   "naam": "Iron Chestplate",
+   "aantal": 1,
+   "schade": 27
+  }
+ },
+ "stats": {
+  "time_since_rest": 7208,
+  "leave_game": 3,
+  "damage_taken": 1642,
+  "mob_kills": 65,
+  "boat_one_cm": 617083,
+  "time_since_death": 481707,
+  "interact_with_brewingstand": 1,
+  "interact_with_furnace": 65,
+  "sleep_in_bed": 21,
+  "inspect_dispenser": 1,
+  "swim_one_cm": 79536,
+  "total_world_time": 556845,
+  "crouch_one_cm": 20976,
+  "climb_one_cm": 104007,
+  "interact_with_stonecutter": 1,
+  "animals_bred": 26,
+  "interact_with_crafting_table": 100,
+  "walk_one_cm": 1193749,
+  "horse_one_cm": 2403,
+  "walk_under_water_one_cm": 18939,
+  "damage_dealt": 10720,
+  "play_time": 481707,
+  "sleep_in_straw_bed": 1,
+  "jump": 3635,
+  "drop": 23,
+  "open_barrel": 31,
+  "sprint_one_cm": 522858,
+  "open_chest": 358,
+  "fill_cauldron": 1,
+  "interact_with_smoker": 2,
+  "inspect_hopper": 23,
+  "fall_one_cm": 79940,
+  "fly_one_cm": 487940,
+  "walk_on_water_one_cm": 60426,
+  "sneak_time": 12746
+ },
+ "verslagen": [
+  {
+   "naam": "Zombie",
+   "aantal": 20
+  },
+  {
+   "naam": "Cow",
+   "aantal": 19
+  },
+  {
+   "naam": "Sheep",
+   "aantal": 7
+  },
+  {
+   "naam": "Skeleton",
+   "aantal": 5
+  },
+  {
+   "naam": "Creeper",
+   "aantal": 5
+  },
+  {
+   "naam": "Pig",
+   "aantal": 4
+  },
+  {
+   "naam": "Drowned",
+   "aantal": 2
+  },
+  {
+   "naam": "Enderman",
+   "aantal": 1
+  },
+  {
+   "naam": "Iron Golem",
+   "aantal": 1
+  },
+  {
+   "naam": "Ghast",
+   "aantal": 1
+  }
+ ],
+ "gedolven": [
+  {
+   "naam": "Deepslate",
+   "aantal": 1176
+  },
+  {
+   "naam": "Stone",
+   "aantal": 231
+  },
+  {
+   "naam": "Oak Log",
+   "aantal": 227
+  },
+  {
+   "naam": "Grass Block",
+   "aantal": 222
+  },
+  {
+   "naam": "Short Grass",
+   "aantal": 121
+  },
+  {
+   "naam": "Coal Ore",
+   "aantal": 102
+  },
+  {
+   "naam": "Dirt",
+   "aantal": 85
+  },
+  {
+   "naam": "Deepslate Iron Ore",
+   "aantal": 76
+  },
+  {
+   "naam": "Oak Fence",
+   "aantal": 67
+  },
+  {
+   "naam": "Tuff",
+   "aantal": 64
+  },
+  {
+   "naam": "Sand",
+   "aantal": 62
+  },
+  {
+   "naam": "Gravel",
+   "aantal": 56
+  }
+ ],
+ "gemaakt": [
+  {
+   "naam": "Oak Planks",
+   "aantal": 716
+  },
+  {
+   "naam": "Stick",
+   "aantal": 480
+  },
+  {
+   "naam": "Deepslate Bricks",
+   "aantal": 256
+  },
+  {
+   "naam": "Polished Deepslate",
+   "aantal": 256
+  },
+  {
+   "naam": "Ladder",
+   "aantal": 162
+  },
+  {
+   "naam": "Torch",
+   "aantal": 108
+  },
+  {
+   "naam": "Copper Ingot",
+   "aantal": 88
+  },
+  {
+   "naam": "Iron Ingot",
+   "aantal": 80
+  },
+  {
+   "naam": "Paper",
+   "aantal": 63
+  },
+  {
+   "naam": "Glass",
+   "aantal": 61
+  },
+  {
+   "naam": "Pumpkin Seeds",
+   "aantal": 52
+  },
+  {
+   "naam": "Oak Fence",
+   "aantal": 48
+  }
+ ],
+ "mods": {
+  "lader": "Fabric 0.20.1",
+  "pack": {
+   "naam": "Fabulously Optimized",
+   "versie": "16.1.0-alpha.2"
+  },
+  "mods": [
+   {
+    "id": "appleskin",
+    "naam": "AppleSkin",
+    "versie": "3.0.10",
+    "door": "squeek502",
+    "wat": "Adds various food-related HUD improvements",
+    "groep": "comfort",
+    "eigen": true,
+    "icoon": "appleskin.webp",
+    "link": "https://modrinth.com/mod/appleskin"
+   },
+   {
+    "id": "clientsort",
+    "naam": "ClientSort",
+    "versie": "3.106.0",
+    "door": "NotRyken",
+    "wat": "Versatile and easy inventory sorting.",
+    "groep": "comfort",
+    "eigen": true,
+    "icoon": "clientsort.webp",
+    "link": "https://modrinth.com/project/K0AkAin6"
+   },
+   {
+    "id": "enchdesc",
+    "naam": "EnchantmentDescriptions",
+    "versie": "26.4.1.1",
+    "door": "Darkhax",
+    "wat": "Adds descriptions of enchantment effects to their descriptions.",
+    "groep": "comfort",
+    "eigen": true,
+    "icoon": "enchdesc.webp",
+    "link": "https://www.curseforge.com/minecraft/mc-mods/enchantment-descriptions"
+   },
+   {
+    "id": "mousetweaks",
+    "naam": "Mouse Tweaks",
+    "versie": "2.32",
+    "door": "Ivan Molodetskikh",
+    "wat": "A mod that enhances the inventory management by adding various additional functions to the usual mouse buttons.",
+    "groep": "comfort",
+    "eigen": true,
+    "icoon": "mousetweaks.webp",
+    "link": "https://www.curseforge.com/minecraft/mc-mods/mouse-tweaks"
+   },
+   {
+    "id": "prickle",
+    "naam": "PrickleMC",
+    "versie": "26.4.1.1",
+    "door": "Darkhax",
+    "wat": "Bringing Prickle, the JSON based configuration file format to Minecraft.",
+    "groep": "comfort",
+    "eigen": true,
+    "icoon": "prickle.webp",
+    "link": "https://www.curseforge.com/minecraft/mc-mods/prickle"
+   },
+   {
+    "id": "shulkerboxtooltip",
+    "naam": "Shulker Box Tooltip",
+    "versie": "5.4.4",
+    "door": "MisterPeModder",
+    "wat": "What's in my shulker box?",
+    "groep": "comfort",
+    "eigen": true,
+    "icoon": "shulkerboxtooltip.webp",
+    "link": "https://modrinth.com/mod/shulkerboxtooltip"
+   },
+   {
+    "id": "sodium",
+    "naam": "Sodium",
+    "versie": "0.9.4",
+    "door": "JellySquid",
+    "wat": "Replaces the way the game draws the world. This one makes the biggest difference to the frame rate.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "sodium.webp",
+    "link": "https://github.com/CaffeineMC/sodium"
+   },
+   {
+    "id": "lithium",
+    "naam": "Lithium",
+    "versie": "0.27.1",
+    "door": "JellySquid, 2No2Name",
+    "wat": "Makes the game's own sums faster, like mob movement and block updates, without changing how anything behaves.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "lithium.webp",
+    "link": "https://github.com/CaffeineMC/lithium-fabric"
+   },
+   {
+    "id": "ferritecore",
+    "naam": "FerriteCore",
+    "versie": "9.0.0",
+    "door": "malte0811",
+    "wat": "Lets the game run on a lot less memory.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "ferritecore.webp",
+    "link": "https://www.curseforge.com/minecraft/mc-mods/ferritecore-fabric"
+   },
+   {
+    "id": "modernfix",
+    "naam": "ModernFix",
+    "versie": "5.27.21",
+    "door": "embeddedt",
+    "wat": "Starts the game faster, uses less memory and fixes a pile of small slowdowns.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "modernfix.webp",
+    "link": "https://modrinth.com/mod/modernfix-mvus"
+   },
+   {
+    "id": "immediatelyfast",
+    "naam": "ImmediatelyFast",
+    "versie": "1.18.0",
+    "door": "RK_01",
+    "wat": "Draws text, menus, items and mobs in bigger batches, so they cost less time.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "immediatelyfast.webp",
+    "link": "https://github.com/RaphiMC/ImmediatelyFast"
+   },
+   {
+    "id": "entityculling",
+    "naam": "EntityCulling",
+    "versie": "1.12.3",
+    "door": "tr7zw",
+    "wat": "Skips drawing mobs and chests that are hidden behind a wall.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "entityculling.webp",
+    "link": "https://modrinth.com/mod/entityculling"
+   },
+   {
+    "id": "moreculling",
+    "naam": "More Culling",
+    "versie": "1.10.0-beta.1",
+    "door": "FX - PR0CESS, 1Foxy2",
+    "wat": "Skips block faces nobody can see, such as the inside of a pile of leaves.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "moreculling.webp",
+    "link": "https://modrinth.com/mod/moreculling"
+   },
+   {
+    "id": "badoptimizations",
+    "naam": "BadOptimizations",
+    "versie": "3.0.2",
+    "door": "Thosea",
+    "wat": "Stops the game from working out the same things again and again, like the colour of the sky.",
+    "groep": "speed",
+    "eigen": true,
+    "icoon": "badoptimizations.webp",
+    "link": "https://modrinth.com/mod/badoptimizations/"
+   },
+   {
+    "id": "betterblockentities",
+    "naam": "Better Block Entities",
+    "versie": "1.4.1",
+    "door": "ceeden",
+    "wat": "Draws chests, beds, signs and other special blocks much faster.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "betterblockentities.webp",
+    "link": "https://github.com/ceeden/betterblockentities"
+   },
+   {
+    "id": "ixeris",
+    "naam": "Ixeris",
+    "versie": "4.7.1",
+    "door": "decce",
+    "wat": "Handles mouse and keyboard separately from the picture, so moving the mouse causes no stutter.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "ixeris.webp",
+    "link": "https://modrinth.com/mod/ixeris"
+   },
+   {
+    "id": "dynamic_fps",
+    "naam": "Dynamic FPS",
+    "versie": "3.11.11",
+    "door": "juliand665, LostLuma",
+    "wat": "Slows the game down while I am in another window, so the computer can rest.",
+    "groep": "speed",
+    "eigen": false,
+    "icoon": "dynamic_fps.webp",
+    "link": "https://www.curseforge.com/projects/335493"
+   },
+   {
+    "id": "distanthorizons",
+    "naam": "Distant Horizons",
+    "versie": "3.4.1",
+    "door": "James Seibel, Leonardo Amato and others",
+    "wat": "Shows simplified land far past the normal view distance, so I can see mountains long before I reach them.",
+    "groep": "looks",
+    "eigen": true,
+    "icoon": "distanthorizons.webp",
+    "link": "https://modrinth.com/mod/distanthorizons"
+   },
+   {
+    "id": "iris",
+    "naam": "Iris",
+    "versie": "1.12.5",
+    "door": "coderbot, IMS212 and others",
+    "wat": "Makes shader packs work: real shadows, moving water and soft light.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "iris.webp",
+    "link": "https://github.com/IrisShaders/Iris"
+   },
+   {
+    "id": "lambdynlights",
+    "naam": "LambDynamicLights",
+    "versie": "4.14.1",
+    "door": "LambdAurora",
+    "wat": "A torch in my hand lights up the cave while I walk.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "lambdynlights.webp",
+    "link": "https://github.com/LambdAurora/LambDynamicLights"
+   },
+   {
+    "id": "continuity",
+    "naam": "Continuity",
+    "versie": "3.0.1",
+    "door": "PepperCode1",
+    "wat": "Joins glass and other blocks together, without a border around every single one.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "continuity.webp",
+    "link": "https://modrinth.com/mod/continuity"
+   },
+   {
+    "id": "bettergrass",
+    "naam": "BetterGrassify",
+    "versie": "1.8.8",
+    "door": "UltimatChamp, JayemCeekay",
+    "wat": "Lets the grass run down the sides of a hill instead of showing strips of dirt.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "bettergrass.webp",
+    "link": "https://github.com/UltimatChamp/BetterGrassify"
+   },
+   {
+    "id": "skyboxify",
+    "naam": "Skyboxify",
+    "versie": "3.6.2",
+    "door": "lowercasebtw, FlashyReese and others",
+    "wat": "Lets resource packs paint their own sky.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "skyboxify.webp",
+    "link": "https://www.curseforge.com/projects/1301799"
+   },
+   {
+    "id": "animatica",
+    "naam": "Animatica Refabricated",
+    "versie": "0.7.1",
+    "door": "FoundationGames, coredex-source",
+    "wat": "Lets resource packs animate more textures.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "animatica.webp",
+    "link": "https://github.com/coredex-source/AnimaticaRefabricated"
+   },
+   {
+    "id": "entity_texture_features",
+    "naam": "Entity Texture Features",
+    "versie": "7.2.10",
+    "door": "Traben",
+    "wat": "Lets resource packs give mobs varied skins and glowing eyes.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "entity_texture_features.webp",
+    "link": "https://www.curseforge.com/minecraft/mc-mods/entity-texture-features-fabric"
+   },
+   {
+    "id": "entity_model_features",
+    "naam": "Entity Model Features",
+    "versie": "3.3.16",
+    "door": "Traben",
+    "wat": "Lets resource packs give mobs a new shape and new movements.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "entity_model_features.webp",
+    "link": "https://www.curseforge.com/minecraft/mc-mods/entity-model-features"
+   },
+   {
+    "id": "sspb",
+    "naam": "Sodium Shadowy Path Blocks",
+    "versie": "8.1.0",
+    "door": "Rynnavinx",
+    "wat": "Puts the soft shadows back on paths and other blocks that are not quite full height.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "sspb.webp",
+    "link": "https://github.com/Rynnavinx/sodium-shadowy-path-blocks"
+   },
+   {
+    "id": "cape-provider",
+    "naam": "Cape Provider",
+    "versie": "6.1.0",
+    "door": "litetex",
+    "wat": "Shows capes from other cape services, not only the official ones.",
+    "groep": "looks",
+    "eigen": false,
+    "icoon": "cape-provider.webp",
+    "link": "https://modrinth.com/mod/cape-provider"
+   },
+   {
+    "id": "zoomify",
+    "naam": "Zoomify",
+    "versie": "2.17.2",
+    "door": "isXander",
+    "wat": "Zoom in with one key, like a spyglass that is always in my pocket.",
+    "groep": "comfort",
+    "eigen": false,
+    "icoon": "zoomify.webp",
+    "link": "https://github.com/isXander/Zoomify"
+   },
+   {
+    "id": "renice-shot",
+    "naam": "Renice Shot",
+    "versie": "1.3.2",
+    "door": "wechirok",
+    "wat": "Takes screenshots far sharper than my screen.",
+    "groep": "comfort",
+    "eigen": true,
+    "icoon": "renice-shot.webp",
+    "link": "https://modrinth.com/mod/renice-shot"
+   },
+   {
+    "id": "controlify",
+    "naam": "Controlify",
+    "versie": "4.1.0",
+    "door": "isXander",
+    "wat": "Adds full support for playing with a controller.",
+    "groep": "comfort",
+    "eigen": false,
+    "icoon": "controlify.webp",
+    "link": "https://github.com/isXander/Controlify"
+   },
+   {
+    "id": "bettermounthud",
+    "naam": "Better Mount HUD",
+    "versie": "1.3.1",
+    "door": "Lortseam",
+    "wat": "Keeps my food and experience visible while I ride a horse.",
+    "groep": "comfort",
+    "eigen": false,
+    "icoon": "bettermounthud.webp",
+    "link": "https://github.com/Lortseam/better-mount-hud"
+   },
+   {
+    "id": "morechathistory",
+    "naam": "More Chat History",
+    "versie": "2.0.0",
+    "door": "JackFred",
+    "wat": "Remembers far more chat messages to scroll back through.",
+    "groep": "comfort",
+    "eigen": false,
+    "icoon": "morechathistory.webp",
+    "link": "https://github.com/JackFredMods/MoreChatHistory"
+   },
+   {
+    "id": "cwb",
+    "naam": "Cubes Without Borders",
+    "versie": "5.0.1",
+    "door": "Kira-NT",
+    "wat": "Full screen without a border, so switching to another window is instant.",
+    "groep": "comfort",
+    "eigen": false,
+    "icoon": "cwb.webp",
+    "link": "https://github.com/Kira-NT/cubes-without-borders"
+   },
+   {
+    "id": "rrls",
+    "naam": "Remove Reloading Screen",
+    "versie": "5.3.0",
+    "door": "dima_dencep",
+    "wat": "Loads resource packs in the background instead of behind a loading screen.",
+    "groep": "comfort",
+    "eigen": false,
+    "icoon": "rrls.webp",
+    "link": "https://curseforge.com/minecraft/mc-mods/rrls"
+   },
+   {
+    "id": "sodium-extra",
+    "naam": "Sodium Extra",
+    "versie": "0.9.9",
+    "door": "FlashyReese",
+    "wat": "Adds extra switches to Sodium, for things like fog, particles and weather.",
+    "groep": "comfort",
+    "eigen": true,
+    "icoon": "sodium-extra.webp",
+    "link": "https://modrinth.com/mod/sodium-extra"
+   },
+   {
+    "id": "reeses-sodium-options",
+    "naam": "Reese's Sodium Options",
+    "versie": "2.2.9",
+    "door": "FlashyReese",
+    "wat": "A tidier screen for all of the video settings.",
+    "groep": "comfort",
+    "eigen": false,
+    "icoon": "reeses-sodium-options.webp",
+    "link": "https://github.com/FlashyReese/reeses-sodium-options"
+   },
+   {
+    "id": "modmenu",
+    "naam": "Mod Menu",
+    "versie": "22.0.0-rc.3",
+    "door": "Prospector, haykam821 and others",
+    "wat": "Adds a list of all mods to the game, with their settings.",
+    "groep": "comfort",
+    "eigen": false,
+    "icoon": "modmenu.webp",
+    "link": "https://modrinth.com/mod/modmenu"
+   },
+   {
+    "id": "main_menu_credits",
+    "naam": "Main Menu Credits",
+    "versie": "1.4.1",
+    "door": "isXander",
+    "wat": "Lets a modpack put its own line of text on the title screen.",
+    "groep": "comfort",
+    "eigen": false,
+    "icoon": "main_menu_credits.webp",
+    "link": "https://github.com/isXander/main-menu-credits"
+   },
+   {
+    "id": "debugify",
+    "naam": "Debugify",
+    "versie": "26.4.0.0",
+    "door": "isXander",
+    "wat": "Fixes bugs from Mojang's own bug list that are still in the game.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "debugify.webp",
+    "link": "https://github.com/isXander/Debugify"
+   },
+   {
+    "id": "crash_assistant",
+    "naam": "Crash Assistant",
+    "versie": "1.11.15",
+    "door": "KostromDan",
+    "wat": "Opens a window with the right log files if the game ever crashes.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "crash_assistant.webp",
+    "link": "https://www.curseforge.com/minecraft/mc-mods/crash-assistant"
+   },
+   {
+    "id": "mixintrace",
+    "naam": "MixinTrace Reborn",
+    "versie": "1.0",
+    "door": "comp500, IAFEnvoy",
+    "wat": "Shows in a crash report which mods were involved.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "",
+    "link": "https://github.com/IAFEnvoy/MixinTrace-Reborn"
+   },
+   {
+    "id": "fabric-api",
+    "naam": "Fabric API",
+    "versie": "0.170.0",
+    "door": "FabricMC",
+    "wat": "The shared toolbox almost every Fabric mod builds on.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "fabric-api.webp",
+    "link": "https://github.com/FabricMC/fabric-api"
+   },
+   {
+    "id": "fabric-language-kotlin",
+    "naam": "Fabric Language Kotlin",
+    "versie": "1.14.4",
+    "door": "FabricMC",
+    "wat": "Lets mods written in the language Kotlin run.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "fabric-language-kotlin.webp",
+    "link": "https://minecraft.curseforge.com/projects/fabric-language-kotlin"
+   },
+   {
+    "id": "cloth-config",
+    "naam": "Cloth Config",
+    "versie": "26.4.173",
+    "door": "shedaniel",
+    "wat": "Gives other mods their settings screens.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "cloth-config.webp",
+    "link": "https://modrinth.com/mod/cloth-config"
+   },
+   {
+    "id": "yet_another_config_lib_v3",
+    "naam": "YetAnotherConfigLib",
+    "versie": "3.9.12",
+    "door": "isXander",
+    "wat": "Also gives other mods their settings screens.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "yet_another_config_lib_v3.webp",
+    "link": "https://github.com/isXander/YetAnotherConfigLib"
+   },
+   {
+    "id": "forgeconfigapiport",
+    "naam": "Forge Config API Port",
+    "versie": "26.4.2",
+    "door": "Fuzs",
+    "wat": "Lets mods use the settings files of Forge and NeoForge.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "forgeconfigapiport.webp",
+    "link": "https://www.curseforge.com/minecraft/mc-mods/forge-config-api-port"
+   },
+   {
+    "id": "placeholder-api",
+    "naam": "Placeholder API",
+    "versie": "3.1.0-beta.1",
+    "door": "Patbox",
+    "wat": "Helps other mods format text and fill in names and numbers.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "placeholder-api.webp",
+    "link": "https://github.com/Patbox/TextPlaceholderAPI"
+   },
+   {
+    "id": "config_manager",
+    "naam": "Config Manager",
+    "versie": "1.2.0",
+    "door": "TheBossMagnus",
+    "wat": "Lets a modpack ship good settings without overwriting mine.",
+    "groep": "under",
+    "eigen": false,
+    "icoon": "config_manager.webp",
+    "link": "https://modrinth.com/mod/configmanager"
+   }
+  ],
+  "packs": [
+   {
+    "naam": "Faithful",
+    "versie": "32x",
+    "wat": "The normal Minecraft textures, drawn twice as sharp.",
+    "icoon": "pack-faithful.webp"
+   }
+  ],
+  "shader": {
+   "naam": "Complementary Reimagined",
+   "versie": "5.10.1",
+   "wat": "Gives my world its light, shadows, water and clouds. It keeps the blocky Minecraft feel.",
+   "icoon": ""
+  }
+ }
+}
